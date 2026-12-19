@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Kruusade Roadmap · Login concept</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+/* Login: matches the kruusade.com "Book a consult" modal (user screenshot: research/reference/kruusade-consult-modal.png).
+   Tokens below are what the app's Login.tsx should use. */
+:root{
+  --card:#16191d; --card-bd:rgba(255,255,255,.07);
+  --field:#1d2025; --field-bd:rgba(255,255,255,.11); --field-focus:#3d6fe0;
+  --ink:#f4f5f7; --label:#d3d6db; --sub:#a4a9b0; --mut:#6f747c;
+  --script:#4a76dc; --err:#f08a8a;
+}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:#07090c;display:grid;place-items:center;overflow:hidden}
+.bg{position:fixed;inset:0;background:url('file:///C:/Users/FaZeF/kruusade-roadmap/assets/background-original.jpg') center/cover;filter:blur(14px) brightness(.35) saturate(.6);transform:scale(1.08)}
+.bg:after{content:"";position:absolute;inset:0;background:rgba(5,7,10,.55)}
+.card{position:relative;width:min(500px,92vw);background:var(--card);border:1px solid var(--card-bd);border-radius:26px;padding:38px 36px 34px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.kicker{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;color:var(--script);font-size:19px;letter-spacing:.01em}
+h1{font-weight:700;font-size:32px;letter-spacing:-.02em;margin:10px 0 6px}
+.sub{color:var(--sub);font-size:14px;line-height:1.5;margin-bottom:24px}
+.row{display:grid;gap:16px}
+label{display:block;font-size:13px;color:var(--label);margin-bottom:8px;font-weight:500}
+label b{color:var(--script);font-weight:500}
+.inp{position:relative}
+input{width:100%;height:42px;background:var(--field);border:1px solid var(--field-bd);border-radius:12px;color:var(--ink);font:15px Outfit;padding:0 44px 0 14px;outline:none;transition:border-color .15s, box-shadow .15s}
+input:focus{border-color:var(--field-focus);box-shadow:0 0 0 1px var(--field-focus)}
+input.bad{border-color:var(--err);box-shadow:0 0 0 1px var(--err)}
+.eye{position:absolute;right:8px;top:7px;width:28px;height:28px;border-radius:8px;border:0;background:transparent;color:var(--mut);cursor:pointer;display:grid;place-items:center}
+.eye:hover{color:var(--ink)}.eye svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7}
+.hint{font-size:12px;color:var(--mut);margin-top:7px}
+.hint.err{color:var(--err)}.hint.warn{color:#e5c76b}
+.meter{display:flex;gap:5px;margin-top:9px}.meter i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.08)}.meter i.on{background:var(--script)}
+.check{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--sub);margin:4px 0 2px;cursor:pointer;user-select:none}
+.check span{width:18px;height:18px;border-radius:6px;border:1px solid var(--field-bd);background:var(--field);display:grid;place-items:center}
+.check.on span{border-color:var(--field-focus)}.check.on span:after{content:"";width:8px;height:8px;border-radius:2px;background:var(--script)}
+.btn{margin-top:26px;background:#fff;color:#0b0d10;border:0;border-radius:14px;font:600 15.5px Outfit;padding:13px 24px;cursor:pointer;transition:transform .1s, opacity .15s}
+.btn:hover{transform:translateY(-1px)}.btn:disabled{opacity:.45;cursor:default;transform:none}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.06);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.foot a{color:var(--sub);text-decoration:none;letter-spacing:.08em;cursor:pointer}
+.x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-radius:50%;background:#262a30;border:0;color:#fff;font-size:16px;cursor:pointer}
+.mark{position:absolute;right:26px;top:30px;font-family:UnifrakturCook,serif}
+/* demo switcher (mockup only) */
+.demo{position:fixed;top:18px;left:50%;transform:translateX(-50%);display:flex;gap:4px;background:rgba(70,72,76,.45);backdrop-filter:blur(10px);border-radius:999px;padding:4px;z-index:3}
+.demo a{font-size:12.5px;padding:7px 14px;border-radius:999px;color:#b9bdc4;cursor:pointer}.demo a.on{background:#0b0e12;color:#fff}
+.shake{animation:sh .35s}@keyframes sh{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+</style></head><body>
+<div class="bg"></div>
+<nav class="demo"><a data-s="first">First run</a><a data-s="unlock" class="on">Unlock</a><a data-s="error">Wrong password</a><a data-s="locked">Auto-locked</a></nav>
+
+<form class="card" id="card" onsubmit="go(event)">
+  <div class="kicker" id="kicker">Romans 12:2</div>
+  <h1 id="title">Welcome back</h1>
+  <p class="sub" id="sub">Unlock your roadmap to pick up where you left off.</p>
+  <div class="row">
+    <div id="userRow">
+      <label>Name</label>
+      <div class="inp"><input id="user" value="Kruusade" autocomplete="username"></div>
+    </div>
+    <div>
+      <label>Password <b>*</b></label>
+      <div class="inp"><input id="pw" type="password" autocomplete="current-password" autofocus oninput="meter()" onkeyup="caps(event)">
+        <button type="button" class="eye" onclick="peek('pw')" title="Show password"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+      <div class="meter" id="meter" hidden><i></i><i></i><i></i><i></i></div>
+      <div class="hint" id="hint"></div>
+    </div>
+    <div id="confirmRow" hidden>
+      <label>Confirm password <b>*</b></label>
+      <div class="inp"><input id="pw2" type="password" autocomplete="new-password">
+        <button type="button" class="eye" onclick="peek('pw2')"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+    </div>
+    <div class="check on" id="remember" onclick="this.classList.toggle('on')"><span></span>Keep me unlocked for 7 days on this PC</div>
+  </div>
+  <button class="btn" id="btn">Unlock</button>
+  <div class="foot"><span>Personal program · local only</span><a id="forgot">Forgot password?</a></div>
+</form>
+
+<script>
+const $=id=>document.getElementById(id);
+const S={
+ first:{k:'Romans 12:2',t:'Create your login',s:'First run on this PC. Choose a password; only a secure hash (Argon2id) is stored, never the password.',b:'Create login',confirm:true,meter:true,forgot:false,hint:'At least 8 characters. A short phrase is easiest to remember.'},
+ unlock:{k:'Romans 12:2',t:'Welcome back',s:'Unlock your roadmap to pick up where you left off.',b:'Unlock',hint:''},
+ error:{k:'Romans 12:2',t:'Welcome back',s:'Unlock your roadmap to pick up where you left off.',b:'Unlock',hint:'That password doesn’t match. 4 tries left before a 30-second pause.',err:true},
+ locked:{k:'Renew your mind.',t:'Locked',s:'Locked after 15 minutes idle. Week 1 · 3 of 7 done. Your place is saved.',b:'Unlock',hint:'',user:false},
+};
+let cur='unlock';
+function set(s){cur=s;const c=S[s];document.querySelectorAll('.demo a').forEach(a=>a.classList.toggle('on',a.dataset.s==s));
+ $('kicker').textContent=c.k;$('title').textContent=c.t;$('sub').textContent=c.s;$('btn').textContent=c.b;
+ $('confirmRow').hidden=!c.confirm;$('meter').hidden=!c.meter;$('forgot').style.display=c.forgot===false?'none':'';
+ $('userRow').hidden=c.user===false;
+ $('hint').textContent=c.hint||'';$('hint').className='hint'+(c.err?' err':'');$('pw').classList.toggle('bad',!!c.err);
+ $('pw').value=c.err?'':'';$('pw').autocomplete=c.confirm?'new-password':'current-password';
+ if(c.err){$('card').classList.remove('shake');void $('card').offsetWidth;$('card').classList.add('shake')}
+ $('pw').focus();meter()}
+document.querySelectorAll('.demo a').forEach(a=>a.onclick=()=>set(a.dataset.s));
+function peek(id){const i=$(id);i.type=i.type=='password'?'text':'password'}
+function meter(){const v=$('pw').value,sc=(v.length>=8)+(v.length>=12)+(/[A-Z]/.test(v)&&/[a-z]/.test(v))+(/[\d\W]/.test(v));
+ document.querySelectorAll('#meter i').forEach((e,i)=>e.classList.toggle('on',i<sc))}
+function caps(e){if(e.getModifierState&&e.getModifierState('CapsLock')){$('hint').textContent='Caps Lock is on.';$('hint').className='hint warn'}else if($('hint').textContent=='Caps Lock is on.')set(cur)}
+$('forgot').onclick=()=>{$('hint').className='hint';$('hint').textContent='Reset from Settings on the unlocked app, or delete auth.json in %APPDATA%\\kruusade-roadmap (your progress and notes are kept; they live in the vault).'}
+function go(e){e.preventDefault();if(cur=='unlock'||cur=='locked'){$('btn').textContent='Checking…';setTimeout(()=>set('error'),600)}}
+</script></body></html>
