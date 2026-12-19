@@ -1,0 +1,151 @@
+{
+ "needsReplacement": [
+  {
+   "status": "http-400",
+   "cost": "free",
+   "url": "https://ai.meta.com/tools/faiss/",
+   "tracks": [
+    "ai-engineer"
+   ]
+  },
+  {
+   "status": "ssl-error",
+   "cost": "free",
+   "url": "https://www.aporia.com/learn/understanding-the-role-of-embeddings-in-rag-llms/",
+   "tracks": [
+    "ai-engineer"
+   ]
+  },
+  {
+   "status": "blocked-bot",
+   "cost": "paid",
+   "url": "https://www.oreilly.com/library/view/software-architecture-patterns/9781491971437/",
+   "tracks": [
+    "backend"
+   ]
+  },
+  {
+   "status": "ssl-error",
+   "cost": "free",
+   "url": "https://www.akana.com/blog/what-is-jwt",
+   "tracks": [
+    "backend"
+   ]
+  },
+  {
+   "status": "unreachable",
+   "cost": "free",
+   "url": "https://codeinstitute.net/global/blog/internal-css/",
+   "tracks": [
+    "css"
+   ]
+  },
+  {
+   "status": "dead",
+   "cost": "free",
+   "url": "https://www.youtube.com/c/TailwindLabs/videos",
+   "tracks": [
+    "frontend"
+   ]
+  },
+  {
+   "status": "dead",
+   "cost": "free",
+   "url": "https://blog.logrocket.com/tanstack-start-overview/",
+   "tracks": [
+    "frontend"
+   ]
+  },
+  {
+   "status": "unreachable",
+   "cost": "free",
+   "url": "https://www.measured.com/faq/whats-the-difference-between-a-b-testing-and-incrementality-testing/",
+   "tracks": [
+    "ux-design"
+   ]
+  },
+  {
+   "status": "unreachable",
+   "cost": "free",
+   "url": "https://www.sophos.com/en-us/cybersecurity-explained/what-is-server-hardening",
+   "tracks": [
+    "backend"
+   ]
+  }
+ ],
+ "paywallRisk": [
+  "https://towardsdatascience.com/machine-learning-vs-ai-engineer-no-confusing-jargon/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/i-transitioned-from-data-science-to-ai-engineering-heres-everything-you-need-to-know/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/rag-explained-understanding-embeddings-similarity-and-retrieval/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/new-to-llms-start-here/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/advanced-prompt-engineering-for-data-science-projects/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/stop-worrying-about-agi-the-immediate-danger-is-reduced-general-intelligence-rgi/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://medium.com/geekculture/what-does-cohere-do-cdadf6d70435",
+  "https://medium.com/@8926581/understanding-top-k-and-top-p-in-prompt-engineering-00a3b93dcd40",
+  "https://towardsdatascience.com/mastering-language-models-32e1d891511a/#a476",
+  "https://towardsdatascience.com/how-ai-agents-become-a-tool-for-attackers-and-how-to-stop-it/",
+  "https://medium.com/@nmurugs/effective-prompt-engineering-a-comprehensive-guide-803160c571ed",
+  "https://towardsdatascience.com/the-hidden-security-risks-of-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://medium.com/around-the-prompt/everything-you-need-to-know-about-the-gemini-api-as-a-developer-in-less-than-5-minutes-5e75343ccff9",
+  "https://towardsdatascience.com/boosting-your-anomaly-detection-with-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/when-not-to-use-vector-db/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/how-to-train-a-chatbot-using-rag-and-custom-data/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/how-to-implement-graph-rag-using-knowledge-graphs-and-vector-databases-60bb69a22759",
+  "https://towardsdatascience.com/how-to-design-my-first-ai-agent/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/rag-vs-finetuning-which-is-the-best-tool-to-boost-your-llm-application-94654b1eaba7",
+  "https://towardsdatascience.com/how-to-build-effective-ai-agents-to-process-millions-of-requests/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://medium.com/@zilliz_learn/from-text-to-speech-a-deep-dive-into-tts-technologies-18ea409f20e8",
+  "https://towardsdatascience.com/tag/mcp/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/how-i-fine-tuned-granite-vision-2b-to-beat-a-90b-model-insights-and-lessons-learned/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://medium.com/@the_manoj_desai/beyond-basics-contextual-role-prompting-that-actually-works-bd75a0c5086b",
+  "https://towardsdatascience.com/generating-structured-outputs-from-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://medium.com/@vasanthancomrads/streaming-vs-non-streaming-llm-responses-db297ba5467e",
+  "https://towardsdatascience.com/beyond-prompting-the-power-of-context-engineering/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "http://towardsdatascience.com/recap-of-all-types-of-llm-agents/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/agentic-ai-103-building-multi-agent-teams/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://towardsdatascience.com/beyond-rag/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://medium.com/@khanzzirfan/context-engineering-for-ai-agents-the-complete-guide-5047f84595c7",
+  "https://towardsdatascience.com/coding-agents-dont-need-bigger-context-windows-they-need-a-context-compiler/",
+  "https://towardsdatascience.com/mcp-explained-how-modern-ai-agents-connect-to-the-real-world/",
+  "https://towardsdatascience.com/how-to-build-a-context-layer-and-a-company-brain/",
+  "https://towardsdatascience.com/the-enterprise-context-layer-a-practitioners-guide-to-6-advanced-architectural-patterns/",
+  "https://medium.com/@koganti.saichandana14/state-memory-and-context-in-agents-how-ai-keeps-track-of-what-you-asked-a5f18de54dd8",
+  "https://medium.com/@RamPrakashD/understanding-llm-failure-modes-and-why-they-matter-more-than-the-model-itself-2104edccf3cd",
+  "https://medium.com/@sonitanishk2003/the-ultimate-guide-to-llm-memory-from-context-windows-to-advanced-agent-memory-systems-3ec106d2a345",
+  "https://towardsdatascience.com/a-practical-guide-to-memory-for-autonomous-llm-agents/",
+  "https://towardsdatascience.com/what-is-harness-engineering-a-hands-on-introduction/",
+  "https://towardsdatascience.com/how-to-perform-effective-agentic-context-engineering/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+  "https://medium.com/doctolib/understanding-and-fixing-n-1-query-30623109fe89",
+  "https://medium.com/@anil.goyal0057/strategies-for-scaling-databases-a-comprehensive-guide-b69cda7df1d3",
+  "https://datamify.medium.com/monolithic-architecture-advantages-and-disadvantages-e71a603eec89",
+  "https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013",
+  "https://medium.com/@jayphelps/backpressure-explained-the-flow-of-data-through-software-2350b3e77ce7",
+  "https://cliffordedsouza.medium.com/setting-up-amazon-neptune-graph-database-2b73512a7388",
+  "https://medium.com/@JalalOkbi/dgraph-what-is-a-graph-database-anyway-8b6c22fb1eeb",
+  "https://towardsdatascience.com/new-to-llms-start-here/",
+  "https://medium.com/data-science/diving-deeper-with-structured-outputs-b4a5d280c208",
+  "https://aalapdavjekar.medium.com/ai-assisted-software-development-a-comprehensive-guide-with-practical-prompts-part-1-3-989a529908e0",
+  "https://medium.com/@rushing_andrei/function-calling-with-open-source-llms-594aa5b3a304",
+  "https://towardsdatascience.com/clear-intro-to-mcp/",
+  "https://towardsdatascience.com/the-ultimate-guide-to-rags-each-component-dissected-3cd51c4c0212/",
+  "https://elad.medium.com/css-position-sticky-how-it-really-works-54cd01dc2d46",
+  "https://uxdesign.cc/everything-you-need-to-know-about-design-systems-54b109851969",
+  "https://medium.com/thinking-design/what-is-a-design-language-really-cd1ef87be793",
+  "https://medium.com/eightshapes-llc/team-models-for-scaling-a-design-system-2cf9d03be6a0",
+  "https://blog.bitsrc.io/pnpm-javascript-package-manager-4b5abd59dc9",
+  "https://medium.com/devjavu/a-beginners-guide-to-web-deployment-b4ce704fe097",
+  "https://medium.com/@fra.bernhardt/automate-your-documentation-with-claude-code-github-actions-a-step-by-step-guide-2be2d315ed45",
+  "https://medium.com/@richardhightower/agent-skills-the-universal-standard-transforming-how-ai-agents-work-fc7397406e2e",
+  "https://uxplanet.org/how-to-use-behavioral-science-to-influence-user-behavior-in-design-581dc0805f7c",
+  "https://medium.com/design-bootcamp/the-art-of-cheating-in-ux-design-enhancing-user-experience-with-creative-shortcuts-f4942ae8cbad",
+  "https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812",
+  "https://medium.com/@jgruver/designing-for-behavioral-change-a-new-approach-in-ux-ui-design-59f9fb0086d1",
+  "https://uxplanet.org/ux-practices-8-handy-tips-on-cta-button-design-682fdb9c65bc",
+  "https://medium.com/@sumeetrana849/ux-case-study-improving-goal-tracking-with-intuitive-design-and-collaborative-features-9da9759bf7eb",
+  "https://uxdesign.cc/social-proof-in-ux-an-ancestral-habit-demoted-to-dark-pattern-31d6c99e059a",
+  "https://uxdesign.cc/reducing-cognitive-overload-designing-for-human-cognition-350f07cff9c4",
+  "https://uxdesign.cc/rethinking-personas-empathy-and-inclusion-in-ux-design-37145d2ee807",
+  "https://medium.com/@evamiller091/the-impact-of-choice-overload-in-ux-f5defb6cee5d",
+  "https://medium.com/design-kisk/measuring-ux-a-brief-introduction-to-attitudinal-metrics-1b88772be59a"
+ ]
+}

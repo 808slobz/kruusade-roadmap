@@ -1,0 +1,805 @@
+{
+ "generated": "2026-12-18",
+ "nodes": {
+  "djwnJq9Y_Hx1Ynw01wr_u": {
+   "label": "Breakpoints",
+   "note": "Tracks/Web Design/Breakpoints.md",
+   "resources": [
+    {
+     "type": "official",
+     "title": "Using media queries (MDN)",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Media queries (web.dev Learn Design)",
+     "url": "https://web.dev/learn/design/media-queries",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Responsive design (MDN)",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Learn CSS Media Query In 7 Minutes",
+     "url": "https://www.youtube.com/watch?v=yU7jJ3NbPdA",
+     "provider": "Web Dev Simplified",
+     "videoId": "yU7jJ3NbPdA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/yU7jJ3NbPdA",
+     "length": "7:11",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "s6oqvHgwK4Cwyx-JENBbY": {
+   "label": "Buttons",
+   "note": "Tracks/Web Design/Buttons.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Button states communicate interaction (NN/g)",
+     "url": "https://www.nngroup.com/articles/button-states-communicate-interaction/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Buttons (Material Design 3)",
+     "url": "https://m3.material.io/components/buttons/overview",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "A quick guide for designing better buttons (Smashing)",
+     "url": "https://www.smashingmagazine.com/2016/11/a-quick-guide-for-designing-better-buttons/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Are you making those 5 button design mistakes?",
+     "url": "https://www.youtube.com/watch?v=u8HU5THZdQQ",
+     "provider": "Malewicz",
+     "videoId": "u8HU5THZdQQ",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/u8HU5THZdQQ",
+     "length": "8:47",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "IjqH_Ev2fDWG0QDQ9c9eN": {
+   "label": "Clear the Page of Distractions",
+   "note": "Tracks/Web Design/Clear the Page of Distractions.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Aesthetic and minimalist design (NN/g)",
+     "url": "https://www.nngroup.com/articles/aesthetic-minimalist-design/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Hick's law (Laws of UX)",
+     "url": "https://lawsofux.com/hicks-law/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Cognitive load (Laws of UX)",
+     "url": "https://lawsofux.com/cognitive-load/",
+     "frameable": false,
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "yLLAUGbGUHBTEDkZNK0fm": {
+   "label": "Cards",
+   "note": "Tracks/Web Design/Cards.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Cards: UI-component definition (NN/g)",
+     "url": "https://www.nngroup.com/articles/cards-component/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Cards (Material Design 3)",
+     "url": "https://m3.material.io/components/cards/overview",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "tool",
+     "title": "Card examples (The Component Gallery)",
+     "url": "https://component.gallery/components/card/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Designing UI Cards That Don't Suck",
+     "url": "https://www.youtube.com/watch?v=EN_jC26B9rg",
+     "provider": "DesignCourse",
+     "videoId": "EN_jC26B9rg",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/EN_jC26B9rg",
+     "length": "10:12",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "2prUeRYbSJTYjo2quJIKs": {
+   "label": "Color",
+   "note": "Tracks/Web Design/Color.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Color in UI design: a practical framework (Learn UI Design)",
+     "url": "https://www.learnui.design/blog/color-in-ui-design-a-practical-framework.html",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Color system (Material Design 3)",
+     "url": "https://m3.material.io/styles/color/system/overview",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "tool",
+     "title": "Realtime Colors",
+     "url": "https://www.realtimecolors.com/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "The Easy Way to Pick UI Colors",
+     "url": "https://www.youtube.com/watch?v=vvPklRN0Tco",
+     "provider": "Sajid",
+     "videoId": "vvPklRN0Tco",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/vvPklRN0Tco",
+     "length": "9:37",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "VeLiPzbGr22_Mh_8T2Gnf": {
+   "label": "Component Catalog",
+   "note": "Tracks/Web Design/Component Catalog.md",
+   "resources": [
+    {
+     "type": "tool",
+     "title": "The Component Gallery",
+     "url": "https://component.gallery/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Why Storybook (Storybook docs)",
+     "url": "https://storybook.js.org/docs/get-started/why-storybook",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "book",
+     "title": "Atomic Design, ch. 4: Pattern Lab (Brad Frost)",
+     "url": "https://atomicdesign.bradfrost.com/chapter-4/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Swap style and component libraries",
+     "url": "https://www.youtube.com/watch?v=GQ2jztKpxLk",
+     "provider": "Figma",
+     "videoId": "GQ2jztKpxLk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/GQ2jztKpxLk",
+     "length": "2:48",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "kxUnqpydDwB73IwrCPZM0": {
+   "label": "Dark Mode",
+   "note": "Tracks/Web Design/Dark Mode.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Dark mode vs. light mode (NN/g)",
+     "url": "https://www.nngroup.com/articles/dark-mode/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "prefers-color-scheme: hello darkness (web.dev)",
+     "url": "https://web.dev/articles/prefers-color-scheme",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "prefers-color-scheme (MDN)",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Dark Mode UI Course 1",
+     "url": "https://www.youtube.com/watch?v=CZqcnxLd978",
+     "provider": "Malewicz",
+     "videoId": "CZqcnxLd978",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/CZqcnxLd978",
+     "length": "5:22",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "aak3227IDDJMh0MquQX6m": {
+   "label": "Icons",
+   "note": "Tracks/Web Design/Icons.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Icon usability (NN/g)",
+     "url": "https://www.nngroup.com/articles/icon-usability/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Icons (Material Design 3)",
+     "url": "https://m3.material.io/styles/icons/overview",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "tool",
+     "title": "Lucide (free open-source icons)",
+     "url": "https://lucide.dev/",
+     "frameable": true,
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "1RJrMVJf_3clM7E5OML-f": {
+   "label": "Design Principles",
+   "note": "Tracks/Web Design/Design Principles.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "10 usability heuristics (NN/g)",
+     "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Laws of UX",
+     "url": "https://lawsofux.com/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Design principles collection (principles.design)",
+     "url": "https://principles.design/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Government design principles (GOV.UK)",
+     "url": "https://www.gov.uk/guidance/government-design-principles",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Heuristic Evaluation of User Interfaces",
+     "url": "https://www.youtube.com/watch?v=6Bw0n6Jvwxk",
+     "provider": "NNgroup",
+     "videoId": "6Bw0n6Jvwxk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/6Bw0n6Jvwxk",
+     "length": "3:14",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "8f2V-rM7soorTTvNo5Vcx": {
+   "label": "Grid",
+   "note": "Tracks/Web Design/Grid.md",
+   "resources": [
+    {
+     "type": "official",
+     "title": "CSS grid layout (MDN)",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "course",
+     "title": "Grid (web.dev Learn CSS)",
+     "url": "https://web.dev/learn/css/grid",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "The 8-point grid (spec.fm)",
+     "url": "https://spec.fm/specifics/8-pt-grid",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Grid Layouts for Web Designers (Figma Tutorial)",
+     "url": "https://www.youtube.com/watch?v=HcQ6Hd7y-ew",
+     "provider": "Flux Academy",
+     "videoId": "HcQ6Hd7y-ew",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/HcQ6Hd7y-ew",
+     "length": "19:24",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "QNJ-LxfYtR8lbnmuy2Qm9": {
+   "label": "In general, keep it short and simple",
+   "note": "Tracks/Web Design/In general, keep it short and simple.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "How users read on the web (NN/g)",
+     "url": "https://www.nngroup.com/articles/how-users-read-on-the-web/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Writing for GOV.UK",
+     "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/tone-of-voice/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Occam's razor (Laws of UX)",
+     "url": "https://lawsofux.com/occams-razor/",
+     "frameable": false,
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "ahhffBkmd-feroleBrhJm": {
+   "label": "Make UI Professional and Beautiful",
+   "note": "Tracks/Web Design/Make UI Professional and Beautiful.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "7 rules for creating gorgeous UI, part 1 (Learn UI Design)",
+     "url": "https://www.learnui.design/blog/7-rules-for-creating-gorgeous-ui-part-1.html",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "7 rules for creating gorgeous UI, part 2 (Learn UI Design)",
+     "url": "https://www.learnui.design/blog/7-rules-for-creating-gorgeous-ui-part-2.html",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "The aesthetic-usability effect (NN/g)",
+     "url": "https://www.nngroup.com/articles/aesthetic-usability-effect/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "4 Foundational UI Design Principles | C.R.A.P.",
+     "url": "https://www.youtube.com/watch?v=uwNClNmekGU",
+     "provider": "Jesse Showalter",
+     "videoId": "uwNClNmekGU",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/uwNClNmekGU",
+     "length": "9:16",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "bD-DjUbAA6l2eK1R9ITcK": {
+   "label": "Microcopy Guidelines",
+   "note": "Tracks/Web Design/Microcopy Guidelines.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Error-message guidelines (NN/g)",
+     "url": "https://www.nngroup.com/articles/error-message-guidelines/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Mailchimp content style guide",
+     "url": "https://styleguide.mailchimp.com/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Writing for user interfaces (GOV.UK)",
+     "url": "https://www.gov.uk/service-manual/design/writing-for-user-interfaces",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "The 3 Sizes of UX Copy",
+     "url": "https://www.youtube.com/watch?v=MBrngFrbEAs",
+     "provider": "NNgroup",
+     "videoId": "MBrngFrbEAs",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/MBrngFrbEAs",
+     "length": "5:02",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "vAu2c45c7DgoRydHR2tvD": {
+   "label": "Make it easy to understand and complete",
+   "note": "Tracks/Web Design/Make it easy to understand and complete.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Web form design guidelines (NN/g)",
+     "url": "https://www.nngroup.com/articles/web-form-design/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Question pages pattern (GOV.UK Design System)",
+     "url": "https://design-system.service.gov.uk/patterns/question-pages/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Goal-gradient effect (Laws of UX)",
+     "url": "https://lawsofux.com/goal-gradient-effect/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "UI/UX Form Design DO's and DON'Ts! Review",
+     "url": "https://www.youtube.com/watch?v=I5Vz2pl8pPI",
+     "provider": "DesignCourse",
+     "videoId": "I5Vz2pl8pPI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/I5Vz2pl8pPI",
+     "length": "11:15",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "NKm-gXbt5Y7dDwKVkPHjX": {
+   "label": "Performing a Visual Audit",
+   "note": "Tracks/Web Design/Performing a Visual Audit.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Interface inventory (Brad Frost)",
+     "url": "https://bradfrost.com/blog/post/interface-inventory/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "book",
+     "title": "Atomic Design, ch. 4: the interface inventory (Brad Frost)",
+     "url": "https://atomicdesign.bradfrost.com/chapter-4/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "tool",
+     "title": "Design System Checklist",
+     "url": "https://www.designsystemchecklist.com/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Quickly fix your app design - UI Audit 11",
+     "url": "https://www.youtube.com/watch?v=H4aDr7uEpU0",
+     "provider": "Malewicz",
+     "videoId": "H4aDr7uEpU0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/H4aDr7uEpU0",
+     "length": "9:34",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "hDj3HaYAM7K1UJmP_T52n": {
+   "label": "Make it Clear, Where to Act",
+   "note": "Tracks/Web Design/Make it Clear, Where to Act.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Beyond blue links: making clickable elements recognizable (NN/g)",
+     "url": "https://www.nngroup.com/articles/clickable-elements/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Flat UI elements attract less attention (NN/g)",
+     "url": "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Fitts's law (Laws of UX)",
+     "url": "https://lawsofux.com/fittss-law/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Affordances in UX: The Promise Inside a Button | Good Night, UX 🌙",
+     "url": "https://www.youtube.com/watch?v=uVCCrvHvW6M",
+     "provider": "Sajid Ali",
+     "videoId": "uVCCrvHvW6M",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/uVCCrvHvW6M",
+     "length": "4:26",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "__Pv19gRr2SFknVnfm0Mr": {
+   "label": "Functional Colors",
+   "note": "Tracks/Web Design/Functional Colors.md",
+   "resources": [
+    {
+     "type": "official",
+     "title": "Color roles (Material Design 3)",
+     "url": "https://m3.material.io/styles/color/roles",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Colour (GOV.UK Design System)",
+     "url": "https://design-system.service.gov.uk/styles/colour/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Color (IBM Carbon)",
+     "url": "https://www.carbondesignsystem.com/building-blocks/foundations/color/overview",
+     "frameable": true,
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "5LCMzBnnS206t5EtgaUx8": {
+   "label": "Forms",
+   "note": "Tracks/Web Design/Forms.md",
+   "resources": [
+    {
+     "type": "course",
+     "title": "Learn Forms (web.dev)",
+     "url": "https://web.dev/learn/forms",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Web form design guidelines (NN/g)",
+     "url": "https://www.nngroup.com/articles/web-form-design/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Web forms (MDN)",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "UI/UX Form Design DO's and DON'Ts! Review",
+     "url": "https://www.youtube.com/watch?v=I5Vz2pl8pPI",
+     "provider": "DesignCourse",
+     "videoId": "I5Vz2pl8pPI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/I5Vz2pl8pPI",
+     "length": "11:15",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "L2NHddsv5RGR_BW0I3f4T": {
+   "label": "Readability",
+   "note": "Tracks/Web Design/Readability.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Line length (Practical Typography)",
+     "url": "https://practicaltypography.com/line-length.html",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Legibility, readability and comprehension (NN/g)",
+     "url": "https://www.nngroup.com/articles/legibility-readability-comprehension/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Typefaces and fonts (WebAIM)",
+     "url": "https://webaim.org/techniques/fonts/",
+     "frameable": true,
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "fnlVIgsmyxj2UVCCjM-8g": {
+   "label": "Tone of Voice",
+   "note": "Tracks/Web Design/Tone of Voice.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "The four dimensions of tone of voice (NN/g)",
+     "url": "https://www.nngroup.com/articles/tone-of-voice-dimensions/",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Voice and tone (Mailchimp)",
+     "url": "https://styleguide.mailchimp.com/voice-and-tone/",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Voice and tone (Atlassian Design)",
+     "url": "https://atlassian.design/content/voice-and-tone-principles",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "The Four Dimensions of Tone of Voice in UX Writing",
+     "url": "https://www.youtube.com/watch?v=0ar4DezKKGI",
+     "provider": "NNgroup",
+     "videoId": "0ar4DezKKGI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/0ar4DezKKGI",
+     "length": "3:01",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "GtLYBPJjdZwG0qgA7erk7": {
+   "label": "Spaces",
+   "note": "Tracks/Web Design/Spaces.md",
+   "resources": [
+    {
+     "type": "official",
+     "title": "Spacing (Atlassian Design)",
+     "url": "https://atlassian.design/foundations/spacing",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Spacing (Material Design 3)",
+     "url": "https://m3.material.io/foundations/layout/grids-spacing/spacing",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "The 8-point grid (spec.fm)",
+     "url": "https://spec.fm/specifics/8-pt-grid",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "Master Spacing in UI Design 💪",
+     "url": "https://www.youtube.com/watch?v=cf95Z7Ngg8k",
+     "provider": "Jesse Showalter",
+     "videoId": "cf95Z7Ngg8k",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/cf95Z7Ngg8k",
+     "length": "10:23",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  },
+  "ODQ8zrHc2rsc8PN-APKvz": {
+   "label": "Typography",
+   "note": "Tracks/Web Design/Typography.md",
+   "resources": [
+    {
+     "type": "article",
+     "title": "Typography in ten minutes (Practical Typography)",
+     "url": "https://practicaltypography.com/typography-in-ten-minutes.html",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Typography (web.dev Learn Design)",
+     "url": "https://web.dev/learn/design/typography",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "official",
+     "title": "Typography (Material Design 3)",
+     "url": "https://m3.material.io/styles/typography/overview",
+     "frameable": true,
+     "status": "ok"
+    },
+    {
+     "type": "article",
+     "title": "Google Fonts Knowledge",
+     "url": "https://fonts.google.com/knowledge",
+     "frameable": false,
+     "status": "ok"
+    },
+    {
+     "type": "video",
+     "title": "The 80% of UI Design - Typography",
+     "url": "https://www.youtube.com/watch?v=9-oefwZ6Z74",
+     "provider": "Sajid",
+     "videoId": "9-oefwZ6Z74",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/9-oefwZ6Z74",
+     "length": "12:24",
+     "status": "ok"
+    }
+   ],
+   "checked": "2026-12-18"
+  }
+ }
+}

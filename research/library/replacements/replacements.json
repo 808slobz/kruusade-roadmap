@@ -1,0 +1,1964 @@
+{
+  "generated": "2026-12-18T22:01:44",
+  "method": "requests w/ Chrome UA; Medium-family pages blocked by Cloudflare so paywall status checked via Wayback raw snapshots for 'Member-only story'; every replacement fetched (final URL after redirects, HTTP 200, matching page title).",
+  "counts": {
+    "dead": 5,
+    "unreachable": 5,
+    "paid": 2,
+    "ok-keep": 40,
+    "uncertain-paywall": 20,
+    "paywalled": 11
+  },
+  "items": [
+    {
+      "oldUrl": "https://ai.meta.com/tools/faiss/",
+      "reason": "dead",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "JurLbOO1Z8r6C3yUqRNwf",
+          "label": "FAISS"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "FAISS",
+          "file": "vault\\Tracks\\AI Engineer\\FAISS.md"
+        }
+      ],
+      "replacement": {
+        "title": "Faiss documentation (official)",
+        "url": "https://faiss.ai/",
+        "type": "official",
+        "provider": "Meta / Faiss",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Welcome to Faiss Documentation  Faiss  documentation"
+      },
+      "note": "audit status: http-400, cost: free"
+    },
+    {
+      "oldUrl": "https://www.aporia.com/learn/understanding-the-role-of-embeddings-in-rag-llms/",
+      "reason": "unreachable",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "grTcbzT7jKk_sIUwOTZTD",
+          "label": "Embedding"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Embedding",
+          "file": "vault\\Tracks\\AI Engineer\\Embedding.md"
+        }
+      ],
+      "replacement": {
+        "title": "What are Vector Embeddings",
+        "url": "https://www.pinecone.io/learn/vector-embeddings/",
+        "type": "article",
+        "provider": "Pinecone",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "What are Vector Embeddings | Pinecone"
+      },
+      "note": "audit status: ssl-error, cost: free"
+    },
+    {
+      "oldUrl": "https://www.oreilly.com/library/view/software-architecture-patterns/9781491971437/",
+      "reason": "paid",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "tHiUpG9LN35E5RaHddMv5",
+          "label": "Architectural Patterns"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Architectural Patterns",
+          "file": "vault\\Tracks\\Backend\\Architectural Patterns.md"
+        }
+      ],
+      "replacement": {
+        "title": "Architecture styles",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/",
+        "type": "official",
+        "provider": "Microsoft Learn",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Architecture Styles - Azure Architecture Center | Microsoft Learn"
+      },
+      "note": "audit status: blocked-bot, cost: paid; O'Reilly library requires a subscription."
+    },
+    {
+      "oldUrl": "https://www.akana.com/blog/what-is-jwt",
+      "reason": "unreachable",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "UxS_mzVUjLigEwKrXnEeB",
+          "label": "JWT"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "JWT",
+          "file": "vault\\Tracks\\Backend\\JWT.md"
+        }
+      ],
+      "replacement": {
+        "title": "Introduction to JSON Web Tokens",
+        "url": "https://www.jwt.io/introduction",
+        "type": "official",
+        "provider": "jwt.io (Auth0)",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "JSON Web Token Introduction - jwt.io"
+      },
+      "note": "audit status: ssl-error, cost: free"
+    },
+    {
+      "oldUrl": "https://codeinstitute.net/global/blog/internal-css/",
+      "reason": "unreachable",
+      "where": [
+        {
+          "slug": "css",
+          "topicId": "gARjh5W-R_93_WeS8xxwe",
+          "label": "Internal CSS"
+        }
+      ],
+      "replacement": {
+        "title": "How To Add CSS (internal style sheets)",
+        "url": "https://www.w3schools.com/css/css_howto.asp",
+        "type": "article",
+        "provider": "W3Schools",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "How to add CSS"
+      },
+      "note": "audit status: unreachable, cost: free"
+    },
+    {
+      "oldUrl": "https://www.youtube.com/c/TailwindLabs/videos",
+      "reason": "dead",
+      "where": [
+        {
+          "slug": "frontend",
+          "topicId": "eghnfG4p7i-EDWfp3CQXC",
+          "label": "Tailwind"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Tailwind",
+          "file": "vault\\Tracks\\Frontend\\Tailwind.md"
+        }
+      ],
+      "replacement": {
+        "title": "Tailwind Labs YouTube channel",
+        "url": "https://www.youtube.com/@TailwindLabs/videos",
+        "type": "video",
+        "provider": "YouTube / Tailwind Labs",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Tailwind Labs - YouTube"
+      },
+      "note": "audit status: dead, cost: free; /c/ URL dead, channel now at @TailwindLabs (verified 200)."
+    },
+    {
+      "oldUrl": "https://blog.logrocket.com/tanstack-start-overview/",
+      "reason": "dead",
+      "where": [
+        {
+          "slug": "frontend",
+          "topicId": "f9zlP6lGhfe6HBHVYiySu",
+          "label": "Tanstack Start"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Tanstack Start",
+          "file": "vault\\Tracks\\Frontend\\Tanstack Start.md"
+        }
+      ],
+      "replacement": {
+        "title": "TanStack Start Overview",
+        "url": "https://tanstack.com/start/latest/docs/framework/react/overview",
+        "type": "official",
+        "provider": "TanStack",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "TanStack Start Overview | TanStack Start React Docs"
+      },
+      "note": "audit status: dead, cost: free"
+    },
+    {
+      "oldUrl": "https://www.measured.com/faq/whats-the-difference-between-a-b-testing-and-incrementality-testing/",
+      "reason": "unreachable",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "Q4xBz9f3yyZi2F_aZ5ixL",
+          "label": "Incremental A/B Testing"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Incremental AB Testing",
+          "file": "vault\\Tracks\\Web Design\\Incremental AB Testing.md"
+        }
+      ],
+      "replacement": {
+        "title": "What is incrementality?",
+        "url": "https://www.adjust.com/glossary/incrementality/",
+        "type": "article",
+        "provider": "Adjust",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "What does incrementality mean in marketing? | Adjust"
+      },
+      "note": "audit status: unreachable, cost: free"
+    },
+    {
+      "oldUrl": "https://www.sophos.com/en-us/cybersecurity-explained/what-is-server-hardening",
+      "reason": "unreachable",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "TZ0BWOENPv6pQm8qYB8Ow",
+          "label": "Server Security"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Server Security",
+          "file": "vault\\Tracks\\Backend\\Server Security.md"
+        }
+      ],
+      "replacement": {
+        "title": "7 Security Measures to Protect Your Servers",
+        "url": "https://www.digitalocean.com/community/tutorials/recommended-security-measures-to-protect-your-servers",
+        "type": "article",
+        "provider": "DigitalOcean",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Recommended Security Measures to Protect Your Servers | DigitalOcean"
+      },
+      "note": "audit status: unreachable, cost: free"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/machine-learning-vs-ai-engineer-no-confusing-jargon/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "jSZ1LhPdhlkW-9QJhIvFs",
+          "label": "AI Engineer vs ML Engineer"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "AI Engineer vs ML Engineer",
+          "file": "vault\\Tracks\\AI Engineer\\AI Engineer vs ML Engineer.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Machine Learning vs AI Engineer: What Are the Differences? | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/i-transitioned-from-data-science-to-ai-engineering-heres-everything-you-need-to-know/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "GN6SnI7RXIeW8JeD-qORW",
+          "label": "What is an AI Engineer?"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "What is an AI Engineer",
+          "file": "vault\\Tracks\\AI Engineer\\What is an AI Engineer.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: I Transitioned from Data Science to AI Engineering: Here’s Everything You Need to Know | T"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/rag-explained-understanding-embeddings-similarity-and-retrieval/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "IX1BJWGwGmB4L063g0Frf",
+          "label": "RAGs"
+        },
+        {
+          "slug": "ai-engineer",
+          "topicId": "lVhWhZGR558O-ljHobxIi",
+          "label": "What are RAGs?"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "RAGs",
+          "file": "vault\\Tracks\\AI Engineer\\RAGs.md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "What are RAGs",
+          "file": "vault\\Tracks\\AI Engineer\\What are RAGs.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: RAG Explained: Understanding Embeddings, Similarity, and Retrieval | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/new-to-llms-start-here/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "wf2BSyUekr1S1q6l8kyq6",
+          "label": "Large Language Model (LLM)"
+        },
+        {
+          "slug": "ai-engineer",
+          "topicId": "zdeuA4GbdBl2DwKgiOA4G",
+          "label": "How LLMs Work"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "How LLMs Work",
+          "file": "vault\\Tracks\\AI Engineer\\How LLMs Work.md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Large Language Model (LLM)",
+          "file": "vault\\Tracks\\AI Engineer\\Large Language Model (LLM).md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "How LLMs work",
+          "file": "vault\\Tracks\\Backend\\How LLMs work.md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "How LLMs work",
+          "file": "vault\\Tracks\\Frontend\\How LLMs work.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: New to LLMs? Start Here | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/advanced-prompt-engineering-for-data-science-projects/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "VjXmSCdzi2ACv-W85Sy9D",
+          "label": "Prompt Engineering"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Prompt Engineering (How LLMs Work)",
+          "file": "vault\\Tracks\\AI Engineer\\Prompt Engineering (How LLMs Work).md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Advanced Prompt Engineering for Data Science Projects | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/stop-worrying-about-agi-the-immediate-danger-is-reduced-general-intelligence-rgi/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "5QdihE1lLpMc3DFrGy46M",
+          "label": "AI vs AGI"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "AI vs AGI",
+          "file": "vault\\Tracks\\AI Engineer\\AI vs AGI.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Stop Worrying about AGI: The Immediate Danger is Reduced General Intelligence (RGI) | Towa"
+    },
+    {
+      "oldUrl": "https://medium.com/geekculture/what-does-cohere-do-cdadf6d70435",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "a7qsvoauFe5u953I699ps",
+          "label": "Cohere"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Cohere (Choosing the Right Model)",
+          "file": "vault\\Tracks\\AI Engineer\\Cohere (Choosing the Right Model).md"
+        }
+      ],
+      "replacement": {
+        "title": "The Cohere Platform",
+        "url": "https://docs.cohere.com/docs/the-cohere-platform",
+        "type": "official",
+        "provider": "Cohere Docs",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "An Overview of The Cohere Platform | Cohere"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20230125112003 too old/inconclusive; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/@8926581/understanding-top-k-and-top-p-in-prompt-engineering-00a3b93dcd40",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "qzvp6YxWDiGakA2mtspfh",
+          "label": "Top-K"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Top-K",
+          "file": "vault\\Tracks\\AI Engineer\\Top-K.md"
+        }
+      ],
+      "replacement": {
+        "title": "How to generate text: decoding methods (Top-K & Top-p)",
+        "url": "https://huggingface.co/blog/how-to-generate",
+        "type": "article",
+        "provider": "Hugging Face",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "How to generate text: using different decoding methods for language generation with Transf"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/mastering-language-models-32e1d891511a/#a476",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "qzvp6YxWDiGakA2mtspfh",
+          "label": "Top-K"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Top-K",
+          "file": "vault\\Tracks\\AI Engineer\\Top-K.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Mastering Language Models | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/how-ai-agents-become-a-tool-for-attackers-and-how-to-stop-it/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "cUyLT6ctYQ1pgmodCKREq",
+          "label": "Prompt Injection Attacks"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Prompt Injection Attacks",
+          "file": "vault\\Tracks\\AI Engineer\\Prompt Injection Attacks.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Securing LLM Agents Against Prompt Injection and Data Leaks"
+    },
+    {
+      "oldUrl": "https://medium.com/@nmurugs/effective-prompt-engineering-a-comprehensive-guide-803160c571ed",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "qmx6OHqx4_0JXVIv8dASp",
+          "label": "Robust prompt engineering"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Robust prompt engineering",
+          "file": "vault\\Tracks\\AI Engineer\\Robust prompt engineering.md"
+        }
+      ],
+      "replacement": {
+        "title": "Prompt Engineering Guide",
+        "url": "https://www.promptingguide.ai/",
+        "type": "article",
+        "provider": "DAIR.AI",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Prompt Engineering Guide | Prompt Engineering Guide<!-- -->"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/the-hidden-security-risks-of-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "8ndKHDJgL_gYwaXC7XMer",
+          "label": "AI Safety and Ethics"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "AI Safety and Ethics",
+          "file": "vault\\Tracks\\AI Engineer\\AI Safety and Ethics.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: The Hidden Security Risks of LLMs | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://medium.com/around-the-prompt/everything-you-need-to-know-about-the-gemini-api-as-a-developer-in-less-than-5-minutes-5e75343ccff9",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "TsG_I7FL-cOCSw8gvZH3r",
+          "label": "Google Gemini APi"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Google Gemini APi",
+          "file": "vault\\Tracks\\AI Engineer\\Google Gemini APi.md"
+        }
+      ],
+      "replacement": {
+        "title": "Gemini API quickstart",
+        "url": "https://aistudio.google.com/docs/get-started",
+        "type": "official",
+        "provider": "Google AI for Developers",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Getting started - Gemini API | Google AI Studio"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20261024004627 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/boosting-your-anomaly-detection-with-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "AglWJ7gb9rTT2rMkstxtk",
+          "label": "Anomaly Detection"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Anomaly Detection",
+          "file": "vault\\Tracks\\AI Engineer\\Anomaly Detection.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Boosting Your Anomaly Detection With LLMs | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/when-not-to-use-vector-db/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "WcjX6p-V-Rdd77EL8Ega9",
+          "label": "Purpose and Functionality"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Purpose and Functionality",
+          "file": "vault\\Tracks\\AI Engineer\\Purpose and Functionality.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: When (Not) to Use Vector DB | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/how-to-train-a-chatbot-using-rag-and-custom-data/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "GCn4LGNEtPI0NWYAZCRE-",
+          "label": "RAG Usecases"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "RAG Usecases",
+          "file": "vault\\Tracks\\AI Engineer\\RAG Usecases.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: How to Train a Chatbot Using RAG and Custom Data | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/how-to-implement-graph-rag-using-knowledge-graphs-and-vector-databases-60bb69a22759",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "zZA1FBhf1y4kCoUZ-hM4H",
+          "label": "Vector Database"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Vector Database",
+          "file": "vault\\Tracks\\AI Engineer\\Vector Database.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: How to Implement Graph RAG Using Knowledge Graphs and Vector Databases | Towards Data Scie"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/how-to-design-my-first-ai-agent/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "4_ap0rD9Gl6Ep_4jMfPpG",
+          "label": "AI Agents"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "AI Agents",
+          "file": "vault\\Tracks\\AI Engineer\\AI Agents.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: How to Design My First AI Agent | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/rag-vs-finetuning-which-is-the-best-tool-to-boost-your-llm-application-94654b1eaba7",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "qlBEXrbV88e_wAGRwO9hW",
+          "label": "RAG vs Fine-tuning"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "RAG vs Fine-tuning",
+          "file": "vault\\Tracks\\AI Engineer\\RAG vs Fine-tuning.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: RAG vs Finetuning - Which Is the Best Tool to Boost Your LLM Application? | Towards Data S"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/how-to-build-effective-ai-agents-to-process-millions-of-requests/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "778HsQzTuJ_3c9OSn5DmH",
+          "label": "Agents Usecases"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Agents Usecases",
+          "file": "vault\\Tracks\\AI Engineer\\Agents Usecases.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: How to Build Effective AI Agents to Process Millions of Requests | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://medium.com/@zilliz_learn/from-text-to-speech-a-deep-dive-into-tts-technologies-18ea409f20e8",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "GCERpLz5BcRtWPpv-asUz",
+          "label": "Text-to-Speech"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Text-to-Speech",
+          "file": "vault\\Tracks\\AI Engineer\\Text-to-Speech.md"
+        }
+      ],
+      "replacement": {
+        "title": "Text-to-Speech task guide",
+        "url": "https://huggingface.co/tasks/text-to-speech",
+        "type": "official",
+        "provider": "Hugging Face",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "What is Text-to-Speech? - Hugging Face"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20261014053145 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/tag/mcp/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "AeHkNU-uJ_gBdo5-xdpEu",
+          "label": "Model Context Protocol (MCP)"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Model Context Protocol (MCP)",
+          "file": "vault\\Tracks\\AI Engineer\\Model Context Protocol (MCP).md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: mcp | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/how-i-fine-tuned-granite-vision-2b-to-beat-a-90b-model-insights-and-lessons-learned/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "zTvsCNS3ucsZmvy1tHyeI",
+          "label": "Fine-tuning"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Fine-tuning",
+          "file": "vault\\Tracks\\AI Engineer\\Fine-tuning.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: How I Fine-Tuned Granite-Vision 2B to Beat a 90B Model — Insights and Lessons Learned | To"
+    },
+    {
+      "oldUrl": "https://medium.com/@the_manoj_desai/beyond-basics-contextual-role-prompting-that-actually-works-bd75a0c5086b",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "N3TzWYxU0jgv1l99Ts58n",
+          "label": "Role & Behavior"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Role & Behavior",
+          "file": "vault\\Tracks\\AI Engineer\\Role & Behavior.md"
+        }
+      ],
+      "replacement": null,
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20250417164746 reads freely (no 'Member-only story'). Re-check occasionally: authors can paywall later."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/generating-structured-outputs-from-llms/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "zqhmLzHsmDlrTFVHzhq6-",
+          "label": "Structured Output"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Structured Output",
+          "file": "vault\\Tracks\\AI Engineer\\Structured Output.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Generating Structured Outputs from LLMs | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://medium.com/@vasanthancomrads/streaming-vs-non-streaming-llm-responses-db297ba5467e",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "MUDBYjR7uCUZQ-kQxi2K_",
+          "label": "Streaming Responses"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Streaming Responses",
+          "file": "vault\\Tracks\\AI Engineer\\Streaming Responses.md"
+        }
+      ],
+      "replacement": {
+        "title": "Streaming API responses",
+        "url": "https://developers.openai.com/api/docs/guides/streaming-responses",
+        "type": "official",
+        "provider": "OpenAI",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Streaming API responses | OpenAI API"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/beyond-prompting-the-power-of-context-engineering/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "ozrR8IvjNFbHd44kZrExX",
+          "label": "Prompt Engineering"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Prompt Engineering",
+          "file": "vault\\Tracks\\AI Engineer\\Prompt Engineering.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Beyond Prompting: The Power of Context Engineering | Towards Data Science"
+    },
+    {
+      "oldUrl": "http://towardsdatascience.com/recap-of-all-types-of-llm-agents/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "2X0NDcq2ojBJ0RxY_U6bl",
+          "label": "Type of Models"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Type of Models",
+          "file": "vault\\Tracks\\AI Engineer\\Type of Models.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Recap of all types of LLM Agents | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/agentic-ai-103-building-multi-agent-teams/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "kG1bkF2oY21CJOm9zhdpn",
+          "label": "Multi-agents"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Multi-agents",
+          "file": "vault\\Tracks\\AI Engineer\\Multi-agents.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Agentic AI 103: Building Multi-Agent Teams | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/beyond-rag/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "LnQ2AatMWpExUHcZhDIPd",
+          "label": " RAG & Dynamic Filters"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "RAG & Dynamic Filters",
+          "file": "vault\\Tracks\\AI Engineer\\RAG & Dynamic Filters.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Is RAG Dead? The Rise of Context Engineering and Semantic Layers for Agentic AI | Towards "
+    },
+    {
+      "oldUrl": "https://medium.com/@khanzzirfan/context-engineering-for-ai-agents-the-complete-guide-5047f84595c7",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "x0G0WD8MUflucdBqf2j5k",
+          "label": "Context Sources"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Context Sources",
+          "file": "vault\\Tracks\\AI Engineer\\Context Sources.md"
+        }
+      ],
+      "replacement": {
+        "title": "Effective context engineering for AI agents",
+        "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "type": "article",
+        "provider": "Anthropic",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Effective context engineering for AI agents \\ Anthropic"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/coding-agents-dont-need-bigger-context-windows-they-need-a-context-compiler/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "SF07y6d-JcE1-pzXeBOU7",
+          "label": "Context Window"
+        },
+        {
+          "slug": "ai-engineer",
+          "topicId": "mfiiWDVZEeUGFa6KKUGLB",
+          "label": "Context Failure Modes"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Context Failure Modes",
+          "file": "vault\\Tracks\\AI Engineer\\Context Failure Modes.md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Context Window",
+          "file": "vault\\Tracks\\AI Engineer\\Context Window.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: Coding Agents Don’t Need Bigger Context Windows — They Need a Context Compiler | Towards D"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/mcp-explained-how-modern-ai-agents-connect-to-the-real-world/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "jpSel6gPj1d0EhH73Knm7",
+          "label": "MCP"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "MCP",
+          "file": "vault\\Tracks\\AI Engineer\\MCP.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: MCP Explained: How Modern AI Agents Connect to the Real World | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/how-to-build-a-context-layer-and-a-company-brain/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "5b2-GXozMVOqZF1Ga-HE8",
+          "label": "What is a Context Layer?"
+        },
+        {
+          "slug": "ai-engineer",
+          "topicId": "xTqTaiKLo6EE_4JVFdjEt",
+          "label": "modus"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "modus",
+          "file": "vault\\Tracks\\AI Engineer\\modus.md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "What is a Context Layer",
+          "file": "vault\\Tracks\\AI Engineer\\What is a Context Layer.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: How to Build a Context Layer and a Company Brain | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/the-enterprise-context-layer-a-practitioners-guide-to-6-advanced-architectural-patterns/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "5b2-GXozMVOqZF1Ga-HE8",
+          "label": "What is a Context Layer?"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "What is a Context Layer",
+          "file": "vault\\Tracks\\AI Engineer\\What is a Context Layer.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: The Enterprise Context Layer: A Practitioner&#x27;s Guide to 6 Advanced Architectural Patt"
+    },
+    {
+      "oldUrl": "https://medium.com/@koganti.saichandana14/state-memory-and-context-in-agents-how-ai-keeps-track-of-what-you-asked-a5f18de54dd8",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "unoZLoE2oJbKPOCBYUnMZ",
+          "label": "State & Historical Context"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "State & Historical Context",
+          "file": "vault\\Tracks\\AI Engineer\\State & Historical Context.md"
+        }
+      ],
+      "replacement": {
+        "title": "Memory overview",
+        "url": "https://docs.langchain.com/oss/python/concepts/memory",
+        "type": "official",
+        "provider": "LangChain Docs",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Memory overview - Docs by LangChain"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/@RamPrakashD/understanding-llm-failure-modes-and-why-they-matter-more-than-the-model-itself-2104edccf3cd",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "mfiiWDVZEeUGFa6KKUGLB",
+          "label": "Context Failure Modes"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Context Failure Modes",
+          "file": "vault\\Tracks\\AI Engineer\\Context Failure Modes.md"
+        }
+      ],
+      "replacement": {
+        "title": "How Long Contexts Fail",
+        "url": "https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html",
+        "type": "article",
+        "provider": "Drew Breunig",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "How Long Contexts Fail"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/@sonitanishk2003/the-ultimate-guide-to-llm-memory-from-context-windows-to-advanced-agent-memory-systems-3ec106d2a345",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "4HkJJigCBBO4eOef8qvhz",
+          "label": "Memory Systems"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Memory Systems",
+          "file": "vault\\Tracks\\AI Engineer\\Memory Systems.md"
+        }
+      ],
+      "replacement": {
+        "title": "What is AI agent memory?",
+        "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+        "type": "article",
+        "provider": "IBM Think",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "What Is AI Agent Memory? | IBM"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/a-practical-guide-to-memory-for-autonomous-llm-agents/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "4HkJJigCBBO4eOef8qvhz",
+          "label": "Memory Systems"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Memory Systems",
+          "file": "vault\\Tracks\\AI Engineer\\Memory Systems.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: A Practical Guide to Memory for Autonomous LLM Agents | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/what-is-harness-engineering-a-hands-on-introduction/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "hG9x7AIDnfFCkq9AnNTve",
+          "label": "Harness Engineering"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Harness Engineering",
+          "file": "vault\\Tracks\\AI Engineer\\Harness Engineering.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: What Is Harness Engineering? A Hands-On Introduction | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/how-to-perform-effective-agentic-context-engineering/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ai-engineer",
+          "topicId": "kCiHNaZ9CgnS9uksIQ_SY",
+          "label": "Context Engineering"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Context Engineering (Prompt Engineering)",
+          "file": "vault\\Tracks\\AI Engineer\\Context Engineering (Prompt Engineering).md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: How to Perform Effective Agentic Context Engineering | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://medium.com/doctolib/understanding-and-fixing-n-1-query-30623109fe89",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "bQnOAu863hsHdyNMNyJop",
+          "label": "N+1 Problem"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "N+1 Problem",
+          "file": "vault\\Tracks\\Backend\\N+1 Problem.md"
+        }
+      ],
+      "replacement": {
+        "title": "What is the N+1 query problem and how to solve it",
+        "url": "https://planetscale.com/blog/what-is-n-1-query-problem-and-how-to-solve-it",
+        "type": "article",
+        "provider": "PlanetScale",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "What is the N+1 Query Problem and How to Solve it? â PlanetScale"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20260204103340 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://medium.com/@anil.goyal0057/strategies-for-scaling-databases-a-comprehensive-guide-b69cda7df1d3",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "95d9itpUZ4s9roZN8kG9x",
+          "label": "Scaling Databases"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Scaling Databases",
+          "file": "vault\\Tracks\\Backend\\Scaling Databases.md"
+        }
+      ],
+      "replacement": null,
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20250917100800 reads freely (no 'Member-only story'). Re-check occasionally: authors can paywall later."
+    },
+    {
+      "oldUrl": "https://datamify.medium.com/monolithic-architecture-advantages-and-disadvantages-e71a603eec89",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "Ke522R-4k6TDeiDRyZbbU",
+          "label": "Monolith"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Monolith",
+          "file": "vault\\Tracks\\Backend\\Monolith.md"
+        }
+      ],
+      "replacement": {
+        "title": "Pattern: Monolithic Architecture",
+        "url": "https://microservices.io/patterns/monolithic.html",
+        "type": "article",
+        "provider": "microservices.io (Chris Richardson)",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Pattern: Monolithic Architecture"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20261116001605 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013",
+      "reason": "dead",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "tHiUpG9LN35E5RaHddMv5",
+          "label": "Architectural Patterns"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Architectural Patterns",
+          "file": "vault\\Tracks\\Backend\\Architectural Patterns.md"
+        }
+      ],
+      "replacement": {
+        "title": "14 software architecture design patterns to know",
+        "url": "https://www.redhat.com/en/blog/14-software-architecture-patterns",
+        "type": "article",
+        "provider": "Red Hat",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "14 software architecture design patterns to know"
+      },
+      "note": "HTTP 200 but redirects to unrelated page 'AI Architects: The New Programmers | Towards Data Science' (https://towardsdatascience.com/ai-architects-the-new-programmers-7ed1963d6166/); original article gone."
+    },
+    {
+      "oldUrl": "https://medium.com/@jayphelps/backpressure-explained-the-flow-of-data-through-software-2350b3e77ce7",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "JansCqGDyXecQkD1K7E7e",
+          "label": "Backpressure"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Backpressure",
+          "file": "vault\\Tracks\\Backend\\Backpressure.md"
+        }
+      ],
+      "replacement": {
+        "title": "Backpressuring in Streams",
+        "url": "https://nodejs.org/learn/modules/backpressuring-in-streams",
+        "type": "official",
+        "provider": "Node.js",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Backpressuring in Streams | Node.js Learn"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20261005181828 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://cliffordedsouza.medium.com/setting-up-amazon-neptune-graph-database-2b73512a7388",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "5xy66yQrz1P1w7n6PcAFq",
+          "label": "AWS Neptune"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "AWS Neptune",
+          "file": "vault\\Tracks\\Backend\\AWS Neptune.md"
+        }
+      ],
+      "replacement": null,
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20250822112745 reads freely (no 'Member-only story'). Re-check occasionally: authors can paywall later."
+    },
+    {
+      "oldUrl": "https://medium.com/@JalalOkbi/dgraph-what-is-a-graph-database-anyway-8b6c22fb1eeb",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "GKrcTsUi5XWj_pP1TOK0S",
+          "label": "DGraph"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "DGraph",
+          "file": "vault\\Tracks\\Backend\\DGraph.md"
+        }
+      ],
+      "replacement": {
+        "title": "dgraph-io/dgraph on GitHub",
+        "url": "https://github.com/dgraph-io/dgraph",
+        "type": "official",
+        "provider": "GitHub",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "GitHub - dgraph-io/dgraph: high-performance graph database for real-time use cases · GitHu"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/new-to-llms-start-here/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "tUNP5VRKvrPcufPDPPEo8",
+          "label": "How LLMs work"
+        },
+        {
+          "slug": "frontend",
+          "topicId": "yKNdBbahm_h81xdMDT-qx",
+          "label": "How LLMs work"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "How LLMs Work",
+          "file": "vault\\Tracks\\AI Engineer\\How LLMs Work.md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Large Language Model (LLM)",
+          "file": "vault\\Tracks\\AI Engineer\\Large Language Model (LLM).md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "How LLMs work",
+          "file": "vault\\Tracks\\Backend\\How LLMs work.md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "How LLMs work",
+          "file": "vault\\Tracks\\Frontend\\How LLMs work.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: New to LLMs? Start Here | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://medium.com/data-science/diving-deeper-with-structured-outputs-b4a5d280c208",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "GMxPmyatxYmIPRFHfRAnr",
+          "label": "Structured Outputs"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Structured Outputs",
+          "file": "vault\\Tracks\\Backend\\Structured Outputs.md"
+        }
+      ],
+      "replacement": {
+        "title": "Introducing Structured Outputs in the API",
+        "url": "https://openai.com/index/introducing-structured-outputs-in-the-api/",
+        "type": "article",
+        "provider": "OpenAI",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Introducing Structured Outputs in the API | OpenAI"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20260908023127 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://aalapdavjekar.medium.com/ai-assisted-software-development-a-comprehensive-guide-with-practical-prompts-part-1-3-989a529908e0",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "Nx7mjvYgqLpmJ0_iSx5of",
+          "label": "Applications"
+        },
+        {
+          "slug": "frontend",
+          "topicId": "Nx7mjvYgqLpmJ0_iSx5of",
+          "label": "Applications"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Applications",
+          "file": "vault\\Tracks\\Backend\\Applications.md"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Applications",
+          "file": "vault\\Tracks\\Frontend\\Applications.md"
+        }
+      ],
+      "replacement": null,
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20251124065456 reads freely (no 'Member-only story'). Re-check occasionally: authors can paywall later."
+    },
+    {
+      "oldUrl": "https://medium.com/@rushing_andrei/function-calling-with-open-source-llms-594aa5b3a304",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "Uve-UObgOBfrd-cLayVWe",
+          "label": "Function Calling"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Function Calling",
+          "file": "vault\\Tracks\\Backend\\Function Calling.md"
+        }
+      ],
+      "replacement": {
+        "title": "Tool support in Ollama",
+        "url": "https://ollama.com/blog/tool-support",
+        "type": "article",
+        "provider": "Ollama",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Tool support · Ollama Blog"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20260822000331 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/clear-intro-to-mcp/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "mHnI19RgZ57XDEIDaHxD0",
+          "label": "MCP"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "MCP",
+          "file": "vault\\Tracks\\Backend\\MCP.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: A Clear Intro to MCP (Model Context Protocol) with Code Examples | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://towardsdatascience.com/the-ultimate-guide-to-rags-each-component-dissected-3cd51c4c0212/",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "backend",
+          "topicId": "6PCOCzCbx7jo9wO2Hl2gy",
+          "label": "RAGs"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "RAGs",
+          "file": "vault\\Tracks\\Backend\\RAGs.md"
+        }
+      ],
+      "replacement": null,
+      "note": "HTTP 200, no 'Member-only story'; Towards Data Science left Medium in 2025 and is free to read. Page title: The Ultimate Guide to RAGs - Each Component Dissected | Towards Data Science"
+    },
+    {
+      "oldUrl": "https://elad.medium.com/css-position-sticky-how-it-really-works-54cd01dc2d46",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "css",
+          "topicId": "mJifV0kjJTwkllmZVSqec",
+          "label": "Sticky"
+        }
+      ],
+      "replacement": {
+        "title": "position: sticky;",
+        "url": "https://css-tricks.com/position-sticky-2/",
+        "type": "article",
+        "provider": "CSS-Tricks",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "position: sticky; | CSS-Tricks"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20261128125425 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://uxdesign.cc/everything-you-need-to-know-about-design-systems-54b109851969",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "design-system",
+          "topicId": "uvnV1IjE8RV-FKDxHntUU",
+          "label": "Understand the Basics"
+        },
+        {
+          "slug": "design-system",
+          "topicId": "4PrkkoZ5fY-oow0O-bVhu",
+          "label": "What is a Design System?"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "What is a Design System",
+          "file": "vault\\Tracks\\Web Design\\What is a Design System.md"
+        }
+      ],
+      "replacement": {
+        "title": "Design Systems 101",
+        "url": "https://www.nngroup.com/articles/design-systems-101/",
+        "type": "article",
+        "provider": "Nielsen Norman Group",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Design Systems 101 - NN/G"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20261119000207 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://medium.com/thinking-design/what-is-a-design-language-really-cd1ef87be793",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "design-system",
+          "topicId": "fPUuXrlchna3K00KcY4O6",
+          "label": "Design Language"
+        },
+        {
+          "slug": "design-system",
+          "topicId": "JnaNZ9MfMrXQrjW2wABzB",
+          "label": "Creating Design Language"
+        }
+      ],
+      "replacement": {
+        "title": "Visual Design Language: The Building Blocks Of Design",
+        "url": "https://www.smashingmagazine.com/2020/03/visual-design-language-building-blocks/",
+        "type": "article",
+        "provider": "Smashing Magazine",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Visual Design Language: The Building Blocks Of Design — Smashing Magazine"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20261116063904 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://medium.com/eightshapes-llc/team-models-for-scaling-a-design-system-2cf9d03be6a0",
+      "reason": "paywalled",
+      "where": [
+        {
+          "slug": "design-system",
+          "topicId": "kifE3JE2immnU1O3-toZf",
+          "label": "Governance"
+        }
+      ],
+      "replacement": {
+        "title": "A Design System Governance Process",
+        "url": "https://bradfrost.com/blog/post/a-design-system-governance-process/",
+        "type": "article",
+        "provider": "Brad Frost",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "A Design System Governance Process | Brad Frost"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20261120010029 contains 'Member-only story'."
+    },
+    {
+      "oldUrl": "https://blog.bitsrc.io/pnpm-javascript-package-manager-4b5abd59dc9",
+      "reason": "dead",
+      "where": [
+        {
+          "slug": "frontend",
+          "topicId": "SLxA5qJFp_28TRzr1BjxZ",
+          "label": "pnpm"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "pnpm",
+          "file": "vault\\Tracks\\Frontend\\pnpm.md"
+        }
+      ],
+      "replacement": {
+        "title": "pnpm Motivation",
+        "url": "https://pnpm.io/motivation",
+        "type": "official",
+        "provider": "pnpm",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Motivation | pnpm"
+      },
+      "note": "HTTP 200 but redirects to unrelated page 'The Bit Cloud Blog — Bit Cloud' (https://bit.cloud/blog); original article gone."
+    },
+    {
+      "oldUrl": "https://medium.com/devjavu/a-beginners-guide-to-web-deployment-b4ce704fe097",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "frontend",
+          "topicId": "A1ZUy16cVRYqmHxoCtUb0",
+          "label": "Deployment"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Deployment",
+          "file": "vault\\Tracks\\Frontend\\Deployment.md"
+        }
+      ],
+      "replacement": null,
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20250613171046 reads freely (no 'Member-only story'). Re-check occasionally: authors can paywall later."
+    },
+    {
+      "oldUrl": "https://medium.com/@fra.bernhardt/automate-your-documentation-with-claude-code-github-actions-a-step-by-step-guide-2be2d315ed45",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "frontend",
+          "topicId": "q7NpwqQXUp4wt2to-yFiP",
+          "label": "Docs Generation"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Docs Generation",
+          "file": "vault\\Tracks\\Frontend\\Docs Generation.md"
+        }
+      ],
+      "replacement": {
+        "title": "Claude Code GitHub Actions",
+        "url": "https://code.claude.com/docs/en/github-actions",
+        "type": "official",
+        "provider": "Anthropic",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Claude Code GitHub Actions - Claude Code Docs"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/@richardhightower/agent-skills-the-universal-standard-transforming-how-ai-agents-work-fc7397406e2e",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "frontend",
+          "topicId": "xL8d-uHMpJKwUvT8z-Jia",
+          "label": "Skills"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Skills",
+          "file": "vault\\Tracks\\Frontend\\Skills.md"
+        }
+      ],
+      "replacement": {
+        "title": "Equipping agents for the real world with Agent Skills",
+        "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+        "type": "article",
+        "provider": "Anthropic",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Equipping agents with Agent Skills \\ Anthropic"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://uxplanet.org/how-to-use-behavioral-science-to-influence-user-behavior-in-design-581dc0805f7c",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "D553-nVELaB5gdxtoKSVc",
+          "label": "Behavioral Science"
+        }
+      ],
+      "replacement": {
+        "title": "Laws of UX",
+        "url": "https://lawsofux.com/",
+        "type": "article",
+        "provider": "Laws of UX",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Home | Laws of UX"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/design-bootcamp/the-art-of-cheating-in-ux-design-enhancing-user-experience-with-creative-shortcuts-f4942ae8cbad",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "zVXJPpqZvUFIxTGVrr0rN",
+          "label": "Cheating"
+        }
+      ],
+      "replacement": {
+        "title": "Why Performance Matters: The Perception Of Time",
+        "url": "https://www.smashingmagazine.com/2015/09/why-performance-matters-the-perception-of-time/",
+        "type": "article",
+        "provider": "Smashing Magazine",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Why Perceived Performance Matters, Part 1: The Perception Of Time — Smashing Magazine"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "r6D07cN0Mg4YXsiRSrl1_",
+          "label": "Conceptual Design"
+        }
+      ],
+      "replacement": {
+        "title": "Design Thinking 101",
+        "url": "https://www.nngroup.com/articles/design-thinking/",
+        "type": "article",
+        "provider": "Nielsen Norman Group",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Design Thinking 101 - NN/G"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/@jgruver/designing-for-behavioral-change-a-new-approach-in-ux-ui-design-59f9fb0086d1",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "JSBiw0C6aq1LhA33y79PM",
+          "label": "Behavior Change Games"
+        }
+      ],
+      "replacement": {
+        "title": "Gamification",
+        "url": "https://ixdf.org/literature/topics/gamification",
+        "type": "article",
+        "provider": "Interaction Design Foundation",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "What is Gamification? — updated 2026 | IxDF"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://uxplanet.org/ux-practices-8-handy-tips-on-cta-button-design-682fdb9c65bc",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "U4ZEFUcghr9XjSyf-0Np7",
+          "label": "Call to Action"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Call to Action",
+          "file": "vault\\Tracks\\Web Design\\Call to Action.md"
+        }
+      ],
+      "replacement": {
+        "title": "A Quick Guide For Designing Better Buttons",
+        "url": "https://www.smashingmagazine.com/2016/11/a-quick-guide-for-designing-better-buttons/",
+        "type": "article",
+        "provider": "Smashing Magazine",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "How To Design Better Buttons — Smashing Magazine"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/@sumeetrana849/ux-case-study-improving-goal-tracking-with-intuitive-design-and-collaborative-features-9da9759bf7eb",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "g-bcan_JnjJfg0_fMOb64",
+          "label": "Goal Trackers"
+        }
+      ],
+      "replacement": {
+        "title": "Goal-Gradient Effect",
+        "url": "https://lawsofux.com/goal-gradient-effect/",
+        "type": "article",
+        "provider": "Laws of UX",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Goal-Gradient Effect | Laws of UX"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://uxdesign.cc/social-proof-in-ux-an-ancestral-habit-demoted-to-dark-pattern-31d6c99e059a",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "C1NwA0Pivoo73GANoOaPi",
+          "label": "Deploy Social Proof"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Deploy Social Proof",
+          "file": "vault\\Tracks\\Web Design\\Deploy Social Proof.md"
+        }
+      ],
+      "replacement": {
+        "title": "Social Proof in the User Experience",
+        "url": "https://www.nngroup.com/articles/social-proof-ux/",
+        "type": "article",
+        "provider": "Nielsen Norman Group",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Social Proof in the User Experience - NN/G"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://uxdesign.cc/reducing-cognitive-overload-designing-for-human-cognition-350f07cff9c4",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "4AzPOKXUN32CkgchRMrRY",
+          "label": "Avoid Cognitive Overhead"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Avoid Cognitive Overhead",
+          "file": "vault\\Tracks\\Web Design\\Avoid Cognitive Overhead.md"
+        }
+      ],
+      "replacement": {
+        "title": "Minimize Cognitive Load to Maximize Usability",
+        "url": "https://www.nngroup.com/articles/minimize-cognitive-load/",
+        "type": "article",
+        "provider": "Nielsen Norman Group",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Minimize Cognitive Load to Maximize Usability - NN/G"
+      },
+      "note": "Live page blocked by Cloudflare (403); Wayback rate-limited; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://uxdesign.cc/rethinking-personas-empathy-and-inclusion-in-ux-design-37145d2ee807",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "m30ePaw_qa36m9Rv9NSFf",
+          "label": "Be Authentic and Personal"
+        }
+      ],
+      "replacement": null,
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20250520141534 reads freely (no 'Member-only story'). Re-check occasionally: authors can paywall later."
+    },
+    {
+      "oldUrl": "https://medium.com/@evamiller091/the-impact-of-choice-overload-in-ux-f5defb6cee5d",
+      "reason": "uncertain-paywall",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "8wxlu4KA2iu9CJa1UAUll",
+          "label": "Avoid Choice Overload"
+        },
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Avoid Choice Overload",
+          "file": "vault\\Tracks\\Web Design\\Avoid Choice Overload.md"
+        }
+      ],
+      "replacement": {
+        "title": "Choice Overload Bias",
+        "url": "https://thedecisionlab.com/biases/choice-overload-bias",
+        "type": "article",
+        "provider": "The Decision Lab",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Choice Overload Bias - The Decision Lab"
+      },
+      "note": "Live page blocked by Cloudflare (403); no Wayback snapshot; free alternative proposed."
+    },
+    {
+      "oldUrl": "https://medium.com/design-kisk/measuring-ux-a-brief-introduction-to-attitudinal-metrics-1b88772be59a",
+      "reason": "ok-keep",
+      "where": [
+        {
+          "slug": "ux-design",
+          "topicId": "GgBazWfF2OvOqkuo3DO2L",
+          "label": "Measuring the Impact"
+        }
+      ],
+      "replacement": null,
+      "note": "Live page blocked by Cloudflare (403); Wayback snapshot 20250115003926 reads freely (no 'Member-only story'). Re-check occasionally: authors can paywall later."
+    },
+    {
+      "oldUrl": "https://refactoringui.com/",
+      "reason": "paid",
+      "where": [
+        {
+          "slug": "vault",
+          "topicId": null,
+          "label": "Visual Hierarchy",
+          "file": "vault\\Tracks\\Web Design\\Visual Hierarchy.md"
+        }
+      ],
+      "replacement": {
+        "title": "Visual Hierarchy in UX: Definition",
+        "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+        "type": "article",
+        "provider": "Nielsen Norman Group",
+        "verifiedStatus": 200,
+        "checked": "2026-12-18T22:01:44",
+        "pageTitle": "Visual Hierarchy in UX: Definition - NN/G"
+      },
+      "note": "Refactoring UI is a paid book (custom Web Design note). Alternative: Smashing Magazine 'Design Principles: Dominance, Focal Points And Hierarchy' https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/ (verified 200)."
+    }
+  ]
+}

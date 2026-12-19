@@ -1,0 +1,23 @@
+# roadmap.sh content is personal-use only (see vault/Research/License.md). Never commit it.
+vault/
+data/
+research/upstream/
+research/graphs/
+research/data/
+assets/background-*.jpg
+node_modules/
+target/
+dist/
+
+# Offline mirrors: large, NC-licensed third-party text. Rebuild with offline/update.sh
+offline/sources/
+offline/tools/
+
+# Generated / local
+__pycache__/
+*.pyc
+research/library/link-report.md
+.obsidian/workspace*.json
+.env
+.env.*
+*.log

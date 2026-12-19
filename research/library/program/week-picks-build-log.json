@@ -1,0 +1,20 @@
+{
+ "weeks": 85,
+ "library_used": 124,
+ "roadmap_used": 277,
+ "spilled": [
+  "lib 36 'Tailwind CSS docs' week 12 -> 13",
+  "lib 86 'Gemini API free tier' week 62 -> 63",
+  "lib 87 'Groq (free tier)' week 62 -> 63",
+  "lib 98 'What is a Vector Database? Powering Semantic Search & AI Applications' week 62 -> 64"
+ ],
+ "problems": [],
+ "skipped_library": {
+  "11": "24 h CS50 lecture dump; CS50x site (item 1) covers it",
+  "32": "patterns.dev unreachable at audit time"
+ },
+ "library_unused": [
+  11,
+  32
+ ]
+}

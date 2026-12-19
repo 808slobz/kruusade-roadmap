@@ -1,0 +1,3734 @@
+{
+ "generated": "2026-12-18",
+ "weeks": 85,
+ "source": "library.json first, then roadmap.sh resources of the week's nodes (audit ok/blocked-bot, cost free)",
+ "items": [
+  {
+   "week": 1,
+   "phase": "Phase 0: Foundations",
+   "start": "2026-12-21",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Command Line Crash Course For Beginners | Terminal Commands",
+     "url": "https://www.youtube.com/watch?v=uwAqEzhyjtw",
+     "source": "library",
+     "videoId": "uwAqEzhyjtw",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/uwAqEzhyjtw"
+    },
+    {
+     "title": "How does the internet work? (Full Course)",
+     "url": "https://www.youtube.com/watch?v=zN8YNNHcaZc",
+     "source": "library",
+     "nodeId": "VlNNwIEDWqQXtqkHWJYzC",
+     "videoId": "zN8YNNHcaZc",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/zN8YNNHcaZc"
+    }
+   ],
+   "read": [
+    {
+     "title": "The Odin Project - Full Stack JavaScript",
+     "url": "https://www.theodinproject.com/paths/full-stack-javascript",
+     "source": "library"
+    },
+    {
+     "title": "MDN: Learn web development",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "source": "library"
+    },
+    {
+     "title": "Nielsen Norman Group articles",
+     "url": "https://www.nngroup.com/articles/",
+     "source": "library",
+     "nodeId": "custom-visual-hierarchy"
+    }
+   ],
+   "practice": [],
+   "note": "Phase 0: Foundations starts: pick the full course below as this phase's backbone and work through it a little each week. Focus: Internet, How does the internet work?, What is HTTP?, What is Domain Name?. Web Design: Visual Hierarchy."
+  },
+  {
+   "week": 2,
+   "phase": "Phase 0: Foundations",
+   "start": "2026-12-28",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "HTML & CSS Full Course - Beginner to Pro",
+     "url": "https://www.youtube.com/watch?v=G3e-cpL7ofc",
+     "source": "library",
+     "nodeId": "yWG2VUkaF5IJVVut6AiSy",
+     "videoId": "G3e-cpL7ofc",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/G3e-cpL7ofc"
+    },
+    {
+     "title": "What is Web Hosting and How Does It Work?",
+     "url": "https://www.youtube.com/watch?v=H8oAvyqQwew",
+     "source": "roadmap",
+     "nodeId": "aqMaEY8gkKMikiqleV5EP",
+     "videoId": "H8oAvyqQwew",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/H8oAvyqQwew"
+    }
+   ],
+   "read": [
+    {
+     "title": "freeCodeCamp Certified Full Stack Curriculum",
+     "url": "https://www.freecodecamp.org/learn",
+     "source": "library",
+     "nodeId": "yWG2VUkaF5IJVVut6AiSy"
+    },
+    {
+     "title": "How DNS Works (comic)",
+     "url": "https://dnsimple.com/comics/how-dns-works/",
+     "source": "library",
+     "nodeId": "hkxw9jPGYphmjhTjw8766"
+    },
+    {
+     "title": "Laws of UX",
+     "url": "https://lawsofux.com/",
+     "source": "library",
+     "nodeId": "custom-gestalt-principles"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: What is hosting?, DNS and how it works?, Browsers and how they work?, HTML (part 1/3). Web Design: Gestalt Principles."
+  },
+  {
+   "week": 3,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-01-04",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "HTML Full Course for Beginners",
+     "url": "https://youtu.be/mJgBOIoGihA",
+     "source": "roadmap",
+     "nodeId": "yWG2VUkaF5IJVVut6AiSy",
+     "videoId": "mJgBOIoGihA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/mJgBOIoGihA"
+    },
+    {
+     "title": "HTML Full Course - Build a Website Tutorial",
+     "url": "https://www.youtube.com/watch?v=pQN-pnXPaVg",
+     "source": "roadmap",
+     "nodeId": "yWG2VUkaF5IJVVut6AiSy",
+     "videoId": "pQN-pnXPaVg",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/pQN-pnXPaVg"
+    }
+   ],
+   "read": [
+    {
+     "title": "Conquering Responsive Layouts",
+     "url": "https://courses.kevinpowell.co/conquering-responsive-layouts",
+     "source": "library",
+     "nodeId": "custom-layout-and-grid-systems"
+    },
+    {
+     "title": "Responsive Web Design Certification",
+     "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+     "source": "roadmap",
+     "nodeId": "yWG2VUkaF5IJVVut6AiSy"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: HTML (part 2/3). Web Design: Layout and Grid Systems. continue: HTML & CSS Full Course - Beginner to Pro (topic part 2/3); continue: freeCodeCamp Certified Full Stack Curriculum (topic part 2/3)."
+  },
+  {
+   "week": 4,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-01-11",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Learn CSS Grid the easy way",
+     "url": "https://www.youtube.com/watch?v=rg7Fvvl3taU",
+     "source": "library",
+     "nodeId": "8f2V-rM7soorTTvNo5Vcx",
+     "videoId": "rg7Fvvl3taU",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/rg7Fvvl3taU"
+    },
+    {
+     "title": "Learn flexbox the easy way",
+     "url": "https://www.youtube.com/watch?v=u044iM9xsWU",
+     "source": "library",
+     "nodeId": "ZhJhf1M2OphYbEmduFq-9",
+     "videoId": "u044iM9xsWU",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/u044iM9xsWU"
+    }
+   ],
+   "read": [
+    {
+     "title": "web.dev Learn (HTML, CSS, JS, Accessibility, Performance)",
+     "url": "https://web.dev/learn",
+     "source": "library",
+     "nodeId": "ZhJhf1M2OphYbEmduFq-9"
+    },
+    {
+     "title": "Web.dev by Google — Learn CSS",
+     "url": "https://web.dev/learn/css/",
+     "source": "roadmap",
+     "nodeId": "ZhJhf1M2OphYbEmduFq-9"
+    }
+   ],
+   "practice": [
+    {
+     "title": "Flexbox Froggy",
+     "url": "https://flexboxfroggy.com/",
+     "source": "library",
+     "nodeId": "ZhJhf1M2OphYbEmduFq-9"
+    },
+    {
+     "title": "Grid Garden",
+     "url": "https://cssgridgarden.com/",
+     "source": "library",
+     "nodeId": "8f2V-rM7soorTTvNo5Vcx"
+    }
+   ],
+   "note": "Focus: HTML (part 3/3), CSS (part 1/3). Web Design: Grid, Spaces. continue: HTML & CSS Full Course - Beginner to Pro - CSS lessons (box model, flexbox, responsive); continue: freeCodeCamp Certified Full Stack Curriculum (topic part 3/3)."
+  },
+  {
+   "week": 5,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-01-18",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "The 80% of UI Design - Typography",
+     "url": "https://www.youtube.com/watch?v=9-oefwZ6Z74",
+     "source": "library",
+     "nodeId": "ODQ8zrHc2rsc8PN-APKvz",
+     "videoId": "9-oefwZ6Z74",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/9-oefwZ6Z74"
+    },
+    {
+     "title": "CSS Complete Course",
+     "url": "https://youtu.be/n4R2E7O-Ngo",
+     "source": "roadmap",
+     "nodeId": "ZhJhf1M2OphYbEmduFq-9",
+     "videoId": "n4R2E7O-Ngo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/n4R2E7O-Ngo"
+    }
+   ],
+   "read": [
+    {
+     "title": "Google Fonts",
+     "url": "https://fonts.google.com/",
+     "source": "library",
+     "nodeId": "ODQ8zrHc2rsc8PN-APKvz"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: CSS (part 2/3). Web Design: Typography. continue: web.dev Learn (HTML, CSS, JS, Accessibility, Performance) (topic part 2/3)."
+  },
+  {
+   "week": 6,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-01-25",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "JavaScript Tutorial Full Course - Beginner to Pro",
+     "url": "https://www.youtube.com/watch?v=EerdGm-ehJQ",
+     "source": "library",
+     "nodeId": "ODcfFEorkfJNupoQygM53",
+     "videoId": "EerdGm-ehJQ",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/EerdGm-ehJQ"
+    }
+   ],
+   "read": [
+    {
+     "title": "The Modern JavaScript Tutorial",
+     "url": "https://javascript.info/",
+     "source": "library",
+     "nodeId": "ODcfFEorkfJNupoQygM53"
+    },
+    {
+     "title": "Practical Typography",
+     "url": "https://practicaltypography.com/",
+     "source": "library",
+     "nodeId": "custom-type-scale-and-pairing"
+    },
+    {
+     "title": "Type Scale",
+     "url": "https://typescale.com/",
+     "source": "library",
+     "nodeId": "custom-type-scale-and-pairing"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: CSS (part 3/3), JavaScript (part 1/5). Web Design: Type Scale and Pairing. continue: The Odin Project - Full Stack JavaScript - Foundations path, the matching HTML/CSS/JS lessons; continue: web.dev Learn (HTML, CSS, JS, Accessibility, Performance) (topic part 3/3)."
+  },
+  {
+   "week": 7,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-02-01",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "The Easy Way to Pick UI Colors",
+     "url": "https://www.youtube.com/watch?v=vvPklRN0Tco",
+     "source": "library",
+     "nodeId": "2prUeRYbSJTYjo2quJIKs",
+     "videoId": "vvPklRN0Tco",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/vvPklRN0Tco"
+    }
+   ],
+   "read": [
+    {
+     "title": "Coolors",
+     "url": "https://coolors.co/",
+     "source": "library",
+     "nodeId": "2prUeRYbSJTYjo2quJIKs"
+    },
+    {
+     "title": "Build 30 Javascript projects in 30 days",
+     "url": "https://javascript30.com/",
+     "source": "roadmap",
+     "nodeId": "ODcfFEorkfJNupoQygM53"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: JavaScript (part 2/5). Web Design: Readability, Color. continue: JavaScript Tutorial Full Course - Beginner to Pro (topic part 2/5)."
+  },
+  {
+   "week": 8,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-02-08",
+   "sprint": false,
+   "watch": [],
+   "read": [
+    {
+     "title": "Learn UI Design blog",
+     "url": "https://www.learnui.design/blog/",
+     "source": "library",
+     "nodeId": "__Pv19gRr2SFknVnfm0Mr"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: JavaScript (part 3/5). Web Design: Functional Colors. continue: JavaScript Tutorial Full Course - Beginner to Pro (topic part 3/5)."
+  },
+  {
+   "week": 9,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-02-15",
+   "sprint": false,
+   "watch": [],
+   "read": [
+    {
+     "title": "The A11Y Project",
+     "url": "https://www.a11yproject.com/",
+     "source": "library",
+     "nodeId": "custom-color-contrast-and-accessibility"
+    }
+   ],
+   "practice": [
+    {
+     "title": "WebAIM Contrast Checker",
+     "url": "https://webaim.org/resources/contrastchecker/",
+     "source": "library",
+     "nodeId": "custom-color-contrast-and-accessibility"
+    }
+   ],
+   "note": "Focus: JavaScript (part 4/5). Web Design: Color Contrast and Accessibility. continue: JavaScript Tutorial Full Course - Beginner to Pro (topic part 4/5)."
+  },
+  {
+   "week": 10,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-02-22",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What is a Version Control System and why you should always use it",
+     "url": "https://www.youtube.com/watch?v=IeXhYROClZk",
+     "source": "roadmap",
+     "nodeId": "NIY7c4TQEEHx0hATu-k5C",
+     "videoId": "IeXhYROClZk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/IeXhYROClZk"
+    }
+   ],
+   "read": [
+    {
+     "title": "Pro Git (book)",
+     "url": "https://git-scm.com/book/en/v2",
+     "source": "library",
+     "nodeId": "NIY7c4TQEEHx0hATu-k5C"
+    },
+    {
+     "title": "Realtime Colors",
+     "url": "https://www.realtimecolors.com/",
+     "source": "library",
+     "nodeId": "kxUnqpydDwB73IwrCPZM0"
+    },
+    {
+     "title": "What is version control?",
+     "url": "https://www.atlassian.com/git/tutorials/what-is-version-control",
+     "source": "roadmap",
+     "nodeId": "NIY7c4TQEEHx0hATu-k5C"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: JavaScript (part 5/5), Version Control. Web Design: Dark Mode, Icons. continue: JavaScript Tutorial Full Course - Beginner to Pro (topic part 5/5)."
+  },
+  {
+   "week": 11,
+   "phase": "Phase 0: Foundations",
+   "start": "2027-03-01",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Git and GitHub for Beginners - Crash Course",
+     "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+     "source": "library",
+     "nodeId": "R_I4SGYqLk5zze5I1zS_E",
+     "videoId": "RGOj5yH7evk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/RGOj5yH7evk"
+    },
+    {
+     "title": "Git & GitHub Crash Course For Beginners",
+     "url": "https://www.youtube.com/watch?v=SWYqp7iY_Tc",
+     "source": "roadmap",
+     "nodeId": "R_I4SGYqLk5zze5I1zS_E",
+     "videoId": "SWYqp7iY_Tc",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/SWYqp7iY_Tc"
+    }
+   ],
+   "read": [
+    {
+     "title": "The Missing Semester of Your CS Education",
+     "url": "https://missing.csail.mit.edu/",
+     "source": "library",
+     "nodeId": "R_I4SGYqLk5zze5I1zS_E"
+    },
+    {
+     "title": "Tutorial: Git for Absolutely Everyone",
+     "url": "https://thenewstack.io/tutorial-git-for-absolutely-everyone/",
+     "source": "roadmap",
+     "nodeId": "R_I4SGYqLk5zze5I1zS_E"
+    },
+    {
+     "title": "GitHub Website",
+     "url": "https://github.com",
+     "source": "roadmap",
+     "nodeId": "MXnFhZlNB1zTsBFDyni9H"
+    }
+   ],
+   "practice": [
+    {
+     "title": "GitHub Skills",
+     "url": "https://skills.github.com/",
+     "source": "library",
+     "nodeId": "R_I4SGYqLk5zze5I1zS_E"
+    },
+    {
+     "title": "Learn Git Branching",
+     "url": "https://learngitbranching.js.org/",
+     "source": "library",
+     "nodeId": "R_I4SGYqLk5zze5I1zS_E"
+    }
+   ],
+   "note": "Focus: Git, VCS Hosting. Web Design: Create User Personas, User Stories. continue: MDN: Learn web development - 'Getting started' + 'Version control' modules."
+  },
+  {
+   "week": 12,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-03-08",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "JavaScript DOM Manipulation – Full Course for Beginners",
+     "url": "https://www.youtube.com/watch?v=5fb2aPlgoys",
+     "source": "library",
+     "videoId": "5fb2aPlgoys",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/5fb2aPlgoys"
+    },
+    {
+     "title": "Tailwind CSS Crash Course",
+     "url": "https://www.youtube.com/watch?v=UBOj6rqRUME",
+     "source": "library",
+     "nodeId": "eghnfG4p7i-EDWfp3CQXC",
+     "videoId": "UBOj6rqRUME",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/UBOj6rqRUME"
+    }
+   ],
+   "read": [
+    {
+     "title": "Full Stack Open",
+     "url": "https://fullstackopen.com/en/",
+     "source": "library"
+    },
+    {
+     "title": "Eloquent JavaScript (4th ed.)",
+     "url": "https://eloquentjavascript.net/",
+     "source": "library"
+    },
+    {
+     "title": "Josh W. Comeau blog",
+     "url": "https://www.joshwcomeau.com/",
+     "source": "library",
+     "nodeId": "XDTD8el6OwuQ55wC-X4iV"
+    }
+   ],
+   "practice": [
+    {
+     "title": "GitHub Pages",
+     "url": "https://pages.github.com/",
+     "source": "library",
+     "nodeId": "qmTVMJDsEhNIkiwE_UTYu"
+    },
+    {
+     "title": "Frontend Mentor (free challenges)",
+     "url": "https://www.frontendmentor.io/challenges",
+     "source": "library",
+     "nodeId": "XDTD8el6OwuQ55wC-X4iV",
+     "cost": "free-tier"
+    }
+   ],
+   "note": "Phase 1: Frontend starts: pick the full course below as this phase's backbone and work through it a little each week. Focus: GitHub, Package Managers, npm, CSS Frameworks, Tailwind (part 1/2). Web Design: Competitor Analysis, Simple Flowchart."
+  },
+  {
+   "week": 13,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-03-15",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Tailwind CSS Full Course for Beginners",
+     "url": "https://www.youtube.com/watch?v=lCxcTsOHrjo",
+     "source": "roadmap",
+     "nodeId": "eghnfG4p7i-EDWfp3CQXC",
+     "videoId": "lCxcTsOHrjo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/lCxcTsOHrjo"
+    },
+    {
+     "title": "15 Crazy New JS Framework Features You Don't Know Yet",
+     "url": "https://www.youtube.com/watch?v=466U-2D86bc",
+     "source": "roadmap",
+     "nodeId": "eXezX7CVNyC1RuyU_I4yP",
+     "videoId": "466U-2D86bc",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/466U-2D86bc"
+    }
+   ],
+   "read": [
+    {
+     "title": "Tailwind CSS docs",
+     "url": "https://tailwindcss.com/docs/installation/using-vite",
+     "source": "library",
+     "nodeId": "eghnfG4p7i-EDWfp3CQXC"
+    },
+    {
+     "title": "Tailwind Website",
+     "url": "https://tailwindcss.com",
+     "source": "roadmap",
+     "nodeId": "eghnfG4p7i-EDWfp3CQXC"
+    },
+    {
+     "title": "React Website",
+     "url": "https://react.dev",
+     "source": "roadmap",
+     "nodeId": "tG5v3O4lNIFc2uCnacPak"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Tailwind (part 2/2), Learn a Framework, React. Web Design: Customer Experience Map by Mel Edwards."
+  },
+  {
+   "week": 14,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-03-22",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "UI / UX Design Tutorial – Wireframe, Mockup & Design in Figma",
+     "url": "https://www.youtube.com/watch?v=c9Wg6Cb_YlU",
+     "source": "library",
+     "nodeId": "custom-wireframing",
+     "videoId": "c9Wg6Cb_YlU",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/c9Wg6Cb_YlU"
+    },
+    {
+     "title": "AI Foundations - What are Vectors?",
+     "url": "https://www.youtube.com/watch?v=dvDmXTKFtgQ",
+     "source": "roadmap",
+     "nodeId": "yKNdBbahm_h81xdMDT-qx",
+     "videoId": "dvDmXTKFtgQ",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/dvDmXTKFtgQ"
+    }
+   ],
+   "read": [
+    {
+     "title": "All About Svelte, the Much-Loved, State-Driven Web Framework",
+     "url": "https://thenewstack.io/all-about-svelte-the-much-loved-state-driven-web-framework/",
+     "source": "roadmap",
+     "nodeId": "OL8I6nOZ8hGGWmtxg_Mv8"
+    },
+    {
+     "title": "AI in software development - IBM",
+     "url": "https://www.ibm.com/think/topics/ai-in-software-development",
+     "source": "roadmap",
+     "nodeId": "UTupdqjOyLh7-56_0SXJ8"
+    },
+    {
+     "title": "What is vector embedding?",
+     "url": "https://www.ibm.com/think/topics/vector-embedding",
+     "source": "roadmap",
+     "nodeId": "yKNdBbahm_h81xdMDT-qx"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Svelte, Learn the Basics, How LLMs work, AI Assisted Coding, Claude Code (part 1/2). Web Design: Wireframing."
+  },
+  {
+   "week": 15,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-03-29",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Figma tutorial for Beginners: Complete Website from Start to Finish",
+     "url": "https://www.youtube.com/watch?v=HZuk6Wkx_Eg",
+     "source": "library",
+     "nodeId": "t46s6Piyd8MoJYzdDTsjr",
+     "videoId": "HZuk6Wkx_Eg",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/HZuk6Wkx_Eg"
+    },
+    {
+     "title": "Claude Code Tutorial for Beginners",
+     "url": "https://www.youtube.com/watch?v=eMZmDH3T2bY",
+     "source": "roadmap",
+     "nodeId": "RcC1fVuePQZ59AsJfeTdR",
+     "videoId": "eMZmDH3T2bY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/eMZmDH3T2bY"
+    }
+   ],
+   "read": [
+    {
+     "title": "Figma (free Starter plan)",
+     "url": "https://www.figma.com/pricing/",
+     "source": "library",
+     "nodeId": "t46s6Piyd8MoJYzdDTsjr",
+     "cost": "free-tier"
+    },
+    {
+     "title": "Vibe coding tutorial: Build your first app with Claude Code",
+     "url": "https://roadmap.sh/vibe-coding/tutorial",
+     "source": "roadmap",
+     "nodeId": "RcC1fVuePQZ59AsJfeTdR"
+    },
+    {
+     "title": "Prompt engineering techniques",
+     "url": "https://www.ibm.com/think/topics/prompt-engineering-techniques",
+     "source": "roadmap",
+     "nodeId": "Gv_g4gK6pZK6l_0xAn34X"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Claude Code (part 2/2), Prompting Techniques, AI vs Traditional Coding, Applications, Agents. Web Design: Figma."
+  },
+  {
+   "week": 16,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-04-05",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Learn Figma in 6 Hours – Full Course for 2026",
+     "url": "https://www.youtube.com/watch?v=mT_Jjn8RJdo",
+     "source": "library",
+     "nodeId": "custom-figma-auto-layout-and-components",
+     "videoId": "mT_Jjn8RJdo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/mT_Jjn8RJdo"
+    },
+    {
+     "title": "You've Been Using AI the Hard Way (Use This Instead)",
+     "url": "https://www.youtube.com/watch?v=MsQACpcuTkU",
+     "source": "roadmap",
+     "nodeId": "0TMdly8yiqnNR8sx36iqc",
+     "videoId": "MsQACpcuTkU",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/MsQACpcuTkU"
+    }
+   ],
+   "read": [
+    {
+     "title": "You Don't Know JS Yet",
+     "url": "https://github.com/getify/You-Dont-Know-JS",
+     "source": "library",
+     "nodeId": "EYT2rTLZ8tUW2u8DOnAWF"
+    },
+    {
+     "title": "Figma Learn",
+     "url": "https://help.figma.com/hc/en-us",
+     "source": "library",
+     "nodeId": "custom-figma-auto-layout-and-components"
+    },
+    {
+     "title": "AI Code Reviews",
+     "url": "https://github.com/resources/articles/ai-code-reviews",
+     "source": "roadmap",
+     "nodeId": "0TMdly8yiqnNR8sx36iqc"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Code Reviews, MCP, Refactoring, Skills, Docs Generation (part 1/2). Web Design: Figma Auto Layout and Components."
+  },
+  {
+   "week": 17,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-04-12",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "How I Built a Tool to Auto-Generate GitHub Documentation with LLMs",
+     "url": "https://www.youtube.com/watch?v=QYchuz6nBR8",
+     "source": "roadmap",
+     "nodeId": "q7NpwqQXUp4wt2to-yFiP",
+     "videoId": "QYchuz6nBR8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/QYchuz6nBR8"
+    },
+    {
+     "title": "Welcome to the Gemini era",
+     "url": "https://www.youtube.com/watch?v=_fuimO6ErKI",
+     "source": "roadmap",
+     "nodeId": "Bic4PHhz-YqzPWRimJO83",
+     "videoId": "_fuimO6ErKI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/_fuimO6ErKI"
+    }
+   ],
+   "read": [
+    {
+     "title": "AI code documentation: Benefits and top tips",
+     "url": "https://www.ibm.com/think/insights/ai-code-documentation-benefits-top-tips",
+     "source": "roadmap",
+     "nodeId": "q7NpwqQXUp4wt2to-yFiP"
+    },
+    {
+     "title": "Anthropic vs OpenAI vs Gemini",
+     "url": "https://www.aqedigital.com/blog/anthropic-vs-openai-vs-gemini/",
+     "source": "roadmap",
+     "nodeId": "MdYPIf_9ezbIp6Dm5Fyme"
+    },
+    {
+     "title": "Google's Gemini Documentation",
+     "url": "https://workspace.google.com/solutions/ai/",
+     "source": "roadmap",
+     "nodeId": "Bic4PHhz-YqzPWRimJO83"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Docs Generation (part 2/2), Implementing AI, Gemini, OpenAI, Anthropic. Web Design: Good Layout Rules, In general, keep it short and simple. continue: Learn Figma in 6 Hours – Full Course for 2026 - next module of the Figma course (prototyping)."
+  },
+  {
+   "week": 18,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-04-19",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "How to set up Prettier",
+     "url": "https://www.youtube.com/watch?v=DqfQ4DPnRqI",
+     "source": "roadmap",
+     "nodeId": "zbkpu_gvQ4mgCiZKzS1xv",
+     "videoId": "DqfQ4DPnRqI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/DqfQ4DPnRqI"
+    },
+    {
+     "title": "ESLint Quickstart - find errors automatically",
+     "url": "https://www.youtube.com/watch?v=qhuFviJn-es",
+     "source": "roadmap",
+     "nodeId": "NFjsI712_qP0IOmjuqXar",
+     "videoId": "qhuFviJn-es",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/qhuFviJn-es"
+    }
+   ],
+   "read": [
+    {
+     "title": "Vite guide",
+     "url": "https://vite.dev/guide/",
+     "source": "library",
+     "nodeId": "0Awx3zEI5_gYEIrD7IVX6"
+    },
+    {
+     "title": "What Is a Linter?",
+     "url": "https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/",
+     "source": "roadmap",
+     "nodeId": "9VcGfDBBD8YcKatj4VcH1"
+    },
+    {
+     "title": "Prettier Website",
+     "url": "https://prettier.io",
+     "source": "roadmap",
+     "nodeId": "zbkpu_gvQ4mgCiZKzS1xv"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Linters & Formatters, Prettier, ESLint, Module Bundlers, Vite (part 1/2). Web Design: Make it easy to understand and complete, Call to Action."
+  },
+  {
+   "week": 19,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-04-26",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Vite Crash Course",
+     "url": "https://youtu.be/LQQ3CR2JTX8",
+     "source": "roadmap",
+     "nodeId": "0Awx3zEI5_gYEIrD7IVX6",
+     "videoId": "LQQ3CR2JTX8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/LQQ3CR2JTX8"
+    },
+    {
+     "title": "Let's Learn esbuild! (with Sunil Pai) — Learn With Jason",
+     "url": "https://www.youtube.com/watch?v=KLdF1yu_bmI",
+     "source": "roadmap",
+     "nodeId": "4W7UXfdKIUsm1bUrjdTVT",
+     "videoId": "KLdF1yu_bmI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/KLdF1yu_bmI"
+    }
+   ],
+   "read": [
+    {
+     "title": "Vite - The Build Tool for the Web",
+     "url": "https://vite.dev",
+     "source": "roadmap",
+     "nodeId": "0Awx3zEI5_gYEIrD7IVX6"
+    },
+    {
+     "title": "Esbuild Website",
+     "url": "https://esbuild.github.io/",
+     "source": "roadmap",
+     "nodeId": "4W7UXfdKIUsm1bUrjdTVT"
+    },
+    {
+     "title": "Rolldown Docs",
+     "url": "https://rolldown.rs/guide/getting-started",
+     "source": "roadmap",
+     "nodeId": "hE-DbpBpYrfB8tmBEjTnG"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Vite (part 2/2), esbuild, Rolldown, Auth Strategies, Testing. Web Design: Make it Clear, Where to Act, Clear the Page of Distractions."
+  },
+  {
+   "week": 20,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-05-03",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "The Async Await Episode I Promised",
+     "url": "https://www.youtube.com/watch?v=vn3tm0quoqE",
+     "source": "library",
+     "nodeId": "3HgiMfqihjWceSxd6ei8s",
+     "videoId": "vn3tm0quoqE",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/vn3tm0quoqE"
+    },
+    {
+     "title": "Vitest Crash Course | Tutorial from WebDevSimplified",
+     "url": "https://www.youtube.com/watch?v=qtm3wjM2eGI",
+     "source": "library",
+     "nodeId": "hVQ89f6G0LXEgHIOKHDYq",
+     "videoId": "qtm3wjM2eGI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/qtm3wjM2eGI"
+    }
+   ],
+   "read": [
+    {
+     "title": "Playwright docs",
+     "url": "https://playwright.dev/docs/intro",
+     "source": "library",
+     "nodeId": "jramLk8FGuaEH4YpHIyZT"
+    },
+    {
+     "title": "Vitest guide",
+     "url": "https://vitest.dev/guide/",
+     "source": "library",
+     "nodeId": "hVQ89f6G0LXEgHIOKHDYq"
+    },
+    {
+     "title": "MDN HTTP",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+     "source": "library",
+     "nodeId": "AfH2zCbqzw0Nisg1yyISS"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Vitest, Playwright, Web APIs, Web Security, CORS (part 1/2). Web Design: Avoid Choice Overload, Avoid Cognitive Overhead. continue: TypeScript Full Course for Beginners | Complete All-in-One Tutorial | 8 Hours - remaining sections (generics, React + TS)."
+  },
+  {
+   "week": 21,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-05-10",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Learn React JS - Full Course for Beginners - Tutorial 2019",
+     "url": "https://www.youtube.com/watch?v=DLX62G4lc44",
+     "source": "library",
+     "nodeId": "SGDf_rbfmFSHlxI-Czzlz",
+     "videoId": "DLX62G4lc44",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/DLX62G4lc44"
+    },
+    {
+     "title": "CORS in 6 minutes",
+     "url": "https://www.youtube.com/watch?v=PNtFSVU-YTI",
+     "source": "roadmap",
+     "nodeId": "AfH2zCbqzw0Nisg1yyISS",
+     "videoId": "PNtFSVU-YTI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/PNtFSVU-YTI"
+    }
+   ],
+   "read": [
+    {
+     "title": "React: Learn",
+     "url": "https://react.dev/learn",
+     "source": "library",
+     "nodeId": "SGDf_rbfmFSHlxI-Czzlz"
+    },
+    {
+     "title": "OWASP Top 10",
+     "url": "https://owasp.org/projects/top-ten",
+     "source": "library",
+     "nodeId": "JanR7I_lNnUCXhCMGLdn-"
+    },
+    {
+     "title": "Cross-Origin Resource Sharing (CORS)",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS",
+     "source": "roadmap",
+     "nodeId": "AfH2zCbqzw0Nisg1yyISS"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: CORS (part 2/2), HTTPS, CSP, OWASP Risks, React (part 1/2). Web Design: Make UI Professional and Beautiful, Deploy Social Proof. continue: Full Stack Open - Part 1 (Introduction to React)."
+  },
+  {
+   "week": 22,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-05-17",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Full Stack React Developer Course",
+     "url": "https://www.youtube.com/watch?v=Bvwq_S0n2pk",
+     "source": "roadmap",
+     "nodeId": "SGDf_rbfmFSHlxI-Czzlz",
+     "videoId": "Bvwq_S0n2pk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/Bvwq_S0n2pk"
+    },
+    {
+     "title": "Next.js for Beginners",
+     "url": "https://youtu.be/1WmNXEVia8I",
+     "source": "roadmap",
+     "nodeId": "zNFYAJaSq0YZXL5Rpx1NX",
+     "videoId": "1WmNXEVia8I",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/1WmNXEVia8I"
+    }
+   ],
+   "read": [
+    {
+     "title": "Official Website",
+     "url": "https://nextjs.org/",
+     "source": "roadmap",
+     "nodeId": "zNFYAJaSq0YZXL5Rpx1NX"
+    },
+    {
+     "title": "How do I use GitHub Pages?",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/Using_GitHub_pages",
+     "source": "roadmap",
+     "nodeId": "vpzh9bNXCxgdDFQLsot2_"
+    },
+    {
+     "title": "Get Started with Nuxt",
+     "url": "https://explorers.netlify.com/learn/get-started-with-nuxt",
+     "source": "roadmap",
+     "nodeId": "BBsXxkbbEG-gnbM1xXKrj"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: React (part 2/2), Next.js, GitHub Pages, Nuxt.js (part 1/2). Web Design: Incremental A/B Testing. continue: Learn React JS - Full Course for Beginners - Tutorial 2019 (topic part 2/2)."
+  },
+  {
+   "week": 23,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-05-24",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "TanStack Start Full Course 2025",
+     "url": "https://www.youtube.com/watch?v=s4I4JtOZNgg",
+     "source": "roadmap",
+     "nodeId": "f9zlP6lGhfe6HBHVYiySu",
+     "videoId": "s4I4JtOZNgg",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/s4I4JtOZNgg"
+    },
+    {
+     "title": "What are SSR & CSR",
+     "url": "https://www.youtube.com/watch?v=ObrSuDYMl1s",
+     "source": "roadmap",
+     "nodeId": "Cxspmb14_0i1tfw-ZLxEu",
+     "videoId": "ObrSuDYMl1s",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/ObrSuDYMl1s"
+    }
+   ],
+   "read": [
+    {
+     "title": "web.dev Learn Responsive Design",
+     "url": "https://web.dev/learn/design",
+     "source": "library",
+     "nodeId": "custom-responsive-and-mobile-first-design"
+    },
+    {
+     "title": "Nuxt.js Fundamentals",
+     "url": "https://vueschool.io/courses/nuxtjs-fundamentals",
+     "source": "roadmap",
+     "nodeId": "BBsXxkbbEG-gnbM1xXKrj"
+    },
+    {
+     "title": "Tanstack Start Docs",
+     "url": "https://tanstack.com/start/latest/docs/framework/react/overview",
+     "source": "roadmap",
+     "nodeId": "f9zlP6lGhfe6HBHVYiySu"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Nuxt.js (part 2/2), Tanstack Start, SSR, SSG, Astro. Web Design: Responsive and Mobile-First Design."
+  },
+  {
+   "week": 24,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-05-31",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "TypeScript Full Course for Beginners | Complete All-in-One Tutorial | 8 Hours",
+     "url": "https://www.youtube.com/watch?v=gieEQFIfgYc",
+     "source": "library",
+     "nodeId": "NQ95TJCe3E1IwEuBa__D6",
+     "videoId": "gieEQFIfgYc",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/gieEQFIfgYc"
+    },
+    {
+     "title": "React Router - Complete tutorial",
+     "url": "https://www.youtube.com/watch?v=oTIJunBa6MA",
+     "source": "roadmap",
+     "nodeId": "KJRkrFZIihCUBrOf579EU",
+     "videoId": "oTIJunBa6MA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/oTIJunBa6MA"
+    }
+   ],
+   "read": [
+    {
+     "title": "TypeScript Handbook",
+     "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+     "source": "library",
+     "nodeId": "NQ95TJCe3E1IwEuBa__D6"
+    },
+    {
+     "title": "Type checking",
+     "url": "https://finchtrade.com/glossary/type-checking",
+     "source": "roadmap",
+     "nodeId": "NQ95TJCe3E1IwEuBa__D6"
+    },
+    {
+     "title": "A Complete Guide to Routing in React",
+     "url": "https://hygraph.com/blog/routing-in-react",
+     "source": "roadmap",
+     "nodeId": "KJRkrFZIihCUBrOf579EU"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Type Checkers. Web Design: Breakpoints. continue: Full Stack Open - Part 9 (TypeScript)."
+  },
+  {
+   "week": 25,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-06-07",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "How To Deploy a Website (to the internet)",
+     "url": "https://www.youtube.com/watch?v=NBrQp6-721c",
+     "source": "roadmap",
+     "nodeId": "A1ZUy16cVRYqmHxoCtUb0",
+     "videoId": "NBrQp6-721c",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/NBrQp6-721c"
+    },
+    {
+     "title": "What is Cloudflare?",
+     "url": "https://www.youtube.com/watch?v=XHvmX3FhTwU",
+     "source": "roadmap",
+     "nodeId": "_Uh-UFNe2wP2TV0x2lKY_",
+     "videoId": "XHvmX3FhTwU",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/XHvmX3FhTwU"
+    }
+   ],
+   "read": [
+    {
+     "title": "Cloudflare Pages",
+     "url": "https://www.cloudflare.com/products/pages/",
+     "source": "library",
+     "nodeId": "_Uh-UFNe2wP2TV0x2lKY_",
+     "cost": "free-tier"
+    },
+    {
+     "title": "GSAP docs",
+     "url": "https://gsap.com/docs/v3/",
+     "source": "library",
+     "nodeId": "custom-motion-and-micro-interactions"
+    },
+    {
+     "title": "Motion (Framer Motion) docs",
+     "url": "https://motion.dev/docs",
+     "source": "library",
+     "nodeId": "custom-motion-and-micro-interactions"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Deployment, Cloudflare, Design Systems, Performance, Lighthouse. Web Design: Motion and Micro-interactions."
+  },
+  {
+   "week": 26,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-06-14",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Understand Browser Dev Tools Network Tab (and avoid these mistakes...)",
+     "url": "https://www.youtube.com/watch?v=2CC0fugc_2o",
+     "source": "roadmap",
+     "nodeId": "JWU9jc12_ewaIKt3qWLcp",
+     "videoId": "2CC0fugc_2o",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/2CC0fugc_2o"
+    },
+    {
+     "title": "What is a service workers",
+     "url": "https://www.youtube.com/watch?v=A6MHtKkA0CA",
+     "source": "roadmap",
+     "nodeId": "66ya3WdtlkjQyBTc3Lein",
+     "videoId": "A6MHtKkA0CA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/A6MHtKkA0CA"
+    }
+   ],
+   "read": [
+    {
+     "title": "What are browser developer tools?",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools",
+     "source": "roadmap",
+     "nodeId": "JWU9jc12_ewaIKt3qWLcp"
+    },
+    {
+     "title": "Service Worker API",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
+     "source": "roadmap",
+     "nodeId": "66ya3WdtlkjQyBTc3Lein"
+    },
+    {
+     "title": "Cache-Control header",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control",
+     "source": "roadmap",
+     "nodeId": "tWDmeXItfQDxB8Jij_V4L"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: DevTools Usage, Service Workers, Cache-Control, Streamed Responses. Web Design: Image and Asset Optimization."
+  },
+  {
+   "week": 27,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-06-21",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Welcome to design systems - Lesson 1 : Introduction to design systems",
+     "url": "https://www.youtube.com/watch?v=YLo6g58vUm0",
+     "source": "library",
+     "nodeId": "4PrkkoZ5fY-oow0O-bVhu",
+     "videoId": "YLo6g58vUm0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/YLo6g58vUm0"
+    },
+    {
+     "title": "Web Components Crash Course",
+     "url": "https://www.youtube.com/watch?v=PCWaFLy3VUo",
+     "source": "roadmap",
+     "nodeId": "ruoFa3M4bUE3Dg6GXSiUI",
+     "videoId": "PCWaFLy3VUo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/PCWaFLy3VUo"
+    }
+   ],
+   "read": [
+    {
+     "title": "Material Design 3",
+     "url": "https://m3.material.io/",
+     "source": "library",
+     "nodeId": "4PrkkoZ5fY-oow0O-bVhu"
+    },
+    {
+     "title": "Web Components - MDN",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/Web_Components",
+     "source": "roadmap",
+     "nodeId": "ruoFa3M4bUE3Dg6GXSiUI"
+    },
+    {
+     "title": "Using Templates and Slots - MDN",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_templates_and_slots",
+     "source": "roadmap",
+     "nodeId": "Hk8AVonOd693_y1sykPqd"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Web Components, HTML Templates, Custom Elements, Shadow DOM. Web Design: What is a Design System?, What is Atomic Design."
+  },
+  {
+   "week": 28,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-06-28",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Learn Accessibility - Full a11y Tutorial",
+     "url": "https://www.youtube.com/watch?v=e2nkq3h1P68",
+     "source": "library",
+     "nodeId": "e-k6EhoxYG9h0x6vWOrDh",
+     "videoId": "e2nkq3h1P68",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/e2nkq3h1P68"
+    },
+    {
+     "title": "GraphQL Course for Beginners",
+     "url": "https://www.youtube.com/watch?v=ed8SzALpx1Q",
+     "source": "roadmap",
+     "nodeId": "L7AllJfKvClaam3y-u6DP",
+     "videoId": "ed8SzALpx1Q",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/ed8SzALpx1Q"
+    }
+   ],
+   "read": [
+    {
+     "title": "Apple Human Interface Guidelines",
+     "url": "https://developer.apple.com/design/human-interface-guidelines",
+     "source": "library",
+     "nodeId": "1RJrMVJf_3clM7E5OML-f"
+    },
+    {
+     "title": "Introduction to GraphQL",
+     "url": "https://thenewstack.io/introduction-to-graphql/",
+     "source": "roadmap",
+     "nodeId": "L7AllJfKvClaam3y-u6DP"
+    },
+    {
+     "title": "Apollo Website",
+     "url": "https://www.apollographql.com",
+     "source": "roadmap",
+     "nodeId": "5eUbDdOTOfaOhUlZAmmXW"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: GraphQL, Apollo, Accessibility, PWAs, Mobile Apps. Web Design: Token, Design Principles."
+  },
+  {
+   "week": 29,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-07-05",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Create a Desktop App With JavaScript & Electron",
+     "url": "https://www.youtube.com/watch?v=ML743nrkMHw",
+     "source": "roadmap",
+     "nodeId": "mQHpSyMR4Rra4mqAslgiS",
+     "videoId": "ML743nrkMHw",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/ML743nrkMHw"
+    },
+    {
+     "title": "Flutter course for beginners",
+     "url": "https://www.youtube.com/watch?v=VPvVD8t02U8",
+     "source": "roadmap",
+     "nodeId": "dIQXjFEUAJAGxxfAYceHU",
+     "videoId": "VPvVD8t02U8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/VPvVD8t02U8"
+    }
+   ],
+   "read": [
+    {
+     "title": "React Native Website",
+     "url": "https://reactnative.dev/",
+     "source": "roadmap",
+     "nodeId": "dsTegXTyupjS8iU6I7Xiv"
+    },
+    {
+     "title": "Electron Website",
+     "url": "https://www.electronjs.org/",
+     "source": "roadmap",
+     "nodeId": "KMA7NkxFbPoUDtFnGBFnj"
+    },
+    {
+     "title": "Electron Docs",
+     "url": "https://www.electronjs.org/docs/latest/",
+     "source": "roadmap",
+     "nodeId": "mQHpSyMR4Rra4mqAslgiS"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: React Native, Desktop Apps, Electron, Tauri. Web Design: Tone of Voice, Microcopy Guidelines."
+  },
+  {
+   "week": 30,
+   "phase": "Phase 1: Frontend",
+   "start": "2027-07-12",
+   "sprint": true,
+   "watch": [],
+   "read": [
+    {
+     "title": "roadmap.sh Frontend project ideas",
+     "url": "https://roadmap.sh/frontend/projects",
+     "source": "library"
+    }
+   ],
+   "practice": [],
+   "note": "Project sprint: no new topics; ship React API App (README, screenshots, live link). Web Design: Buttons, Cards."
+  },
+  {
+   "week": 31,
+   "phase": "Phase 2: Backend",
+   "start": "2027-07-19",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "How to Become a Good Backend Engineer (Fundamentals)",
+     "url": "https://www.youtube.com/watch?v=V3ZPPPKEipA",
+     "source": "library",
+     "videoId": "V3ZPPPKEipA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/V3ZPPPKEipA"
+    },
+    {
+     "title": "Node.js and Express.js - Full Course",
+     "url": "https://www.youtube.com/watch?v=Oe421EPjeBE",
+     "source": "library",
+     "videoId": "Oe421EPjeBE",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/Oe421EPjeBE"
+    }
+   ],
+   "read": [
+    {
+     "title": "Express guide",
+     "url": "https://expressjs.com/en/starter/installing/",
+     "source": "library"
+    },
+    {
+     "title": "Node.js Learn",
+     "url": "https://nodejs.org/learn",
+     "source": "library"
+    },
+    {
+     "title": "What is backend? A comprehensive intro to server-side development",
+     "url": "https://alokai.com/blog/what-is-backend",
+     "source": "roadmap",
+     "nodeId": "SiYUdtYMDImRPmV2_XPkH"
+    }
+   ],
+   "practice": [],
+   "note": "Phase 2: Backend starts: pick the full course below as this phase's backbone and work through it a little each week. Focus: Introduction, How does the internet work?, Go, What is HTTP?, What is Domain Name?.... Web Design: Forms, Performing a Visual Audit."
+  },
+  {
+   "week": 32,
+   "phase": "Phase 2: Backend",
+   "start": "2027-07-26",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "HTML Full Course for Beginners",
+     "url": "https://www.youtube.com/watch?v=mJgBOIoGihA",
+     "source": "roadmap",
+     "nodeId": "9-pCsW650T1mfj5dmRB9L",
+     "videoId": "mJgBOIoGihA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/mJgBOIoGihA"
+    },
+    {
+     "title": "CSS Tutorial – Full Course for Beginners",
+     "url": "https://www.youtube.com/watch?v=OXGznpKZ_sA",
+     "source": "roadmap",
+     "nodeId": "utA1W2O6pzoV_LbtDE5DN",
+     "videoId": "OXGznpKZ_sA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/OXGznpKZ_sA"
+    }
+   ],
+   "read": [
+    {
+     "title": "CS50's Web Programming with Python and JavaScript",
+     "url": "https://cs50.harvard.edu/web/",
+     "source": "library",
+     "nodeId": "2f0ZO6GJElfZ2Eis28Hzg"
+    },
+    {
+     "title": "Storybook docs",
+     "url": "https://storybook.js.org/docs",
+     "source": "library",
+     "nodeId": "VeLiPzbGr22_Mh_8T2Gnf"
+    },
+    {
+     "title": "What Is Front-End Development?",
+     "url": "https://cloudinary.com/guides/front-end-development/front-end-development-the-complete-guide",
+     "source": "roadmap",
+     "nodeId": "oyg5g4-cY5EBEUgVkjnL3"
+    }
+   ],
+   "practice": [
+    {
+     "title": "Exercism",
+     "url": "https://exercism.org/",
+     "source": "library",
+     "nodeId": "2f0ZO6GJElfZ2Eis28Hzg"
+    }
+   ],
+   "note": "Focus: Frontend Basics, HTML, CSS, Pick a Backend Language (part 1/3). Web Design: Component Catalog."
+  },
+  {
+   "week": 33,
+   "phase": "Phase 2: Backend",
+   "start": "2027-08-02",
+   "sprint": false,
+   "watch": [],
+   "read": [
+    {
+     "title": "Awwwards (inspiration)",
+     "url": "https://www.awwwards.com/websites/",
+     "source": "library",
+     "nodeId": "custom-landing-page-patterns"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Pick a Backend Language (part 2/3). Web Design: Landing Page Patterns. continue: CS50's Web Programming with Python and JavaScript (topic part 2/3)."
+  },
+  {
+   "week": 34,
+   "phase": "Phase 2: Backend",
+   "start": "2027-08-09",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "JavaScript Crash Course for Beginners",
+     "url": "https://youtu.be/hdI2bqOjy3c?t=2",
+     "source": "roadmap",
+     "nodeId": "8-lO-v6jCYYoklEJXULxN",
+     "videoId": "hdI2bqOjy3c",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/hdI2bqOjy3c"
+    },
+    {
+     "title": "Python Full Course for free",
+     "url": "https://www.youtube.com/watch?v=ix9cRaBkVe0",
+     "source": "roadmap",
+     "nodeId": "J_sVHsD72Yzyqb9KCIvAY",
+     "videoId": "ix9cRaBkVe0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/ix9cRaBkVe0"
+    }
+   ],
+   "read": [
+    {
+     "title": "CS50x: Introduction to Computer Science",
+     "url": "https://cs50.harvard.edu/x/",
+     "source": "library",
+     "nodeId": "J_sVHsD72Yzyqb9KCIvAY"
+    },
+    {
+     "title": "Automate the Boring Stuff",
+     "url": "https://automatetheboringstuff.com/",
+     "source": "roadmap",
+     "nodeId": "J_sVHsD72Yzyqb9KCIvAY"
+    },
+    {
+     "title": "Why version control? (Interactive Lesson)",
+     "url": "https://inter-git.com/lessons/introduction",
+     "source": "roadmap",
+     "nodeId": "ezdqQW9wTUw93F6kjOzku"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Pick a Backend Language (part 3/3), JavaScript, Python, Version Control Systems, JavaScript.... Web Design: Design Handoff to Code. continue: Full Stack Open - Part 3 (Node.js + Express); continue: Node.js and Express.js - Full Course - Express routing + middleware sections; continue: CS50's Web Programming with Python and JavaScript (topic part 3/3)."
+  },
+  {
+   "week": 35,
+   "phase": "Phase 2: Backend",
+   "start": "2027-08-16",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "SQL Tutorial - Full Database Course for Beginners",
+     "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+     "source": "library",
+     "nodeId": "r45b461NxLN6wBODJ5CNP",
+     "videoId": "HXV3zeQKqGY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/HXV3zeQKqGY"
+    },
+    {
+     "title": "Showcases: the new portfolio case study",
+     "url": "https://www.youtube.com/watch?v=zMGah34LgnU",
+     "source": "library",
+     "nodeId": "custom-portfolio-case-studies",
+     "videoId": "zMGah34LgnU",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/zMGah34LgnU"
+    }
+   ],
+   "read": [
+    {
+     "title": "GitLab",
+     "url": "https://about.gitlab.com/",
+     "source": "roadmap",
+     "nodeId": "NvUcSDWBhzJZ31nzT4UlE"
+    },
+    {
+     "title": "GitHub Documentation",
+     "url": "https://docs.github.com",
+     "source": "roadmap",
+     "nodeId": "ptD8EVqwFUYr4W5A_tABY"
+    },
+    {
+     "title": "Relational Databases",
+     "url": "https://www.ibm.com/cloud/learn/relational-databases",
+     "source": "roadmap",
+     "nodeId": "r45b461NxLN6wBODJ5CNP"
+    }
+   ],
+   "practice": [
+    {
+     "title": "SQLBolt",
+     "url": "https://sqlbolt.com/",
+     "source": "library",
+     "nodeId": "r45b461NxLN6wBODJ5CNP"
+    }
+   ],
+   "note": "Focus: Repo Hosting Services, GitHub, Relational Databases (part 1/2). Web Design: Portfolio Case Studies."
+  },
+  {
+   "week": 36,
+   "phase": "Phase 2: Backend",
+   "start": "2027-08-23",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What is Relational Database",
+     "url": "https://youtu.be/OqjJjpjDRLc",
+     "source": "roadmap",
+     "nodeId": "r45b461NxLN6wBODJ5CNP",
+     "videoId": "OqjJjpjDRLc",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/OqjJjpjDRLc"
+    },
+    {
+     "title": "Database Migrations Explained",
+     "url": "https://www.youtube.com/watch?v=mMsZPZKNc4g",
+     "source": "roadmap",
+     "nodeId": "MOLAXgs0CMCT7o84L0EaK",
+     "videoId": "mMsZPZKNc4g",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/mMsZPZKNc4g"
+    }
+   ],
+   "read": [
+    {
+     "title": "Neon (free tier)",
+     "url": "https://neon.com/pricing",
+     "source": "library",
+     "nodeId": "FihTrMO56kj9jT8O_pO2T",
+     "cost": "free-tier"
+    },
+    {
+     "title": "PostgreSQL Tutorial (official)",
+     "url": "https://www.postgresql.org/docs/current/tutorial.html",
+     "source": "library",
+     "nodeId": "FihTrMO56kj9jT8O_pO2T"
+    },
+    {
+     "title": "Intro To Relational Databases",
+     "url": "https://www.udacity.com/course/intro-to-relational-databases--ud197",
+     "source": "roadmap",
+     "nodeId": "r45b461NxLN6wBODJ5CNP"
+    }
+   ],
+   "practice": [
+    {
+     "title": "Select Star SQL",
+     "url": "https://selectstarsql.com/",
+     "source": "library",
+     "nodeId": "FihTrMO56kj9jT8O_pO2T"
+    }
+   ],
+   "note": "Focus: Relational Databases (part 2/2), Migrations, PostgreSQL, REST. continue: SQL Tutorial - Full Database Course for Beginners - joins + aggregation sections."
+  },
+  {
+   "week": 37,
+   "phase": "Phase 2: Backend",
+   "start": "2027-08-30",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "REST API vs JSON API - Which Should You Use?",
+     "url": "https://www.youtube.com/watch?v=0oXYLzuucwE",
+     "source": "roadmap",
+     "nodeId": "sNceS4MpSIjRkWhNDmrFg",
+     "videoId": "0oXYLzuucwE",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/0oXYLzuucwE"
+    },
+    {
+     "title": "REST vs SOAP",
+     "url": "https://www.youtube.com/watch?v=_fq8Ye8kodA",
+     "source": "roadmap",
+     "nodeId": "sSNf93azjuyMzQqIHE0Rh",
+     "videoId": "_fq8Ye8kodA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/_fq8Ye8kodA"
+    }
+   ],
+   "read": [
+    {
+     "title": "JSON API Recommendations and Best Practices",
+     "url": "https://jsonapi.org/recommendations/",
+     "source": "roadmap",
+     "nodeId": "sNceS4MpSIjRkWhNDmrFg"
+    },
+    {
+     "title": "SOAP Web Services Tutorial for Beginners",
+     "url": "https://www.guru99.com/soap-simple-object-access-protocol.html",
+     "source": "roadmap",
+     "nodeId": "sSNf93azjuyMzQqIHE0Rh"
+    },
+    {
+     "title": "What Is GRPC?",
+     "url": "https://www.wallarm.com/what/the-concept-of-grpc",
+     "source": "roadmap",
+     "nodeId": "J-TOE2lT4At1mSdNoxPS1"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: JSON APIs, SOAP, gRPC, N+1 Problem."
+  },
+  {
+   "week": 38,
+   "phase": "Phase 2: Backend",
+   "start": "2027-09-06",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Good APIs Vs Bad APIs: 7 Tips for API Design",
+     "url": "https://www.youtube.com/watch?v=_gQaygjm_hg",
+     "source": "library",
+     "nodeId": "EwvLPSI6AlZ4TnNIJTZA4",
+     "videoId": "_gQaygjm_hg",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/_gQaygjm_hg"
+    },
+    {
+     "title": "What is an API (in 5 minutes)",
+     "url": "https://www.youtube.com/watch?v=ByGJQzlzxQg",
+     "source": "roadmap",
+     "nodeId": "EwvLPSI6AlZ4TnNIJTZA4",
+     "videoId": "ByGJQzlzxQg",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/ByGJQzlzxQg"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is an API?",
+     "url": "https://aws.amazon.com/what-is/api/",
+     "source": "roadmap",
+     "nodeId": "EwvLPSI6AlZ4TnNIJTZA4"
+    },
+    {
+     "title": "GraphQL",
+     "url": "https://graphql.org/",
+     "source": "roadmap",
+     "nodeId": "zp3bq38tMnutT2N0tktOW"
+    },
+    {
+     "title": "OpenAPI Specification Website",
+     "url": "https://swagger.io/specification/",
+     "source": "roadmap",
+     "nodeId": "9cD5ag1L0GqHx4_zxc5JX"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Learn about APIs, GraphQL, Open API Specs. continue: Node.js and Express.js - Full Course - REST API project section."
+  },
+  {
+   "week": 39,
+   "phase": "Phase 2: Backend",
+   "start": "2027-09-13",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Session vs Token Authentication in 100 Seconds",
+     "url": "https://www.youtube.com/watch?v=UBUNrFtufWo",
+     "source": "library",
+     "nodeId": "PY9G7KQy8bF6eIdr1ydHf",
+     "videoId": "UBUNrFtufWo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/UBUNrFtufWo"
+    },
+    {
+     "title": "Node.js JWT Authentication Tutorial",
+     "url": "https://www.youtube.com/watch?v=mbsmsi7l3r4",
+     "source": "roadmap",
+     "nodeId": "UxS_mzVUjLigEwKrXnEeB",
+     "videoId": "mbsmsi7l3r4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/mbsmsi7l3r4"
+    }
+   ],
+   "read": [
+    {
+     "title": "OWASP Cheat Sheet Series",
+     "url": "https://cheatsheetseries.owasp.org/",
+     "source": "library",
+     "nodeId": "PY9G7KQy8bF6eIdr1ydHf"
+    },
+    {
+     "title": "Basic Authentication",
+     "url": "https://roadmap.sh/guides/basic-authentication",
+     "source": "roadmap",
+     "nodeId": "PY9G7KQy8bF6eIdr1ydHf"
+    },
+    {
+     "title": "JWT Security Best Practices",
+     "url": "https://curity.io/resources/learn/jwt-best-practices/",
+     "source": "roadmap",
+     "nodeId": "UxS_mzVUjLigEwKrXnEeB"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Authentication, JWT, OAuth, Basic Authentication."
+  },
+  {
+   "week": 40,
+   "phase": "Phase 2: Backend",
+   "start": "2027-09-20",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Why is JWT popular?",
+     "url": "https://www.youtube.com/watch?v=P2CPd9ynFLg",
+     "source": "roadmap",
+     "nodeId": "0rGj7FThLJZouSQUhnqGW",
+     "videoId": "P2CPd9ynFLg",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/P2CPd9ynFLg"
+    },
+    {
+     "title": "How do cookies work?",
+     "url": "https://www.youtube.com/watch?v=rdVPflECed8",
+     "source": "roadmap",
+     "nodeId": "ffzsh8_5yRq85trFt9Xhk",
+     "videoId": "rdVPflECed8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/rdVPflECed8"
+    }
+   ],
+   "read": [
+    {
+     "title": "Token Based Authentication",
+     "url": "https://roadmap.sh/guides/token-authentication",
+     "source": "roadmap",
+     "nodeId": "0rGj7FThLJZouSQUhnqGW"
+    },
+    {
+     "title": "Session vs Token Authentication",
+     "url": "https://www.section.io/engineering-education/token-based-vs-session-based-authentication/",
+     "source": "roadmap",
+     "nodeId": "ffzsh8_5yRq85trFt9Xhk"
+    },
+    {
+     "title": "SAML Explained in Plain English",
+     "url": "https://www.onelogin.com/learn/saml",
+     "source": "roadmap",
+     "nodeId": "UCHtaePVxS-0kpqlYxbfC"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Token Authentication, Cookie Based Auth, SAML, Caching."
+  },
+  {
+   "week": 41,
+   "phase": "Phase 2: Backend",
+   "start": "2027-09-27",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Linux for Hackers // EP 1 (FREE Linux course for beginners)",
+     "url": "https://www.youtube.com/watch?v=VbEx7B_PTOE",
+     "source": "library",
+     "nodeId": "fekyMpEnaGqjh1Cu4Nyc4",
+     "videoId": "VbEx7B_PTOE",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/VbEx7B_PTOE"
+    },
+    {
+     "title": "Redis Crash Course",
+     "url": "https://www.youtube.com/watch?v=XCsS_NVAa1g",
+     "source": "roadmap",
+     "nodeId": "g8GjkJAhvnSxXTZks0V1g",
+     "videoId": "XCsS_NVAa1g",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/XCsS_NVAa1g"
+    }
+   ],
+   "read": [
+    {
+     "title": "Redis University",
+     "url": "https://university.redis.io/",
+     "source": "library",
+     "nodeId": "g8GjkJAhvnSxXTZks0V1g"
+    },
+    {
+     "title": "Redis Documentation",
+     "url": "https://redis.io/docs/latest/",
+     "source": "roadmap",
+     "nodeId": "g8GjkJAhvnSxXTZks0V1g"
+    },
+    {
+     "title": "OpenID Connect Protocol",
+     "url": "https://auth0.com/docs/authenticate/protocols/openid-connect-protocol",
+     "source": "roadmap",
+     "nodeId": "z3EJBpgGm0_Uj3ymhypbX"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Redis, OpenID, Web Security, Learn about Web Servers, Nginx."
+  },
+  {
+   "week": 42,
+   "phase": "Phase 2: Backend",
+   "start": "2027-10-04",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Everything you need to know about HTTP Caching",
+     "url": "https://www.youtube.com/watch?v=HiBDZgTNpXY",
+     "source": "roadmap",
+     "nodeId": "KWTbEVX_WxS8jmSaAX3Fe",
+     "videoId": "HiBDZgTNpXY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/HiBDZgTNpXY"
+    },
+    {
+     "title": "How Large Language Models Work",
+     "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ",
+     "source": "roadmap",
+     "nodeId": "tUNP5VRKvrPcufPDPPEo8",
+     "videoId": "5sLYAQS9sWQ",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/5sLYAQS9sWQ"
+    }
+   ],
+   "read": [
+    {
+     "title": "Client Side Caching",
+     "url": "https://redis.io/docs/latest/develop/use/client-side-caching/",
+     "source": "roadmap",
+     "nodeId": "KWTbEVX_WxS8jmSaAX3Fe"
+    },
+    {
+     "title": "AI in Software Development - GitHub",
+     "url": "https://github.com/resources/articles/ai-in-software-development",
+     "source": "roadmap",
+     "nodeId": "UTupdqjOyLh7-56_0SXJ8"
+    },
+    {
+     "title": "What is a large language model (LLM)?",
+     "url": "https://www.cloudflare.com/en-gb/learning/ai/what-is-large-language-model/",
+     "source": "roadmap",
+     "nodeId": "tUNP5VRKvrPcufPDPPEo8"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: HTTP Caching, Learn the Basics, How LLMs work, AI vs Traditional Coding, Embeddings...."
+  },
+  {
+   "week": 43,
+   "phase": "Phase 2: Backend",
+   "start": "2027-10-11",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Introducing Claude Code",
+     "url": "https://www.youtube.com/watch?v=AJpK3YTTKZ4",
+     "source": "roadmap",
+     "nodeId": "RcC1fVuePQZ59AsJfeTdR",
+     "videoId": "AJpK3YTTKZ4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/AJpK3YTTKZ4"
+    },
+    {
+     "title": "Automatic code reviews with OpenAI Codex",
+     "url": "https://www.youtube.com/watch?v=HwbSWVg5Ln4&t=83s",
+     "source": "roadmap",
+     "nodeId": "0TMdly8yiqnNR8sx36iqc",
+     "videoId": "HwbSWVg5Ln4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/HwbSWVg5Ln4"
+    }
+   ],
+   "read": [
+    {
+     "title": "Claude Code Overview",
+     "url": "https://code.claude.com/docs/en/overview",
+     "source": "roadmap",
+     "nodeId": "RcC1fVuePQZ59AsJfeTdR"
+    },
+    {
+     "title": "AI in software development: How to use it, benefits, and key trends",
+     "url": "https://appfire.com/resources/blog/ai-in-software-development",
+     "source": "roadmap",
+     "nodeId": "Nx7mjvYgqLpmJ0_iSx5of"
+    },
+    {
+     "title": "AI Code Review: How to Make it Work for You",
+     "url": "https://www.startearly.ai/post/ai-code-review-how-to-make-it-work-for-you",
+     "source": "roadmap",
+     "nodeId": "0TMdly8yiqnNR8sx36iqc"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Claude Code, Applications, Code Reviews, Refactoring, Documentation Generation...."
+  },
+  {
+   "week": 44,
+   "phase": "Phase 2: Backend",
+   "start": "2027-10-18",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "SHA: Secure Hashing Algorithm",
+     "url": "https://www.youtube.com/watch?v=DMtFhACPnTY",
+     "source": "roadmap",
+     "nodeId": "JVN38r5jENoteia3YeIQ3",
+     "videoId": "DMtFhACPnTY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/DMtFhACPnTY"
+    },
+    {
+     "title": "bcrypt explained",
+     "url": "https://www.youtube.com/watch?v=AzA_LTDoFqY",
+     "source": "roadmap",
+     "nodeId": "dlG1bVkDmjI3PEGpkm1xH",
+     "videoId": "AzA_LTDoFqY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/AzA_LTDoFqY"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is SHA?",
+     "url": "https://www.encryptionconsulting.com/education-center/what-is-sha/",
+     "source": "roadmap",
+     "nodeId": "JVN38r5jENoteia3YeIQ3"
+    },
+    {
+     "title": "Wikipedia - scrypt",
+     "url": "https://en.wikipedia.org/wiki/Scrypt",
+     "source": "roadmap",
+     "nodeId": "kGTALrvCpxyVCXHRmkI7s"
+    },
+    {
+     "title": "Understanding bcrypt",
+     "url": "https://auth0.com/blog/hashing-in-action-understanding-bcrypt/",
+     "source": "roadmap",
+     "nodeId": "dlG1bVkDmjI3PEGpkm1xH"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: SHA, scrypt, bcrypt, OWASP Risks, HTTPS."
+  },
+  {
+   "week": 45,
+   "phase": "Phase 2: Backend",
+   "start": "2027-10-25",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What is Retrieval-Augmented Generation? - IBM",
+     "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+     "source": "roadmap",
+     "nodeId": "6PCOCzCbx7jo9wO2Hl2gy",
+     "videoId": "T-D1OfcDW1M",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/T-D1OfcDW1M"
+    },
+    {
+     "title": "SSL, TLS, HTTPS Explained",
+     "url": "https://www.youtube.com/watch?v=j9QmMEWmcfo",
+     "source": "roadmap",
+     "nodeId": "0v3OsaghJEGHeXX0c5kqn",
+     "videoId": "j9QmMEWmcfo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/j9QmMEWmcfo"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is Retrieval-Augmented Generation? - Google",
+     "url": "https://cloud.google.com/use-cases/retrieval-augmented-generation",
+     "source": "roadmap",
+     "nodeId": "6PCOCzCbx7jo9wO2Hl2gy"
+    },
+    {
+     "title": "Wikipedia - SSL/TLS",
+     "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+     "source": "roadmap",
+     "nodeId": "0v3OsaghJEGHeXX0c5kqn"
+    },
+    {
+     "title": "Understanding CORS",
+     "url": "https://rbika.com/blog/understanding-cors",
+     "source": "roadmap",
+     "nodeId": "LU6WUbkWKbPM1rb2_gEqa"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: RAGs, SSL/TLS, CORS, Server Security, CSP...."
+  },
+  {
+   "week": 46,
+   "phase": "Phase 2: Backend",
+   "start": "2027-11-01",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What are AI Agents?",
+     "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI",
+     "source": "roadmap",
+     "nodeId": "w1D3-bSg93ndKK9XJTu7z",
+     "videoId": "F8NKVhkZZWI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/F8NKVhkZZWI"
+    },
+    {
+     "title": "The complete guide to Agent Skills",
+     "url": "https://www.youtube.com/watch?v=fabAI1OKKww",
+     "source": "roadmap",
+     "nodeId": "IWubGe3oquSj882QVnhLU",
+     "videoId": "fabAI1OKKww",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/fabAI1OKKww"
+    }
+   ],
+   "read": [
+    {
+     "title": "What are AI Agents? - IBM",
+     "url": "https://www.ibm.com/think/topics/ai-agents",
+     "source": "roadmap",
+     "nodeId": "w1D3-bSg93ndKK9XJTu7z"
+    },
+    {
+     "title": "MCP: Build Rich-Context AI Apps with Anthropic",
+     "url": "https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/",
+     "source": "roadmap",
+     "nodeId": "mHnI19RgZ57XDEIDaHxD0"
+    },
+    {
+     "title": "AI Agents or Skills? Why the Answer Is ‘Both’",
+     "url": "https://thenewstack.io/ai-agents-or-skills-why-the-answer-is-both/",
+     "source": "roadmap",
+     "nodeId": "IWubGe3oquSj882QVnhLU"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Agents, MCP, Skills, Integration Patterns, Gemini...."
+  },
+  {
+   "week": 47,
+   "phase": "Phase 2: Backend",
+   "start": "2027-11-08",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Learn PostgreSQL Tutorial - Full Course for Beginners",
+     "url": "https://www.youtube.com/watch?v=qw--VYLpxG4",
+     "source": "library",
+     "nodeId": "LJt27onEOeIBomiEMTyKd",
+     "videoId": "qw--VYLpxG4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/qw--VYLpxG4"
+    },
+    {
+     "title": "How to Measure LLM Confidence: Logprobs & Structured Output",
+     "url": "https://www.youtube.com/watch?v=THsGizLHrTs",
+     "source": "roadmap",
+     "nodeId": "GMxPmyatxYmIPRFHfRAnr",
+     "videoId": "THsGizLHrTs",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/THsGizLHrTs"
+    }
+   ],
+   "read": [
+    {
+     "title": "Structured model outputs - OpenAI",
+     "url": "https://platform.openai.com/docs/guides/structured-outputs",
+     "source": "roadmap",
+     "nodeId": "GMxPmyatxYmIPRFHfRAnr"
+    },
+    {
+     "title": "Anthropic: What We Know About the Company Behind Claude AI",
+     "url": "https://builtin.com/articles/anthropic",
+     "source": "roadmap",
+     "nodeId": "Lw2nR7x8PYgq1P5CxPAxi"
+    },
+    {
+     "title": "A Comprehensive Guide to Function Calling in LLMs",
+     "url": "https://thenewstack.io/a-comprehensive-guide-to-function-calling-in-llms/",
+     "source": "roadmap",
+     "nodeId": "Uve-UObgOBfrd-cLayVWe"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Structured Outputs (part 2/2), Anthropic, Function Calling, CI / CD, More about Databases...."
+  },
+  {
+   "week": 48,
+   "phase": "Phase 2: Backend",
+   "start": "2027-11-15",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Why Use an ORM?",
+     "url": "https://www.youtube.com/watch?v=vHt2LC1EM3Q",
+     "source": "roadmap",
+     "nodeId": "Z7jp_Juj5PffSxV7UZcBb",
+     "videoId": "vHt2LC1EM3Q",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/vHt2LC1EM3Q"
+    },
+    {
+     "title": "ACID Explained: Atomic, Consistent, Isolated & Durable",
+     "url": "https://www.youtube.com/watch?v=yaQ5YMWkxq4",
+     "source": "roadmap",
+     "nodeId": "qSAdfaGUfn8mtmDjHJi3z",
+     "videoId": "yaQ5YMWkxq4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/yaQ5YMWkxq4"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is an ORM, how does it work, and how should I use one?",
+     "url": "https://stackoverflow.com/a/1279678",
+     "source": "roadmap",
+     "nodeId": "Z7jp_Juj5PffSxV7UZcBb"
+    },
+    {
+     "title": "What is an ACID Compliant Database?",
+     "url": "https://retool.com/blog/whats-an-acid-compliant-database/",
+     "source": "roadmap",
+     "nodeId": "qSAdfaGUfn8mtmDjHJi3z"
+    },
+    {
+     "title": "What is Normalization in DBMS (SQL)? 1NF, 2NF, 3NF, BCNF Database with Example",
+     "url": "https://www.guru99.com/database-normalization.html",
+     "source": "roadmap",
+     "nodeId": "Ge2SnKBrQQrU-oGLz6TmT"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: ORMs, ACID, Normalization, Failure Modes."
+  },
+  {
+   "week": 49,
+   "phase": "Phase 2: Backend",
+   "start": "2027-11-22",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Integration Testing in Node.js",
+     "url": "https://www.youtube.com/watch?v=r9HdJ8P6GQI",
+     "source": "roadmap",
+     "nodeId": "381Kw1IMRv7CJp-Uf--qd",
+     "videoId": "r9HdJ8P6GQI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/r9HdJ8P6GQI"
+    },
+    {
+     "title": "What is Unit Testing?",
+     "url": "https://youtu.be/x95ez7_V7rA?si=JhCVhcEN7zZOkxdp",
+     "source": "roadmap",
+     "nodeId": "3OYm6b9f6WOrKi4KTOZYK",
+     "videoId": "x95ez7_V7rA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/x95ez7_V7rA"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is Software Testing?",
+     "url": "https://www.guru99.com/software-testing-introduction-importance.html",
+     "source": "roadmap",
+     "nodeId": "STQQbPa7PE3gbjMdL6P-t"
+    },
+    {
+     "title": "Integration Testing",
+     "url": "https://www.guru99.com/integration-testing.html",
+     "source": "roadmap",
+     "nodeId": "381Kw1IMRv7CJp-Uf--qd"
+    },
+    {
+     "title": "What is Unit Testing?",
+     "url": "https://www.guru99.com/unit-testing-guide.html",
+     "source": "roadmap",
+     "nodeId": "3OYm6b9f6WOrKi4KTOZYK"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Testing, Integration Testing, Unit Testing, Functional Testing, Message Brokers. continue: Full Stack Open - Part 4 (testing Express servers)."
+  },
+  {
+   "week": 50,
+   "phase": "Phase 2: Backend",
+   "start": "2027-11-29",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
+     "url": "https://www.youtube.com/watch?v=3c-iBn73dDE",
+     "source": "library",
+     "nodeId": "31ZlpfIPr9-5vYZqvjUeL",
+     "videoId": "3c-iBn73dDE",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/3c-iBn73dDE"
+    },
+    {
+     "title": "System Design for Beginners Course",
+     "url": "https://www.youtube.com/watch?v=m8Icp_Cid5o",
+     "source": "library",
+     "nodeId": "tHiUpG9LN35E5RaHddMv5",
+     "videoId": "m8Icp_Cid5o",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/m8Icp_Cid5o"
+    }
+   ],
+   "read": [
+    {
+     "title": "Docker: Get started",
+     "url": "https://docs.docker.com/learn/",
+     "source": "library",
+     "nodeId": "31ZlpfIPr9-5vYZqvjUeL"
+    },
+    {
+     "title": "Apache Kafka",
+     "url": "https://kafka.apache.org/quickstart",
+     "source": "roadmap",
+     "nodeId": "VoYSis1F1ZfTxMlQlXQKB"
+    },
+    {
+     "title": "14 Architectural Patterns to know - Red Hat",
+     "url": "https://www.redhat.com/architect/14-software-architecture-patterns",
+     "source": "roadmap",
+     "nodeId": "tHiUpG9LN35E5RaHddMv5"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Kafka, Architectural Patterns, LXC, Profiling Performance."
+  },
+  {
+   "week": 51,
+   "phase": "Phase 2: Backend",
+   "start": "2027-12-06",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Monolithic vs Microservice Architecture",
+     "url": "https://www.youtube.com/watch?v=NdeTGlZ__Do",
+     "source": "roadmap",
+     "nodeId": "Ke522R-4k6TDeiDRyZbbU",
+     "videoId": "NdeTGlZ__Do",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/NdeTGlZ__Do"
+    },
+    {
+     "title": "Microservices explained in 5 minutes",
+     "url": "https://www.youtube.com/watch?v=lL_j7ilk7rc",
+     "source": "roadmap",
+     "nodeId": "K55h3aqOGe6-hgVhiFisT",
+     "videoId": "lL_j7ilk7rc",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/lL_j7ilk7rc"
+    }
+   ],
+   "read": [
+    {
+     "title": "Pattern: Monolithic Architecture",
+     "url": "https://microservices.io/patterns/monolithic.html",
+     "source": "roadmap",
+     "nodeId": "Ke522R-4k6TDeiDRyZbbU"
+    },
+    {
+     "title": "Pattern: Microservice Architecture",
+     "url": "https://microservices.io/patterns/microservices.html",
+     "source": "roadmap",
+     "nodeId": "K55h3aqOGe6-hgVhiFisT"
+    },
+    {
+     "title": "What is SOA?",
+     "url": "https://aws.amazon.com/what-is/service-oriented-architecture/",
+     "source": "roadmap",
+     "nodeId": "tObmzWpjsJtK4GWhx6pwB"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Monolith, Microservices, SOA, Serverless."
+  },
+  {
+   "week": 52,
+   "phase": "Phase 2: Backend",
+   "start": "2027-12-13",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What is a Service Mesh?",
+     "url": "https://www.youtube.com/watch?v=vh1YtWjfcyk",
+     "source": "roadmap",
+     "nodeId": "n14b7sfTOwsjKTpFC9EZ2",
+     "videoId": "vh1YtWjfcyk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/vh1YtWjfcyk"
+    },
+    {
+     "title": "Every Developer NEEDS To Know 12-Factor App Principles",
+     "url": "https://www.youtube.com/watch?v=FryJt0Tbt9Q",
+     "source": "roadmap",
+     "nodeId": "8DmabQJXlrT__COZrDVTV",
+     "videoId": "FryJt0Tbt9Q",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/FryJt0Tbt9Q"
+    }
+   ],
+   "read": [
+    {
+     "title": "Render (free tier)",
+     "url": "https://render.com/pricing",
+     "source": "library",
+     "nodeId": "8DmabQJXlrT__COZrDVTV",
+     "cost": "free-tier"
+    },
+    {
+     "title": "What is a Service Mesh (AWS blog)?",
+     "url": "https://aws.amazon.com/what-is/service-mesh/",
+     "source": "roadmap",
+     "nodeId": "n14b7sfTOwsjKTpFC9EZ2"
+    },
+    {
+     "title": "The Twelve-Factor App",
+     "url": "https://12factor.net/",
+     "source": "roadmap",
+     "nodeId": "8DmabQJXlrT__COZrDVTV"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Service Mesh, Twelve Factor Apps, Search Engines, Elasticsearch."
+  },
+  {
+   "week": 53,
+   "phase": "Phase 2: Backend",
+   "start": "2027-12-20",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Server-Sent Events | Postman Level Up",
+     "url": "https://www.youtube.com/watch?v=KrE044J8jEQ&t=1s",
+     "source": "roadmap",
+     "nodeId": "RUSdlokJUcEYbCvq5FJBJ",
+     "videoId": "KrE044J8jEQ",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/KrE044J8jEQ"
+    },
+    {
+     "title": "A Beginners Guide to WebSockets",
+     "url": "https://www.youtube.com/watch?v=8ARodQ4Wlf4",
+     "source": "roadmap",
+     "nodeId": "sVuIdAe08IWJVqAt4z-ag",
+     "videoId": "8ARodQ4Wlf4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/8ARodQ4Wlf4"
+    }
+   ],
+   "read": [
+    {
+     "title": "Real-time Data - Wiki",
+     "url": "https://en.wikipedia.org/wiki/Real-time_data",
+     "source": "roadmap",
+     "nodeId": "5XGvep2qoti31bsyqNzrU"
+    },
+    {
+     "title": "Server Sent Events - MDN",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events",
+     "source": "roadmap",
+     "nodeId": "RUSdlokJUcEYbCvq5FJBJ"
+    },
+    {
+     "title": "WebSocket vs. SSE: Full Comparison for Real-Time Apps",
+     "url": "https://roadmap.sh/network-engineer/websocket-vs-sse",
+     "source": "roadmap",
+     "nodeId": "sVuIdAe08IWJVqAt4z-ag"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Real-Time Data, Server Sent Events, WebSockets, Long / Short Polling."
+  },
+  {
+   "week": 54,
+   "phase": "Phase 2: Backend",
+   "start": "2027-12-27",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Database Scaling Strategies for Beginners",
+     "url": "https://www.youtube.com/watch?v=dkhOZOmV7Fo",
+     "source": "roadmap",
+     "nodeId": "95d9itpUZ4s9roZN8kG9x",
+     "videoId": "dkhOZOmV7Fo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/dkhOZOmV7Fo"
+    },
+    {
+     "title": "Database Indexing Explained",
+     "url": "https://www.youtube.com/watch?v=-qNSXK7s7_w",
+     "source": "roadmap",
+     "nodeId": "y-xkHFE9YzhNIX3EiWspL",
+     "videoId": "-qNSXK7s7_w",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/-qNSXK7s7_w"
+    }
+   ],
+   "read": [
+    {
+     "title": "Horizontal vs. Vertical Scaling - How to Scale a Database",
+     "url": "https://www.freecodecamp.org/news/horizontal-vs-vertical-scaling-in-database/",
+     "source": "roadmap",
+     "nodeId": "95d9itpUZ4s9roZN8kG9x"
+    },
+    {
+     "title": "What is a Database Index?",
+     "url": "https://www.codecademy.com/article/sql-indexes",
+     "source": "roadmap",
+     "nodeId": "y-xkHFE9YzhNIX3EiWspL"
+    },
+    {
+     "title": "Data Replication? - IBM",
+     "url": "https://www.ibm.com/topics/data-replication",
+     "source": "roadmap",
+     "nodeId": "wrl7HHWXOaxoKVlNZxZ6d"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Scaling Databases, Database Indexes, Data Replication, Sharding Strategies."
+  },
+  {
+   "week": 55,
+   "phase": "Phase 2: Backend",
+   "start": "2028-01-03",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What is CAP Theorem?",
+     "url": "https://www.youtube.com/watch?v=_RbsFXWRZ10",
+     "source": "roadmap",
+     "nodeId": "LAdKDJ4LcMaDWqslMvE8X",
+     "videoId": "_RbsFXWRZ10",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/_RbsFXWRZ10"
+    },
+    {
+     "title": "How do NoSQL Databases work",
+     "url": "https://www.youtube.com/watch?v=0buKQHokLK8",
+     "source": "roadmap",
+     "nodeId": "F8frGuv1dunOdcVJ_IiGs",
+     "videoId": "0buKQHokLK8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/0buKQHokLK8"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is CAP Theorem?",
+     "url": "https://www.bmc.com/blogs/cap-theorem/",
+     "source": "roadmap",
+     "nodeId": "LAdKDJ4LcMaDWqslMvE8X"
+    },
+    {
+     "title": "Types of NoSQL Databases: How to Choose the Right One",
+     "url": "https://roadmap.sh/backend/types-of-nosql-databases",
+     "source": "roadmap",
+     "nodeId": "F8frGuv1dunOdcVJ_IiGs"
+    },
+    {
+     "title": "MongoDB Online Sandbox",
+     "url": "https://mongoplayground.net/",
+     "source": "roadmap",
+     "nodeId": "28U6q_X-NTYf7OSKHjoWH"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: CAP Theorem, NoSQL Databases, Redis, MongoDB."
+  },
+  {
+   "week": 56,
+   "phase": "Phase 2: Backend",
+   "start": "2028-01-10",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Firebase in 100 seconds",
+     "url": "https://www.youtube.com/watch?v=vAoB4VbhRzM",
+     "source": "roadmap",
+     "nodeId": "RyJFLLGieJ8Xjt-DlIayM",
+     "videoId": "vAoB4VbhRzM",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/vAoB4VbhRzM"
+    },
+    {
+     "title": "Neo4j in 100 Seconds",
+     "url": "https://www.youtube.com/watch?v=T6L9EoBy8Zk",
+     "source": "roadmap",
+     "nodeId": "BTNJfWemFKEeNeTyENXui",
+     "videoId": "T6L9EoBy8Zk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/T6L9EoBy8Zk"
+    }
+   ],
+   "read": [
+    {
+     "title": "Supabase (free tier)",
+     "url": "https://supabase.com/pricing",
+     "source": "library",
+     "nodeId": "RyJFLLGieJ8Xjt-DlIayM",
+     "cost": "free-tier"
+    },
+    {
+     "title": "Firebase Documentation",
+     "url": "https://firebase.google.com/docs",
+     "source": "roadmap",
+     "nodeId": "RyJFLLGieJ8Xjt-DlIayM"
+    },
+    {
+     "title": "Neo4j Website",
+     "url": "https://neo4j.com",
+     "source": "roadmap",
+     "nodeId": "BTNJfWemFKEeNeTyENXui"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Firebase, Neo4j, ClickHouse, Influx DB."
+  },
+  {
+   "week": 57,
+   "phase": "Phase 2: Backend",
+   "start": "2028-01-17",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Scaling Distributed Systems - Software Architecture Introduction",
+     "url": "https://www.youtube.com/watch?v=gxfERVP18-g",
+     "source": "roadmap",
+     "nodeId": "SHmbcMRsc3SygEDksJQBD",
+     "videoId": "gxfERVP18-g",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/gxfERVP18-g"
+    },
+    {
+     "title": "What is observability?",
+     "url": "https://www.youtube.com/watch?v=--17See0KHs",
+     "source": "roadmap",
+     "nodeId": "Z01E67D6KjrShvQCHjGR7",
+     "videoId": "--17See0KHs",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/--17See0KHs"
+    }
+   ],
+   "read": [
+    {
+     "title": "The System Design Primer",
+     "url": "https://github.com/donnemartin/system-design-primer",
+     "source": "library",
+     "nodeId": "SHmbcMRsc3SygEDksJQBD"
+    },
+    {
+     "title": "Scalable Architecture: A Definition and How-To Guide",
+     "url": "https://www.sentinelone.com/blog/scalable-architecture/",
+     "source": "roadmap",
+     "nodeId": "SHmbcMRsc3SygEDksJQBD"
+    },
+    {
+     "title": "DataDog Docs",
+     "url": "https://docs.datadoghq.com/",
+     "source": "roadmap",
+     "nodeId": "Z01E67D6KjrShvQCHjGR7"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Building For Scale, Observability, Graceful Degradation, Instrumentation."
+  },
+  {
+   "week": 58,
+   "phase": "Phase 2: Backend",
+   "start": "2028-01-24",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Throttling vs Debouncing",
+     "url": "https://www.youtube.com/watch?v=tJhA0DrH5co",
+     "source": "roadmap",
+     "nodeId": "qAu-Y4KI2Z_y-EqiG86cR",
+     "videoId": "tJhA0DrH5co",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/tJhA0DrH5co"
+    },
+    {
+     "title": "What is Back Pressure",
+     "url": "https://www.youtube.com/watch?v=viTGm_cV7lE",
+     "source": "roadmap",
+     "nodeId": "JansCqGDyXecQkD1K7E7e",
+     "videoId": "viTGm_cV7lE",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/viTGm_cV7lE"
+    }
+   ],
+   "read": [
+    {
+     "title": "Throttling - AWS Well-Architected Framework",
+     "url": "https://docs.aws.amazon.com/wellarchitected/2022-03-31/framework/rel_mitigate_interaction_failure_throttle_requests.html",
+     "source": "roadmap",
+     "nodeId": "qAu-Y4KI2Z_y-EqiG86cR"
+    },
+    {
+     "title": "Handling Backpressure in Node.js Streams",
+     "url": "https://nodejs.org/learn/modules/backpressuring-in-streams",
+     "source": "roadmap",
+     "nodeId": "JansCqGDyXecQkD1K7E7e"
+    },
+    {
+     "title": "Prometheus Documentation",
+     "url": "https://prometheus.io/docs/introduction/overview/",
+     "source": "roadmap",
+     "nodeId": "QvMEEsXh0-rzn5hDGcmEv"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Throttling, Backpressure, Monitoring, Loadshifting."
+  },
+  {
+   "week": 59,
+   "phase": "Phase 2: Backend",
+   "start": "2028-01-31",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "OpenTelemetry Course - Understand Software Performance",
+     "url": "https://www.youtube.com/watch?v=r8UvWSX3KA8",
+     "source": "roadmap",
+     "nodeId": "neVRtPjIHP_VG7lHwfah0",
+     "videoId": "r8UvWSX3KA8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/r8UvWSX3KA8"
+    },
+    {
+     "title": "What is the Circuit Breaker Pattern?",
+     "url": "https://www.youtube.com/watch?v=ADHcBxEXvFA",
+     "source": "roadmap",
+     "nodeId": "spkiQTPvXY4qrhhVUkoPV",
+     "videoId": "ADHcBxEXvFA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/ADHcBxEXvFA"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is telemetry and how does it work?",
+     "url": "https://www.techtarget.com/whatis/definition/telemetry",
+     "source": "roadmap",
+     "nodeId": "neVRtPjIHP_VG7lHwfah0"
+    },
+    {
+     "title": "The Circuit Breaker Pattern",
+     "url": "https://aerospike.com/blog/circuit-breaker-pattern/",
+     "source": "roadmap",
+     "nodeId": "spkiQTPvXY4qrhhVUkoPV"
+    },
+    {
+     "title": "Circuit Breaker - Azure Architecture Patterns",
+     "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+     "source": "roadmap",
+     "nodeId": "spkiQTPvXY4qrhhVUkoPV"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Telemetry, Circuit Breaker."
+  },
+  {
+   "week": 60,
+   "phase": "Phase 2: Backend",
+   "start": "2028-02-07",
+   "sprint": true,
+   "watch": [],
+   "read": [
+    {
+     "title": "roadmap.sh Backend project ideas",
+     "url": "https://roadmap.sh/backend/projects",
+     "source": "library"
+    }
+   ],
+   "practice": [],
+   "note": "Project sprint: no new topics; ship Full-Stack App (README, screenshots, live link)."
+  },
+  {
+   "week": 61,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-02-14",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "But what is a neural network? | Deep learning chapter 1",
+     "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "source": "library",
+     "videoId": "aircAruvnKk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/aircAruvnKk"
+    },
+    {
+     "title": "[1hr Talk] Intro to Large Language Models",
+     "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+     "source": "library",
+     "videoId": "zjkBMFhNj_g",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/zjkBMFhNj_g"
+    }
+   ],
+   "read": [
+    {
+     "title": "DeepLearning.AI Short Courses",
+     "url": "https://www.deeplearning.ai/courses",
+     "source": "library"
+    },
+    {
+     "title": "What Is an AI Engineer? (And How to Become One)",
+     "url": "https://www.coursera.org/articles/ai-engineer",
+     "source": "roadmap",
+     "nodeId": "_hYN0gEi9BL24nptEtXWU"
+    },
+    {
+     "title": "How to Become an AI Engineer: Duties, Skills, and Salary",
+     "url": "https://www.simplilearn.com/tutorials/artificial-intelligence-tutorial/how-to-become-an-ai-engineer",
+     "source": "roadmap",
+     "nodeId": "GN6SnI7RXIeW8JeD-qORW"
+    }
+   ],
+   "practice": [],
+   "note": "Phase 3: AI Engineer starts: pick the full course below as this phase's backbone and work through it a little each week. Focus: Introduction, What is an AI Engineer?, Roles and Responsiblities, Impact on Product Development, AI Engineer vs ML Engineer...."
+  },
+  {
+   "week": 62,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-02-21",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Deep Dive into LLMs like ChatGPT",
+     "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+     "source": "library",
+     "nodeId": "wf2BSyUekr1S1q6l8kyq6",
+     "videoId": "7xTGNNLPyMI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/7xTGNNLPyMI"
+    },
+    {
+     "title": "Let's build GPT: from scratch, in code, spelled out.",
+     "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+     "source": "library",
+     "nodeId": "zdeuA4GbdBl2DwKgiOA4G",
+     "videoId": "kCc8FmEb1nY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/kCc8FmEb1nY"
+    }
+   ],
+   "read": [
+    {
+     "title": "Google Machine Learning Crash Course",
+     "url": "https://developers.google.com/machine-learning/crash-course",
+     "source": "library",
+     "nodeId": "xostGgoaYkqMO28iN2gx8"
+    },
+    {
+     "title": "Hugging Face LLM Course",
+     "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+     "source": "library",
+     "nodeId": "wf2BSyUekr1S1q6l8kyq6"
+    },
+    {
+     "title": "Neural Networks: Zero to Hero",
+     "url": "https://karpathy.ai/zero-to-hero.html",
+     "source": "library",
+     "nodeId": "zdeuA4GbdBl2DwKgiOA4G"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Large Language Model (LLM), How LLMs Work, Embeddings, Training, Inference...."
+  },
+  {
+   "week": 63,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-02-28",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+     "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+     "source": "library",
+     "nodeId": "IX1BJWGwGmB4L063g0Frf",
+     "videoId": "sVcwVQRHIc8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/sVcwVQRHIc8"
+    },
+    {
+     "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+     "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "source": "library",
+     "nodeId": "2WbVpRLqwi3Oeqk1JPui4",
+     "videoId": "wjZofJX0v4M",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/wjZofJX0v4M"
+    }
+   ],
+   "read": [
+    {
+     "title": "Gemini API free tier",
+     "url": "https://aistudio.google.com/docs/pricing",
+     "source": "library",
+     "nodeId": "4NtUD9V64gkp8SFudj_ai",
+     "cost": "free-tier"
+    },
+    {
+     "title": "Groq (free tier)",
+     "url": "https://console.groq.com/docs/rate-limits",
+     "source": "library",
+     "nodeId": "4NtUD9V64gkp8SFudj_ai",
+     "cost": "free-tier"
+    },
+    {
+     "title": "Explaining Tokens — the Language and Currency of AI",
+     "url": "https://blogs.nvidia.com/blog/ai-tokens-explained/",
+     "source": "roadmap",
+     "nodeId": "2WbVpRLqwi3Oeqk1JPui4"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: RAGs, Tokens, Context, Context Window, Sampling Parameters.... continue: Hugging Face LLM Course - the fine-tuning chapter; continue: DeepLearning.AI Short Courses - pick one free RAG short course."
+  },
+  {
+   "week": 64,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-03-06",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What is a Vector Database? Powering Semantic Search & AI Applications",
+     "url": "https://www.youtube.com/watch?v=gl1r1XV0SLw",
+     "source": "library",
+     "nodeId": "dzPKW_fn82lY1OOVrggk3",
+     "videoId": "gl1r1XV0SLw",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/gl1r1XV0SLw"
+    },
+    {
+     "title": "What is Prompt Engineering?",
+     "url": "https://www.youtube.com/watch?v=nf1e-55KKbg",
+     "source": "roadmap",
+     "nodeId": "VjXmSCdzi2ACv-W85Sy9D",
+     "videoId": "nf1e-55KKbg",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/nf1e-55KKbg"
+    }
+   ],
+   "read": [
+    {
+     "title": "Anthropic courses (GitHub)",
+     "url": "https://github.com/anthropics/courses",
+     "source": "library",
+     "nodeId": "VjXmSCdzi2ACv-W85Sy9D"
+    },
+    {
+     "title": "Prompt Engineering Guide",
+     "url": "https://www.promptingguide.ai/",
+     "source": "library",
+     "nodeId": "VjXmSCdzi2ACv-W85Sy9D"
+    },
+    {
+     "title": "What Temperature Means in Natural Language Processing and AI",
+     "url": "https://thenewstack.io/what-temperature-means-in-natural-language-processing-and-ai/",
+     "source": "roadmap",
+     "nodeId": "_bPTciEA1GT1JwfXim19z"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Temperature, Prompt Engineering, Top-K, Top-P, Repetition Penalties...."
+  },
+  {
+   "week": 65,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-03-13",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Context Engineering vs. Prompt Engineering: Smarter AI with RAG & Agents",
+     "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8",
+     "source": "roadmap",
+     "nodeId": "kCiHNaZ9CgnS9uksIQ_SY",
+     "videoId": "vD0E3EUb8-8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/vD0E3EUb8-8"
+    },
+    {
+     "title": "What is Harness Engineering?",
+     "url": "https://www.youtube.com/watch?v=q9Vaoz0hd0U",
+     "source": "roadmap",
+     "nodeId": "hG9x7AIDnfFCkq9AnNTve",
+     "videoId": "q9Vaoz0hd0U",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/q9Vaoz0hd0U"
+    }
+   ],
+   "read": [
+    {
+     "title": "Anthropic Academy",
+     "url": "https://anthropic.skilljar.com/",
+     "source": "library",
+     "nodeId": "S46Vaq8hYq6Ee1Id_-fSQ"
+    },
+    {
+     "title": "Context Engineering Guide",
+     "url": "https://www.promptingguide.ai/guides/context-engineering-guide",
+     "source": "roadmap",
+     "nodeId": "kCiHNaZ9CgnS9uksIQ_SY"
+    },
+    {
+     "title": "Harness engineering: what it is and how it works",
+     "url": "https://www.perplexity.ai/hub/blog/harness-engineering",
+     "source": "roadmap",
+     "nodeId": "hG9x7AIDnfFCkq9AnNTve"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Context Engineering, Harness Engineering, Inference Engineering, Input Format, System Prompting...."
+  },
+  {
+   "week": 66,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-03-20",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Intro to MCP Servers – Model Context Protocol with Python Course",
+     "url": "https://www.youtube.com/watch?v=DosHnyq78xY",
+     "source": "library",
+     "nodeId": "jpSel6gPj1d0EhH73Knm7",
+     "videoId": "DosHnyq78xY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/DosHnyq78xY"
+    },
+    {
+     "title": "Most devs don’t understand how context windows work",
+     "url": "https://www.youtube.com/watch?v=-uW5-TaVXu4",
+     "source": "roadmap",
+     "nodeId": "x0G0WD8MUflucdBqf2j5k",
+     "videoId": "-uW5-TaVXu4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/-uW5-TaVXu4"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is a context layer? AI agent infrastructure",
+     "url": "https://redis.io/blog/what-is-a-context-layer/",
+     "source": "roadmap",
+     "nodeId": "5b2-GXozMVOqZF1Ga-HE8"
+    },
+    {
+     "title": "The Context Layer for AI: What Enterprises Get Wrong",
+     "url": "https://datahub.com/blog/context-layer-for-ai/",
+     "source": "roadmap",
+     "nodeId": "x0G0WD8MUflucdBqf2j5k"
+    },
+    {
+     "title": "Introduction: The Power of Clear Instructions",
+     "url": "https://codesignal.com/learn/courses/prompting-foundations/lessons/defining-constraints-and-requirements-for-effective-prompts",
+     "source": "roadmap",
+     "nodeId": "PT3uDiUjiKhO8laOkCmgP"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: What is a Context Layer?, Role & Behavior, Context Sources, MCP, Context...."
+  },
+  {
+   "week": 67,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-03-27",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Context Engineering Clearly Explained",
+     "url": "https://www.youtube.com/watch?v=jLuwLJBQkIs",
+     "source": "roadmap",
+     "nodeId": "ySIOjFFU4GZbP0gqyWwLL",
+     "videoId": "jLuwLJBQkIs",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/jLuwLJBQkIs"
+    },
+    {
+     "title": "The agent evaluation revolution",
+     "url": "https://www.youtube.com/watch?v=WZZLtwnZ4w0",
+     "source": "roadmap",
+     "nodeId": "SzW-BtzGsSfGGa5DbSlr4",
+     "videoId": "WZZLtwnZ4w0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/WZZLtwnZ4w0"
+    }
+   ],
+   "read": [
+    {
+     "title": "Effective context engineering for AI agents",
+     "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+     "source": "roadmap",
+     "nodeId": "ySIOjFFU4GZbP0gqyWwLL"
+    },
+    {
+     "title": "Context Engineering Is Security Engineering. RSA 2026 Made the Case.",
+     "url": "https://zenity.io/blog/events/context-engineering-security-engineering",
+     "source": "roadmap",
+     "nodeId": "wel7a_gpXqpuDAdmF_4Rp"
+    },
+    {
+     "title": "Structured Output",
+     "url": "https://abdullin.com/structured-output/",
+     "source": "roadmap",
+     "nodeId": "zqhmLzHsmDlrTFVHzhq6-"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Context Engineering, Context Security, Structured Output, Context Evaluation, Zero-Shot...."
+  },
+  {
+   "week": 68,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-04-03",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "4 Methods of Prompt Engineering",
+     "url": "https://youtu.be/vD0E3EUb8-8?si=Y6MCLPzjmhMB4jSu&t=203",
+     "source": "roadmap",
+     "nodeId": "Waox7xR_yUeSnOtQFzU4c",
+     "videoId": "vD0E3EUb8-8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/vD0E3EUb8-8"
+    },
+    {
+     "title": "ChatGPT Prompt Engineering Principles: Chain of Thought Prompting",
+     "url": "https://www.youtube.com/watch?v=Kar2qfLDQ2c",
+     "source": "roadmap",
+     "nodeId": "nyBgEHvUhwF-NANMwkRJW",
+     "videoId": "Kar2qfLDQ2c",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/Kar2qfLDQ2c"
+    }
+   ],
+   "read": [
+    {
+     "title": "4 context engineering strategies every AI engineer needs to know",
+     "url": "https://newsletter.owainlewis.com/p/4-context-engineering-strategies",
+     "source": "roadmap",
+     "nodeId": "LnQ2AatMWpExUHcZhDIPd"
+    },
+    {
+     "title": "ReAct Prompting",
+     "url": "https://www.promptingguide.ai/techniques/react",
+     "source": "roadmap",
+     "nodeId": "Waox7xR_yUeSnOtQFzU4c"
+    },
+    {
+     "title": "What is chain of thought (CoT) prompting?",
+     "url": "https://www.ibm.com/think/topics/chain-of-thoughts",
+     "source": "roadmap",
+     "nodeId": "nyBgEHvUhwF-NANMwkRJW"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: RAG & Dynamic Filters, ReAct, CoT, Memory Systems, Context Compaction...."
+  },
+  {
+   "week": 69,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-04-10",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What is Prompt Caching? Optimize LLM Latency with AI Transformers",
+     "url": "https://www.youtube.com/watch?v=u57EnkQaUTY",
+     "source": "roadmap",
+     "nodeId": "bqqY0gsZkBpcHMZw1hcZ5",
+     "videoId": "u57EnkQaUTY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/u57EnkQaUTY"
+    },
+    {
+     "title": "The Four Types of Memory Every AI Agent Needs",
+     "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+     "source": "roadmap",
+     "nodeId": "unoZLoE2oJbKPOCBYUnMZ",
+     "videoId": "BacJ6sEhqMo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/BacJ6sEhqMo"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is Prompt Caching?",
+     "url": "https://www.ibm.com/think/topics/prompt-caching",
+     "source": "roadmap",
+     "nodeId": "bqqY0gsZkBpcHMZw1hcZ5"
+    },
+    {
+     "title": "Streaming Responses in AI: How AI Outputs Are Generated in Real Time",
+     "url": "https://dev.to/pranshu_kabra_fe98a73547a/streaming-responses-in-ai-how-ai-outputs-are-generated-in-real-time-18kb",
+     "source": "roadmap",
+     "nodeId": "MUDBYjR7uCUZQ-kQxi2K_"
+    },
+    {
+     "title": "Understanding State and State Management in LLM-Based AI Agents",
+     "url": "https://github.com/mind-network/Awesome-LLM-based-AI-Agents-Knowledge/blob/main/8-7-state.md",
+     "source": "roadmap",
+     "nodeId": "unoZLoE2oJbKPOCBYUnMZ"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Prompt Caching, Type of Models, Streaming Responses, State & Historical Context, Multi-agent Context Sharing...."
+  },
+  {
+   "week": 70,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-04-17",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Transforming Language with Generative Pre-trained Transformers (GPT)",
+     "url": "https://www.youtube.com/watch?v=bdICz_sBI34",
+     "source": "roadmap",
+     "nodeId": "d7fzv_ft12EopsQdmEsel",
+     "videoId": "bdICz_sBI34",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/bdICz_sBI34"
+    },
+    {
+     "title": "RAG Failure Patterns, Explained",
+     "url": "https://www.youtube.com/watch?v=1nI0hX9dvD4&t=32s",
+     "source": "roadmap",
+     "nodeId": "mfiiWDVZEeUGFa6KKUGLB",
+     "videoId": "1nI0hX9dvD4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/1nI0hX9dvD4"
+    }
+   ],
+   "read": [
+    {
+     "title": "Practical Deep Learning for Coders",
+     "url": "https://course.fast.ai/",
+     "source": "library",
+     "nodeId": "d7fzv_ft12EopsQdmEsel"
+    },
+    {
+     "title": "Pre-trained Models: Past, Present and Future",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2666651021000231",
+     "source": "roadmap",
+     "nodeId": "d7fzv_ft12EopsQdmEsel"
+    },
+    {
+     "title": "How Long Contexts Fail",
+     "url": "https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html",
+     "source": "roadmap",
+     "nodeId": "mfiiWDVZEeUGFa6KKUGLB"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Pre-trained Models, Context Failure Modes, Closed vs Open Source Models, Self-Hosted Models, Hugging Face.... continue: Hugging Face LLM Course - Hub + pipelines chapters."
+  },
+  {
+   "week": 71,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-04-24",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Ollama Course – Build AI Apps Locally",
+     "url": "https://www.youtube.com/watch?v=GWB9ApTPTv4",
+     "source": "library",
+     "nodeId": "rTT2UnvqFO3GH6ThPLEjO",
+     "videoId": "GWB9ApTPTv4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/GWB9ApTPTv4"
+    },
+    {
+     "title": "How To Use Claude Pro For Beginners",
+     "url": "https://www.youtube.com/watch?v=J3X_JWQkvo8",
+     "source": "roadmap",
+     "nodeId": "hy6EyKiNxk1x84J63dhez",
+     "videoId": "J3X_JWQkvo8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/J3X_JWQkvo8"
+    }
+   ],
+   "read": [
+    {
+     "title": "Ollama",
+     "url": "https://ollama.com/",
+     "source": "library",
+     "nodeId": "rTT2UnvqFO3GH6ThPLEjO"
+    },
+    {
+     "title": "Beyond vibes: How to properly select the right LLM for the right task",
+     "url": "https://aws.amazon.com/blogs/machine-learning/beyond-vibes-how-to-properly-select-the-right-llm-for-the-right-task/",
+     "source": "roadmap",
+     "nodeId": "zeWoTtAFEpVXDQzWNsha4"
+    },
+    {
+     "title": "Claude 101",
+     "url": "https://anthropic.skilljar.com/claude-101",
+     "source": "roadmap",
+     "nodeId": "hy6EyKiNxk1x84J63dhez"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Choosing the Right Model, Anthropic Claude, OpenAI (GPT, o-series), Ollama, Hugging Face Hub...."
+  },
+  {
+   "week": 72,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-05-01",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What are Word Embeddings",
+     "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4",
+     "source": "roadmap",
+     "nodeId": "--ig0Ume_BnXb9K2U7HJN",
+     "videoId": "wgfSDrqYMJ4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/wgfSDrqYMJ4"
+    },
+    {
+     "title": "What is Semantic Search? - Cohere",
+     "url": "https://www.youtube.com/watch?v=fFt4kR4ntAA",
+     "source": "roadmap",
+     "nodeId": "eMfcyBxnMY_l_5-8eg6sD",
+     "videoId": "fFt4kR4ntAA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/fFt4kR4ntAA"
+    }
+   ],
+   "read": [
+    {
+     "title": "OpenAI Cookbook",
+     "url": "https://developers.openai.com/cookbook",
+     "source": "library",
+     "nodeId": "eMfcyBxnMY_l_5-8eg6sD"
+    },
+    {
+     "title": "Claude API: How to get a key and use the API",
+     "url": "https://zapier.com/blog/claude-api/",
+     "source": "roadmap",
+     "nodeId": "nxwMVla0-PNG8nlocKK5v"
+    },
+    {
+     "title": "What is Embedding? -IBM",
+     "url": "https://www.ibm.com/topics/embedding",
+     "source": "roadmap",
+     "nodeId": "--ig0Ume_BnXb9K2U7HJN"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Claude Messages API, What are Embeddings, Semantic Search, Data Classification, Recommendation Systems...."
+  },
+  {
+   "week": 73,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-05-08",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Master OpenAI Embedding API",
+     "url": "https://www.youtube.com/watch?v=9oCS-VQupoc",
+     "source": "roadmap",
+     "nodeId": "l6priWeJhbdUD5tJ7uHyG",
+     "videoId": "9oCS-VQupoc",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/9oCS-VQupoc"
+    },
+    {
+     "title": "Chroma - Chroma - Vector Database for LLM Applications",
+     "url": "https://youtu.be/Qs_y0lTJAp0?si=Z2-eSmhf6PKrEKCW",
+     "source": "roadmap",
+     "nodeId": "dSd2C9lNl-ymmCRT9_ZC3",
+     "videoId": "Qs_y0lTJAp0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/Qs_y0lTJAp0"
+    }
+   ],
+   "read": [
+    {
+     "title": "Chroma",
+     "url": "https://docs.trychroma.com/docs/overview/introduction",
+     "source": "library",
+     "nodeId": "dSd2C9lNl-ymmCRT9_ZC3"
+    },
+    {
+     "title": "Pinecone Learn",
+     "url": "https://www.pinecone.io/learn/",
+     "source": "library",
+     "nodeId": "tt9u3oFlsjEMfPyojuqpc"
+    },
+    {
+     "title": "Anomaly in Embeddings",
+     "url": "https://ai.google.dev/gemini-api/tutorials/anomaly_detection",
+     "source": "roadmap",
+     "nodeId": "AglWJ7gb9rTT2rMkstxtk"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Anomaly Detection, OpenAI-compatible APIs, Open AI Embeddings API, Purpose and Functionality, Vector Databases...."
+  },
+  {
+   "week": 74,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-05-15",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Introduction to RAG",
+     "url": "https://www.youtube.com/watch?v=LmiFeXH-kq8&list=PL-pTHQz4RcBbz78Z5QXsZhe9rHuCs1Jw-",
+     "source": "roadmap",
+     "nodeId": "GCn4LGNEtPI0NWYAZCRE-",
+     "videoId": "LmiFeXH-kq8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/LmiFeXH-kq8"
+    },
+    {
+     "title": "Vector Databases Simply Explained! (Embeddings & Indexes)",
+     "url": "https://www.youtube.com/watch?v=dN0lsF2cvm4",
+     "source": "roadmap",
+     "nodeId": "5TQnO9B4_LTHwqjI7iHB1",
+     "videoId": "dN0lsF2cvm4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/dN0lsF2cvm4"
+    }
+   ],
+   "read": [
+    {
+     "title": "What is BERT?",
+     "url": "https://h2o.ai/wiki/bert/",
+     "source": "roadmap",
+     "nodeId": "ZV_V6sqOnRodgaw4mzokC"
+    },
+    {
+     "title": "What is RAG?",
+     "url": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+     "source": "roadmap",
+     "nodeId": "lVhWhZGR558O-ljHobxIi"
+    },
+    {
+     "title": "Retrieval augmented generation use cases: Transforming data into insights",
+     "url": "https://www.glean.com/blog/retrieval-augmented-generation-use-cases",
+     "source": "roadmap",
+     "nodeId": "GCn4LGNEtPI0NWYAZCRE-"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Sentence Transformers, What are RAGs?, RAG Usecases, Indexing Embeddings, RAG vs Fine-tuning...."
+  },
+  {
+   "week": 75,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-05-22",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Agentic AI – Complete Course for Beginners",
+     "url": "https://www.youtube.com/watch?v=Zy7EXDONlTY",
+     "source": "library",
+     "nodeId": "4_ap0rD9Gl6Ep_4jMfPpG",
+     "videoId": "Zy7EXDONlTY",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/Zy7EXDONlTY"
+    },
+    {
+     "title": "What is LangChain?",
+     "url": "https://www.youtube.com/watch?v=1bUy-1hGZpI",
+     "source": "roadmap",
+     "nodeId": "jM-Jbo0wUilhVY830hetJ",
+     "videoId": "1bUy-1hGZpI",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/1bUy-1hGZpI"
+    }
+   ],
+   "read": [
+    {
+     "title": "Hugging Face AI Agents Course",
+     "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+     "source": "library",
+     "nodeId": "4_ap0rD9Gl6Ep_4jMfPpG"
+    },
+    {
+     "title": "LangChain Academy",
+     "url": "https://academy.langchain.com/",
+     "source": "library",
+     "nodeId": "jM-Jbo0wUilhVY830hetJ"
+    },
+    {
+     "title": "Understanding LangChain's RecursiveCharacterTextSplitter",
+     "url": "https://dev.to/eteimz/understanding-langchains-recursivecharactertextsplitter-2846",
+     "source": "roadmap",
+     "nodeId": "mX987wiZF7p3V_gExrPeX"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Chunking, Embedding, Using SDKs Directly, Langchain, AI Agents.... continue: DeepLearning.AI Short Courses - pick one free agents short course."
+  },
+  {
+   "week": 76,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-05-29",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "The Complete Guide to Building AI Agents for Beginners",
+     "url": "https://youtu.be/MOyl58VF2ak?si=-QjRD_5y3iViprJX",
+     "source": "roadmap",
+     "nodeId": "778HsQzTuJ_3c9OSn5DmH",
+     "videoId": "MOyl58VF2ak",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/MOyl58VF2ak"
+    },
+    {
+     "title": "Retrieval Augmented Generation (RAG) Explained in 8 Minutes!",
+     "url": "https://www.youtube.com/watch?v=HREbdmOSQ18",
+     "source": "roadmap",
+     "nodeId": "2jJnS9vRYhaS69d6OxrMh",
+     "videoId": "HREbdmOSQ18",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/HREbdmOSQ18"
+    }
+   ],
+   "read": [
+    {
+     "title": "Top 15 Use Cases Of AI Agents In Business",
+     "url": "https://www.ampcome.com/post/15-use-cases-of-ai-agents-in-business",
+     "source": "roadmap",
+     "nodeId": "778HsQzTuJ_3c9OSn5DmH"
+    },
+    {
+     "title": "What Is Retrieval-Augmented Generation, aka RAG?",
+     "url": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/",
+     "source": "roadmap",
+     "nodeId": "OCGCzHQM2LQyUWmiqe6E0"
+    },
+    {
+     "title": "ReAct Prompting: How We Prompt for High-Quality Results from LLMs",
+     "url": "https://www.width.ai/post/react-prompting",
+     "source": "roadmap",
+     "nodeId": "voDKcKvXtyLzeZdx2g3Qn"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Agents Usecases, Retrieval Process, ReAct Prompting, Generation, Tools & Function Calling.... continue: Agentic AI – Complete Course for Beginners - tool-use sections; continue: Agentic AI – Complete Course for Beginners - multi-agent sections."
+  },
+  {
+   "week": 77,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-06-05",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Building Custom AI Agents Just Got EASIER - Claude Agent SDK",
+     "url": "https://www.youtube.com/watch?v=NsROagHaKxA",
+     "source": "roadmap",
+     "nodeId": "xXLyuUNrKEc32XLQxMjgT",
+     "videoId": "NsROagHaKxA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/NsROagHaKxA"
+    },
+    {
+     "title": "OpenAI Agents SDK Tutorial (FULL SERIES)",
+     "url": "https://www.youtube.com/watch?v=gFcAfU3V1Zo",
+     "source": "roadmap",
+     "nodeId": "Sm0Ne5Nx72hcZCdAcC0C2",
+     "videoId": "gFcAfU3V1Zo",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/gFcAfU3V1Zo"
+    }
+   ],
+   "read": [
+    {
+     "title": "Hugging Face MCP Course",
+     "url": "https://huggingface.co/learn/mcp-course/unit0/introduction",
+     "source": "library",
+     "nodeId": "AeHkNU-uJ_gBdo5-xdpEu"
+    },
+    {
+     "title": "Model Context Protocol docs",
+     "url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+     "source": "library",
+     "nodeId": "8Xkd88EjX3GE_9DWQhr7G"
+    },
+    {
+     "title": "Model Context Protocol (MCP) Course",
+     "url": "https://huggingface.co/learn/mcp-course/en/unit0/introduction",
+     "source": "roadmap",
+     "nodeId": "AeHkNU-uJ_gBdo5-xdpEu"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Model Context Protocol (MCP), Manual Implementation, Claude Agent SDK, MCP Host, MCP Client.... continue: Anthropic Academy - the MCP course."
+  },
+  {
+   "week": 78,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-06-12",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "What is AI Ethics?",
+     "url": "https://www.youtube.com/watch?v=aGwYtUzMQUk",
+     "source": "roadmap",
+     "nodeId": "8ndKHDJgL_gYwaXC7XMer",
+     "videoId": "aGwYtUzMQUk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/aGwYtUzMQUk"
+    },
+    {
+     "title": "AI Is Dangerous, but Not for the Reasons You Think | Sasha Luccioni | TED",
+     "url": "https://www.youtube.com/watch?v=eXdVDhOGqoE",
+     "source": "roadmap",
+     "nodeId": "sWBT-j2cRuFqRFYtV_5TK",
+     "videoId": "eXdVDhOGqoE",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/eXdVDhOGqoE"
+    }
+   ],
+   "read": [
+    {
+     "title": "Layer",
+     "url": "https://modelcontextprotocol.io/docs/learn/architecture#layers",
+     "source": "roadmap",
+     "nodeId": "Z0920V57_ziDhXbQJMN9O"
+    },
+    {
+     "title": "Understanding Artificial Intelligence Ethics and Safety",
+     "url": "https://www.turing.ac.uk/news/publications/understanding-artificial-intelligence-ethics-and-safety",
+     "source": "roadmap",
+     "nodeId": "8ndKHDJgL_gYwaXC7XMer"
+    },
+    {
+     "title": "Prompt Injection in LLMs",
+     "url": "https://www.promptingguide.ai/prompts/adversarial-prompting/prompt-injection",
+     "source": "roadmap",
+     "nodeId": "cUyLT6ctYQ1pgmodCKREq"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Data Layer, AI Safety and Ethics, Prompt Injection Attacks, Transport Layer, Security and Privacy Concerns...."
+  },
+  {
+   "week": 79,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-06-19",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Build and Ship Any MCP Server in MINUTES (Full Guide)",
+     "url": "https://www.youtube.com/watch?v=Zw3sfAIpeH8",
+     "source": "roadmap",
+     "nodeId": "oLGfKjcqBzJ3vd6Cg-T1B",
+     "videoId": "Zw3sfAIpeH8",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/Zw3sfAIpeH8"
+    },
+    {
+     "title": "Create an MCP Client in Python - FastAPI Tutorial",
+     "url": "https://www.youtube.com/watch?v=mhdGVbJBswA",
+     "source": "roadmap",
+     "nodeId": "0Rk0rCbmRFJT2GKwUibQS",
+     "videoId": "mhdGVbJBswA",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/mhdGVbJBswA"
+    }
+   ],
+   "read": [
+    {
+     "title": "Full Stack Deep Learning: LLM Bootcamp",
+     "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+     "source": "library",
+     "nodeId": "1bBgMVISENC-XBwuZFlUk"
+    },
+    {
+     "title": "MCP server: A step-by-step guide to building from scratch",
+     "url": "https://composio.dev/blog/mcp-server-step-by-step-guide-to-building-from-scrtch",
+     "source": "roadmap",
+     "nodeId": "oLGfKjcqBzJ3vd6Cg-T1B"
+    },
+    {
+     "title": "How to use the moderation API",
+     "url": "https://cookbook.openai.com/examples/how_to_use_moderation",
+     "source": "roadmap",
+     "nodeId": "ljZLa3yjQpegiZWwtnn_q"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Building an MCP Server, Content Moderation APIs, Adding end-user IDs in prompts, LLM Observability, Building an MCP Client...."
+  },
+  {
+   "week": 80,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-06-26",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "Deploy Remote MCP Servers in Python (Step by Step)",
+     "url": "https://www.youtube.com/watch?v=wXAqv8uvY0M",
+     "source": "roadmap",
+     "nodeId": "2t4uINxmzfx8FUF-_i_2B",
+     "videoId": "wXAqv8uvY0M",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/wXAqv8uvY0M"
+    }
+   ],
+   "read": [
+    {
+     "title": "Adversarial Testing for Generative AI",
+     "url": "https://developers.google.com/machine-learning/resources/adv-testing",
+     "source": "roadmap",
+     "nodeId": "Pt-AJmSJrOxKvolb5_HEv"
+    },
+    {
+     "title": "Remote MCP Servers",
+     "url": "https://mcpservers.org/remote-mcp-servers",
+     "source": "roadmap",
+     "nodeId": "2t4uINxmzfx8FUF-_i_2B"
+    },
+    {
+     "title": "Assigning Roles",
+     "url": "https://learnprompting.org/docs/basics/roles",
+     "source": "roadmap",
+     "nodeId": "t1SObMWkDZ1cKqNNlcd9L"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Conducting adversarial testing, Connect to Remote Server, Robust prompt engineering, Know your Customers / Usecases, Tracing & logging...."
+  },
+  {
+   "week": 81,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-07-03",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "AI Eval Concepts Explained in 15 Minutes",
+     "url": "https://www.youtube.com/watch?v=3rlYBCDK0K4",
+     "source": "library",
+     "nodeId": "FJ3ZwbTdiFyebrFi96tnz",
+     "videoId": "3rlYBCDK0K4",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/3rlYBCDK0K4"
+    },
+    {
+     "title": "Welcome to the LLM evaluation course",
+     "url": "https://www.youtube.com/watch?v=rHs0sP7b5fM&list=PL9omX6impEuMgDFCK_NleIB0sMzKs2boI",
+     "source": "roadmap",
+     "nodeId": "FJ3ZwbTdiFyebrFi96tnz",
+     "videoId": "rHs0sP7b5fM",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/rHs0sP7b5fM"
+    }
+   ],
+   "read": [
+    {
+     "title": "The LLM Inference Trilemma: Throughput, Latency, Cost",
+     "url": "https://www.digitalocean.com/blog/llm-inference-tradeoffs",
+     "source": "roadmap",
+     "nodeId": "CG3XTMPug98s-EP0_rn1Y"
+    },
+    {
+     "title": "LLM evaluation: a beginner's guide",
+     "url": "https://www.evidentlyai.com/llm-guide/llm-evaluation",
+     "source": "roadmap",
+     "nodeId": "FJ3ZwbTdiFyebrFi96tnz"
+    },
+    {
+     "title": "LLM Observability: The Complete Guide to Monitoring LLMs in Production",
+     "url": "https://www.swept.ai/post/llm-observability-complete-guide",
+     "source": "roadmap",
+     "nodeId": "3gwVG4XaO83z3Yzdd84Z-"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Cost/latency monitoring, LLM Evaluations, Production monitoring, Langfuse, Deterministic Evals.... continue: DeepLearning.AI Short Courses - pick one free evals short course."
+  },
+  {
+   "week": 82,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-07-10",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
+     "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y",
+     "source": "roadmap",
+     "nodeId": "LJ6_U5lOdc0uRngutj7Ro",
+     "videoId": "trfUBIDeI1Y",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/trfUBIDeI1Y"
+    },
+    {
+     "title": "How AI Image Generators Work (Stable Diffusion / Dall-E)",
+     "url": "https://www.youtube.com/watch?v=1CIpzeNxIhU",
+     "source": "roadmap",
+     "nodeId": "49BWxYVFpIgZCCqsikH7l",
+     "videoId": "1CIpzeNxIhU",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/1CIpzeNxIhU"
+    }
+   ],
+   "read": [
+    {
+     "title": "LLM as a Judge: What It Is, How It Works, and Best Practices",
+     "url": "https://roadmap.sh/ai-engineer/llm-as-a-judge",
+     "source": "roadmap",
+     "nodeId": "LJ6_U5lOdc0uRngutj7Ro"
+    },
+    {
+     "title": "LLM-as-a-judge vs. human evaluation: Why together is better",
+     "url": "https://www.superannotate.com/blog/llm-as-a-judge-vs-human-evaluation",
+     "source": "roadmap",
+     "nodeId": "QIx5nT75l2Cn2q75-TxfD"
+    },
+    {
+     "title": "Hugging Face Multimodal Models",
+     "url": "https://huggingface.co/learn/computer-vision-course/en/unit4/multimodal-models/a_multimodal_world",
+     "source": "roadmap",
+     "nodeId": "sGR9qcro68KrzM8qWxcH8"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Model-Based Evals, Human Evals, Multimodal AI Usecases, Evaluation Metrics, Image Understanding...."
+  },
+  {
+   "week": 83,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-07-17",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "RAGAS: How to Evaluate a RAG Application",
+     "url": "https://www.youtube.com/watch?v=5fp6e5nhJRk",
+     "source": "roadmap",
+     "nodeId": "CZ_-PSDzzSrSon5XdzLen",
+     "videoId": "5fp6e5nhJRk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/5fp6e5nhJRk"
+    },
+    {
+     "title": "Audio Signal Processing for Machine Learning",
+     "url": "https://www.youtube.com/watch?v=iCwMQJnKk2c",
+     "source": "roadmap",
+     "nodeId": "mxQYB820447DC6kogyZIL",
+     "videoId": "iCwMQJnKk2c",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/iCwMQJnKk2c"
+    }
+   ],
+   "read": [
+    {
+     "title": "Multimodal AI - Google",
+     "url": "https://cloud.google.com/use-cases/multimodal-ai?hl=en",
+     "source": "roadmap",
+     "nodeId": "W7cKPt_UxcUgwp8J6hS4p"
+    },
+    {
+     "title": "Ragas Docs",
+     "url": "https://docs.ragas.io/en/stable/",
+     "source": "roadmap",
+     "nodeId": "CZ_-PSDzzSrSon5XdzLen"
+    },
+    {
+     "title": "Video Understanding",
+     "url": "https://dl.acm.org/doi/10.1145/3503161.3551600",
+     "source": "roadmap",
+     "nodeId": "TxaZCtTCTUfwCxAJ2pmND"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Multimodal AI, RAGAS, Video Understanding, Audio Processing, Text-to-Speech...."
+  },
+  {
+   "week": 84,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-07-24",
+   "sprint": false,
+   "watch": [
+    {
+     "title": "OpenAI Vision API Crash Course",
+     "url": "https://www.youtube.com/watch?v=ZjkS11DSeEk",
+     "source": "roadmap",
+     "nodeId": "CRrqa-dBw1LlOwVbrZhjK",
+     "videoId": "ZjkS11DSeEk",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/ZjkS11DSeEk"
+    },
+    {
+     "title": "DALL E API - Introduction (Generative AI Pictures from OpenAI)",
+     "url": "https://www.youtube.com/watch?v=Zr6vAWwjHN0",
+     "source": "roadmap",
+     "nodeId": "LKFwwjtcawJ4Z12X102Cb",
+     "videoId": "Zr6vAWwjHN0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/Zr6vAWwjHN0"
+    }
+   ],
+   "read": [
+    {
+     "title": "Claude Cowork vs. Code vs. Chat: When to use each",
+     "url": "https://roadmap.sh/claude-code/vs-cowork-vs-chat",
+     "source": "roadmap",
+     "nodeId": "wr5ddjutC-fX_ixysTHaT"
+    },
+    {
+     "title": "What is Speech to Text?",
+     "url": "https://aws.amazon.com/what-is/speech-to-text/",
+     "source": "roadmap",
+     "nodeId": "jQX10XKd_QM5wdQweEkVJ"
+    },
+    {
+     "title": "Vision",
+     "url": "https://developers.openai.com/api/docs/guides/images-vision",
+     "source": "roadmap",
+     "nodeId": "CRrqa-dBw1LlOwVbrZhjK"
+    }
+   ],
+   "practice": [],
+   "note": "Focus: Claude Code, Speech-to-Text, OpenAI Vision API, DALL-E API, Whisper API...."
+  },
+  {
+   "week": 85,
+   "phase": "Phase 3: AI Engineer",
+   "start": "2028-07-31",
+   "sprint": true,
+   "watch": [],
+   "read": [],
+   "practice": [],
+   "note": "Project sprint: no new topics; ship Vault Assistant (RAG) (README, screenshots, live link). No new links this week: use the topic notes and project time."
+  }
+ ]
+}
